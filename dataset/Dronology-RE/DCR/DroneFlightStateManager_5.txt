@@ -1,0 +1,1 @@
+takeoff sequence enforcement, transition from awaiting clearance to taking off requires takeoff granted, flight state manager. takeoff clearance granted, drone transitions to taking off state.

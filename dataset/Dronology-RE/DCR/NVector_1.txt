@@ -1,0 +1,1 @@
+nvector coordinate definition, specify positions using nvector components (x y z) and altitude, flight route manager. each position defined by normalized vector components and altitude value.

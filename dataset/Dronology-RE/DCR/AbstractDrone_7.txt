@@ -1,0 +1,1 @@
+velocity reporting, update velocity information in drone status proxy during flight operations, telemetry service. velocity information updated in status proxy during flight.

@@ -1,0 +1,1 @@
+serialize commands to json format, converts command objects to json strings for transmission, system. convert command data to json format before sending.

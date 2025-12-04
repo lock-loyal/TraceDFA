@@ -1,0 +1,1 @@
+view tag list, allow agency operator to view registered tags in table format, agency operator. access tag management section, system loads tag data, display tags with name and description, operator navigates table. table columns are noneditable.

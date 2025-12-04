@@ -1,0 +1,1 @@
+assign flight routes, provide a user interface for selecting and assigning flight routes to a specific uav, uav operator. select flight routes from available list, add to assigned routes panel, reorder via draganddrop, apply or cancel changes.

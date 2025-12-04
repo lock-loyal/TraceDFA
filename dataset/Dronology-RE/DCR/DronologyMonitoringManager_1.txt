@@ -1,0 +1,1 @@
+asynchronous message processing, process monitoring messages asynchronously using a dedicated queue and thread, monitoring system. messages added to queue, processed by handler in separate thread.

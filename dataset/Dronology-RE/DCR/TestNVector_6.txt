@@ -1,0 +1,1 @@
+coordinate string representation, generate string representation of coordinate for debugging and logging, coordinate system manager. string representation includes x y z components and altitude.

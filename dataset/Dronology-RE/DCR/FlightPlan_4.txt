@@ -1,0 +1,1 @@
+flight plan creation, create flight plan with designated uav id and ordered list of waypoints, flight plan manager. create flight plan by specifying uav id and ordered waypoints including start and end coordinates.

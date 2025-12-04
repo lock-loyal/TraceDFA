@@ -1,0 +1,1 @@
+monitor drone status changes, enables realtime tracking of drone state through registered listeners, system. register listeners to receive updates on drone property changes.

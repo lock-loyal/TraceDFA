@@ -1,0 +1,1 @@
+flight state transition management, updates drone state to in_air after completing all waypoints, system. all waypoints completed, check queue empty, set state to in_air.

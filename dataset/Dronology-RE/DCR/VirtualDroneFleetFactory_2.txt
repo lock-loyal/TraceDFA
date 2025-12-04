@@ -1,0 +1,1 @@
+monitoring activation, publish virtual uav activation event upon successful initialization, monitoring subsystem. virtual drone initialized successfully, monitoring subsystem receives activation event.

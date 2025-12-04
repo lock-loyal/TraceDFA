@@ -1,0 +1,1 @@
+manage cultural asset visit feedback, validate cultural visit data entry, system. check for valid cultural asset visit bean reference, validate cultural asset and tourist identifiers, verify vote within rating range, ensure no null data fields, validate comment length. system rejects invalid visit data entries.

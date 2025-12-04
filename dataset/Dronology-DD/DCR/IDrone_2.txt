@@ -1,0 +1,1 @@
+execute flight commands, allows sending movement commands to drones including velocity and direction changes, operator. send movement commands with specified velocity parameters to drone.

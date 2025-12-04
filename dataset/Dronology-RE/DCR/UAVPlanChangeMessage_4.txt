@@ -1,0 +1,1 @@
+timestamp plan events, record precise timestamps for uav plan change events, flight monitoring system. plan change events include precise timestamps indicating when changes occurred.

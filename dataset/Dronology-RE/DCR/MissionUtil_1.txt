@@ -1,0 +1,1 @@
+activate flight route, activate predefined flight routes by name for assigned uavs, mission planner. select predefined route by name and activate for assigned uav, route must exist in system.

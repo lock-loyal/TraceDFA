@@ -1,0 +1,1 @@
+categorize flight routes, organize flight routes into predefined categories such as 'southbend area' or 'river', system. assign category during route creation or modification.

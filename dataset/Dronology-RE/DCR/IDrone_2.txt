@@ -1,0 +1,1 @@
+flight destination control, direct drone to fly to specified coordinates at defined speed, flight controller. flight controller sets target coordinates and speed, drone navigates to location.

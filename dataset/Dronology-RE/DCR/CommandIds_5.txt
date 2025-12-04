@@ -1,0 +1,1 @@
+movement cessation, enable stopping uav movement via stop command, uav operator. user sends stop command to halt uav movement.

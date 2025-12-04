@@ -1,0 +1,1 @@
+manage multiple simultaneous gcs connections, support concurrent connections with multiple ground control stations, system. maintain active connections, handle parallel communication streams.

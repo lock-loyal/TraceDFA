@@ -1,0 +1,1 @@
+monitor message queue capacity limits, detects and alerts when message queues reach maximum capacity, system. track queue sizes, generate alerts when buffers approach overflow thresholds.

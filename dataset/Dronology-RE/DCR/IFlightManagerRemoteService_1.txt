@@ -1,0 +1,1 @@
+define flight route, define flight routes by specifying ordered sequence of waypoints for flight plan creation, flight manager. flight routes defined as ordered sequence of waypoints.

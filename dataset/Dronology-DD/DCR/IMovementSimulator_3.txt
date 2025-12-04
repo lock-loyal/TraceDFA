@@ -1,0 +1,1 @@
+update flight path dynamically, allows adjusting target coordinates during active movement simulation, system. receive new target coordinates, update internal flight path parameters.

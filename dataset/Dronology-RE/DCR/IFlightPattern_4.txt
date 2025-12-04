@@ -1,0 +1,1 @@
+synchronization setup, initialize flight pattern with synchronization manager for coordinated missions, mission coordinator. flight pattern initialized with synchronization manager.

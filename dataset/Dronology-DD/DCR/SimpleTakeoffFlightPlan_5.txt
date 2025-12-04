@@ -1,0 +1,1 @@
+track flight plan waypoints, maintain list of waypoints for takeoff flight plan, system. waypoints include takeoff location with specified altitude.

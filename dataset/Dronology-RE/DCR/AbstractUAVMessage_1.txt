@@ -1,0 +1,1 @@
+capture uav message data, capture monitoring data from uavs with keyvalue pairs, monitoring system. monitoring data captured as keyvalue pairs from uavs.

@@ -1,0 +1,1 @@
+calculate coordinate distance, compute accurate travel distance between two geographic coordinates for flight path planning, flight route manager. calculate distance between lla coordinates to ensure correct flight path lengths.

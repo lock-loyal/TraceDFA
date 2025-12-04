@@ -1,0 +1,1 @@
+takeoff and landing operations, manages vertical launch and landing procedures for drones, operator. initiate takeoff with altitude parameter or landing command.

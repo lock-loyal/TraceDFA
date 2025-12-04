@@ -1,0 +1,1 @@
+modify family unit details, allow employee to update family unit information, employee. employee selects existing family unit, system displays current details, employee modifies head of family or notes then confirms, system updates record, exit when changes saved or error occurs, family unit must exist in system before modification.

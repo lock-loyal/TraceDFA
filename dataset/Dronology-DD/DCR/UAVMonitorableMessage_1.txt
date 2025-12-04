@@ -1,0 +1,1 @@
+track uav state changes, monitor and record state changes of uavs during operations, system. detect state change event, generate message with timestamp and uav id.

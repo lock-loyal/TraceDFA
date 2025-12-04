@@ -1,0 +1,1 @@
+simulate uav flight to specified coordinates, directs uav to follow path from current to target coordinates during simulation, system. define flight path between current and target coordinates, execute movement.

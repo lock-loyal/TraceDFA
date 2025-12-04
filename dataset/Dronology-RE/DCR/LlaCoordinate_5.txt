@@ -1,0 +1,1 @@
+invalid parameter handling, reject coordinate creation with outofrange latitude or longitude values, system core. throws exception when latitude exceeds ±90° or longitude exceeds ±180°.

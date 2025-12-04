@@ -1,0 +1,1 @@
+add search preference, allow tourist to create new search preference, tourist. activate search preference creation, input preference details and submit, validate data, save preference, notify successful creation. preference must be linked to valid tourist account.

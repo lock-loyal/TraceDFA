@@ -1,0 +1,1 @@
+target altitude adjustment, adjust target waypoint altitude from coordination to final altitude, mission planner. final waypoint altitude adjusted from coordination altitude to mission target altitude.

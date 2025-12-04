@@ -1,0 +1,1 @@
+insert search tag, allow agency operator to add a new search tag into the system, agency operator. activate new search tag insertion feature, display input form, fill form with tag details, validate data, check for existing tag, if exists trigger existing tag error, if invalid trigger invalid data error, notify successful creation. system rejects duplicate tags.

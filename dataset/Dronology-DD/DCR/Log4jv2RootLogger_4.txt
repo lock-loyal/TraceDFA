@@ -1,0 +1,1 @@
+distribute error messages to appenders, routes errorlevel log messages to all registered appenders, system. log error message, send to all appenders.

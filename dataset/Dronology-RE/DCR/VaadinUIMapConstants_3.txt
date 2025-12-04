@@ -1,0 +1,1 @@
+access local map tiles, display regionspecific map tiles stored locally, local map operator. local operator accesses preloaded regional maps for detailed flight monitoring.

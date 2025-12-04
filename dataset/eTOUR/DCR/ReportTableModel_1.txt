@@ -1,0 +1,1 @@
+generate report, allow agency operator to compile cultural asset and rest point data into structured report, agency operator. initiate report generation, input cultural asset and rest point data, system organizes data into table format with name, description, address, city and province. report displays maximum 100 entries per page.

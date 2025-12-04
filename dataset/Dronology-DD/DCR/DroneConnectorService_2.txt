@@ -1,0 +1,1 @@
+validate ground station connection requests, ensure connection requests from ground stations are valid and unique, system. check request validity, verify uniqueness, allow or reject connection.

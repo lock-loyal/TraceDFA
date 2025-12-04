@@ -1,0 +1,1 @@
+manage search preferences, allow tourist to add or remove search preferences for cultural assets or rest points, tourist. access preferences management, view current preferences, add new preference, confirm addition, remove existing preference, confirm removal, system updates preferences list. preference must be unique per tourist or location.

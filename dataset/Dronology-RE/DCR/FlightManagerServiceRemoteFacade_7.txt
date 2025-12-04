@@ -1,0 +1,1 @@
+ui command routing, forward flight management commands from user interfaces to core services, ui middleware. middleware accepts ui commands and routes to flight management system.

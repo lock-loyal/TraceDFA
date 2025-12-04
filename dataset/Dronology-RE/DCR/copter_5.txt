@@ -1,0 +1,1 @@
+velocity control, adjust drone velocity using north east down components, drone operator. set velocity via mavlink message for bodyframe movement.

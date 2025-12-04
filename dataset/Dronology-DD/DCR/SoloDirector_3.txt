@@ -1,0 +1,1 @@
+flight plan clearance on return home, clears all nonhome waypoints when drone is directed to return home, system. return home initiated, remove all waypoints except home from flight plan.

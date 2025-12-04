@@ -1,0 +1,1 @@
+track flight status, monitor and update the current status of a flight plan as flying or completed, flight status monitor. flight plan status transitions to flying when assigned drone starts, transitions to completed upon mission end. flight plan cannot transition to completed unless all waypoints are reached.

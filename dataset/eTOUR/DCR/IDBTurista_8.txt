@@ -1,0 +1,1 @@
+remove cultural asset preference, allow tourist to delete preferred cultural asset, tourist. view favorites list, select item to remove, confirm deletion, update preference list, notify successful removal. system ensures data consistency.

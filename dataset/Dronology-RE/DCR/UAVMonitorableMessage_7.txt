@@ -1,0 +1,1 @@
+uav mode activation, track activation of virtual or physical uav modes, system operator. virtual/physical uav mode activated, system logs mode switch event.

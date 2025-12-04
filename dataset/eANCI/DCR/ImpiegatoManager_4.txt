@@ -1,0 +1,1 @@
+delete employee, allow administrator to remove employee from system, administrator. administrator selects employee by id, confirms deletion request, system removes employee record, employee must exist in system.

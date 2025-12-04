@@ -1,0 +1,1 @@
+add cultural asset, allow agency operator to add new cultural asset to system, agency operator. activate add functionality, fill cultural asset details form, submit form, validate data, store new cultural asset in database, notify successful addition. invalid data must be corrected before submission.

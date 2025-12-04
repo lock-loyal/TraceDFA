@@ -1,0 +1,1 @@
+synchronization points for landing steps, establish synchronization points to ensure uavs proceed through landing steps in order, system. create sync points for ascent reached, lonlat reached, home reached.

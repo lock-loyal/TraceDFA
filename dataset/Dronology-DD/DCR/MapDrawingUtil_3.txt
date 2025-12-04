@@ -1,0 +1,1 @@
+automatically adjust map center for new flights, reposition map view when new flight routes are added, system. detect new flight routes, calculate average center, update map view.

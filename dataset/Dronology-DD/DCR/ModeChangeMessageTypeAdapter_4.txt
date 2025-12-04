@@ -1,0 +1,1 @@
+usercontrolled mode activation, switch uav to usercontrolled mode upon receiving 'loiter' command, user. send 'loiter' command, activate usercontrolled flight mode.

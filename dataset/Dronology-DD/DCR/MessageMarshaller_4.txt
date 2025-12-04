@@ -1,0 +1,1 @@
+record uav command execution, log commands issued to uavs for monitoring, system. command sent to uav, create message with command details.

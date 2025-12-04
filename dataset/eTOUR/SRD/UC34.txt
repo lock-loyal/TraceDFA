@@ -1,0 +1,1 @@
+search, allow guest user to search for cultural heritage, guest user. activate search functionality, display form, fill and submit form, get guest user's location via location use case and process search, display list of matching sites. requirements

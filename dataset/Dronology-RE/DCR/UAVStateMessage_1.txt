@@ -1,0 +1,1 @@
+monitor realtime location, track uav's current location including latitude longitude and altitude, monitoring service. location includes latitude, longitude, altitude.

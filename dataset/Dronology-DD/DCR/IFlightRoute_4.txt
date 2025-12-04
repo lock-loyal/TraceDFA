@@ -1,0 +1,1 @@
+modify waypoint sequence, edit existing flight routes by adding/removing/reordering waypoints, route editor. select flight route, insert/delete waypoints at specific positions.

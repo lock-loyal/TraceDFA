@@ -1,0 +1,1 @@
+view family status, allow citizen or employee to display family member details, employee/citizen. user requests family status via id, system retrieves and lists all members with personal data, exit conditions include displaying member list or handling nonexistent family unit error.

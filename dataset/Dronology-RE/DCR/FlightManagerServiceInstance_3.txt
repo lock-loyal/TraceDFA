@@ -1,0 +1,1 @@
+flight interruption, pause active uav flights temporarily, flight operator. operator issues pause command during ongoing flight.

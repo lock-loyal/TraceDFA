@@ -1,0 +1,1 @@
+view favorite sites, view list of personal favorites, tourist. select display favorite sites feature, upload bookmarks list. system displays bookmarks list, connection interruption to etour server. system requirements.

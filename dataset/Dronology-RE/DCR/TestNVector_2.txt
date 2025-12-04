@@ -1,0 +1,1 @@
+distance calculation validation, ensure correct calculation of distance between two coordinates, coordinate system manager. calculate distance between coordinates with precision for flight route accuracy.

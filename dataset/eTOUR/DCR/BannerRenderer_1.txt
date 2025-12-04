@@ -1,0 +1,1 @@
+view banner, allow operator to view advertisement banners in tree structure, operator. navigate to advertisement section, system displays banners as tree nodes with icons, expand or select nodes to view banner details, system highlights selected banner with visual indicator. banners load without delay.

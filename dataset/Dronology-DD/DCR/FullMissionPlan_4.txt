@@ -1,0 +1,1 @@
+import mission plans from json, allow loading mission plans defined in json format, system. parse json file, create mission plan with assigned uavs and tasks.

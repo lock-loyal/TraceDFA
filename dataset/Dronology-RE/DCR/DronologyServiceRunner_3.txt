@@ -1,0 +1,1 @@
+integrate remote monitoring, register remote monitoring service with remote manager, system integrator. remote monitoring service registered for external access.

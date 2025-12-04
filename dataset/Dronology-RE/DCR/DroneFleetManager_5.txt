@@ -1,0 +1,1 @@
+drone unregistration, unregister and stop drones removing them from the fleet, system administrator. unregistered drones stopped and removed from fleet.

@@ -1,0 +1,1 @@
+remote service discovery, allow clients to discover and retrieve available remote services, system. clients query for services, system returns registered remote service details.

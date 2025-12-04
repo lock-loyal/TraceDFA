@@ -1,0 +1,1 @@
+remove appenders from logging system, allows removal of registered appenders when no longer needed, system. remove appender from processing chain.

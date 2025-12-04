@@ -1,0 +1,1 @@
+follow uavs, allow users to toggle map focus on selected uavs, active flight monitor. clicking follow selected uavs button centers map on selected uavs.

@@ -1,0 +1,1 @@
+manage categories, allow operator to add or edit categories in the system, operator. access category management feature, view category list, select add or edit option, input category details, confirm submission, save category data, notify successful operation. system prevents duplicate category names.

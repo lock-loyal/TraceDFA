@@ -1,0 +1,1 @@
+view rest point visits, allow operator to retrieve visits for a specific rest point, operator. activate rest point visit lookup, enter or select rest point identifier, submit request, system retrieves and displays list of visits with tourist details and ratings. system displays error if rest point does not exist.

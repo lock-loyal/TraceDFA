@@ -1,0 +1,1 @@
+timestamp validation, ensure compared position data has timestamp difference within 500 milliseconds, monitoring system. only compare uav positions if their timestamps differ by less than 500 milliseconds.

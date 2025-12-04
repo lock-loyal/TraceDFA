@@ -1,0 +1,1 @@
+generate unique identifier for each command, ensures each command sent to uav has a unique identifier, system. generate unique identifier when creating a new command.

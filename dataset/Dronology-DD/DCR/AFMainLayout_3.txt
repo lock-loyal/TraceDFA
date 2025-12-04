@@ -1,0 +1,1 @@
+enable drone follow mode, allows users to follow selected drones on the map with continuous tracking, user. select drones, activate follow mode to track selected drones on map.

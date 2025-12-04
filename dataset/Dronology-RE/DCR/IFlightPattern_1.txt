@@ -1,0 +1,1 @@
+flight pattern definition, define flight patterns that generate mission tasks based on start and end coordinates, mission planner. flight pattern generates mission tasks using start and end coordinates.

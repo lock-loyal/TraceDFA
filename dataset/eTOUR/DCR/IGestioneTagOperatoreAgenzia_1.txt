@@ -1,0 +1,1 @@
+insert tag, allow agency operator to add new tag, agency operator. activate tag creation feature, display tag form, fill form and submit, validate tag data, persist new tag, notify successful creation. system prevents duplicate tag names.

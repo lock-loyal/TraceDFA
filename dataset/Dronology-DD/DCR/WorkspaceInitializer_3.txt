@@ -1,0 +1,1 @@
+specification folder management, ensures dedicated folder exists for storing specification files, system. verify specification folder existence, create if not present during startup.

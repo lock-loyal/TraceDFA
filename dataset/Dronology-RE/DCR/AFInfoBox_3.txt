@@ -1,0 +1,1 @@
+assign flight route, provide button to trigger assignment of new flight routes to selected uav, route management ui. click assign route button opens route selection interface.

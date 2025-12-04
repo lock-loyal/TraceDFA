@@ -1,0 +1,1 @@
+leave feedback for rest point, allow tourist to submit feedback after visiting rest point, tourist. activate feedback submission feature, display feedback form, fill rating and comment, submit form, validate input, store feedback data. feedback must be submitted within current session.

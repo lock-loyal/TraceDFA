@@ -1,0 +1,1 @@
+validate movement precision, ensure drone movement calculations maintain precise distance and altitude during flight, system. calculate next position based on current and target coordinates, validate distance and altitude accuracy within tolerance.

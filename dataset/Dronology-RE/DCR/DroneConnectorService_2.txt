@@ -1,0 +1,1 @@
+process connection requests, accept and process incoming connection requests from ground stations, drone connector manager. drone connector manager processes incoming connection requests.

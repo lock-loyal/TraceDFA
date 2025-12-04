@@ -1,0 +1,1 @@
+assign employee access, enable administrator to set employee system access credentials, administrator. administrator selects access type (employee role) during registration, system creates login credentials linked to employee profile, exit conditions include successful access setup or error due to invalid access type, access type must be 'impiegato' for employees.

@@ -1,0 +1,1 @@
+mission plan execution, coordinate simultaneous flight plan execution across multiple uavs, mission planner. mission planner initiates concurrent flight operations for grouped drones.

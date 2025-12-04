@@ -1,0 +1,1 @@
+resend command, retransmit commands to uav when communication failures occur, maintenance operator. manually resend commands during connection issues.

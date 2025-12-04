@@ -1,0 +1,1 @@
+realtime monitoring subscription, enable clients to subscribe to realtime monitoring messages for selected drones, monitoring operator. monitoring operator subscribes to receive realtime updates for specific drones.

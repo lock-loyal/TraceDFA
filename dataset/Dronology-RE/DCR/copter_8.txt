@@ -1,0 +1,1 @@
+emergency handling, stop drone immediately upon critical command or failure, safety officer. emergency stop via specific mavlink commands.

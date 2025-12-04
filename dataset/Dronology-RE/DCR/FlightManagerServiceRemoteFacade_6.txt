@@ -1,0 +1,1 @@
+monitor active flights, track currently executing flight plans and their statuses, monitoring operator. operator views list of active flights with realtime status.

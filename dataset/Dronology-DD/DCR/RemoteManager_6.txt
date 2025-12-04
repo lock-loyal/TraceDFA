@@ -1,0 +1,1 @@
+service availability notifications, notify registered listeners about service lifecycle events, system. monitor service status changes, propagate notifications to subscribed listeners.

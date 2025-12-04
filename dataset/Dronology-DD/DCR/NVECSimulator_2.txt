@@ -1,0 +1,1 @@
+track uav battery consumption, simulates battery voltage drain during flight operations, system. start battery drain simulation upon flight initiation, update voltage levels during flight.

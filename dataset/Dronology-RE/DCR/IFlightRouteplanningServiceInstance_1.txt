@@ -1,0 +1,1 @@
+retrieve flight route categories, access predefined categories for organizing flight routes, flight route manager. flight route manager provides predefined categories for organizing flight routes.

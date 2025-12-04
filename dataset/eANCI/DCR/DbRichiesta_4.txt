@@ -1,0 +1,1 @@
+update request status, allow employee to modify request processing status, employee. employee selects target request, system displays current status, employee updates to new status (e.g., approved), system confirms status change, exit conditions include successful update or invalid status transition error, employee must have authorization to modify requests.

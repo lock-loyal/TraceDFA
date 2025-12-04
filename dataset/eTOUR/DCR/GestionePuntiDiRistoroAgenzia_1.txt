@@ -1,0 +1,1 @@
+manage rest points, allow agency operator to add, modify or delete rest points, agency operator. access rest point management interface, select action (add/modify/delete), input rest point details, submit changes, system validates data, system updates database, notify successful operation. invalid data triggers error message.

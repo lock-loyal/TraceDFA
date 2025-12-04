@@ -1,0 +1,1 @@
+create takeoff flight plan, create a flight plan for takeoff with specified altitude, system. create flight plan with takeoff altitude, assign to uav, manage plan status. altitude must not exceed maximum allowed.

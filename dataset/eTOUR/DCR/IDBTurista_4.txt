@@ -1,0 +1,1 @@
+search tourist, allow agency operator to search tourists by username, agency operator. activate search functionality, enter search criteria, submit query, display matching tourist records. system returns results within set time.

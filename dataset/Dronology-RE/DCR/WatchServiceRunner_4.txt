@@ -1,0 +1,1 @@
+support multiple file types, monitor files with specified extensions such as flight routes or simulator scenarios, system service. monitor files with configured extensions (e.g. .route .scenario) for changes.

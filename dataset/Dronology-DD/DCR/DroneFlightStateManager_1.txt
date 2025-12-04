@@ -1,0 +1,1 @@
+enforce valid flight mode transitions, restrict state transitions to predefined valid sequences, system. drone transitions between flight modes must follow allowed sequences, throw exception on invalid transitions.

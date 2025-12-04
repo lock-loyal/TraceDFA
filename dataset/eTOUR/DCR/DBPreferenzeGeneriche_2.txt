@@ -1,0 +1,1 @@
+delete preference, allow operator to remove specific generic preference entry, operator. select preference entry, confirm deletion, system removes record from database, notify successful deletion. operation fails if selected preference does not exist.

@@ -1,0 +1,1 @@
+generate coordinatebased tasks, enables generating waypoint, takeoff, and landing tasks by providing specific coordinates, system. create waypoint, takeoff, or landing task when uav id and coordinate are provided.

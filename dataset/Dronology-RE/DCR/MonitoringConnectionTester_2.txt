@@ -1,0 +1,1 @@
+remote monitoring service connection, establish connection to remote monitoring service for message handling, monitoring tester. connect to remote monitoring service and register message handler.

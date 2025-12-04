@@ -1,0 +1,1 @@
+manual takeover of drone control, allow switching to user_controlled mode from any flight mode, user. trigger manual takeover to switch drone to user_controlled mode.

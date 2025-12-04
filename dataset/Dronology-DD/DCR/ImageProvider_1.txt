@@ -1,0 +1,1 @@
+display uav status icons, show different icons for uav statuses like ok or usercontrolled, ui. retrieve status icons from image provider based on current uav state.

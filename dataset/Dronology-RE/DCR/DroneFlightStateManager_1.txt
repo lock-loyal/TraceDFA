@@ -1,0 +1,1 @@
+enforce flight state transitions, enforce predefined state transitions for drone flight modes, flight state manager. drone state changes follow allowed transitions, invalid transitions throw exceptions.

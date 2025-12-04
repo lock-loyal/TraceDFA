@@ -1,0 +1,1 @@
+view site record, allow tourist to view details of a selected site, tourist. select display function for chosen site, system retrieves data from database, display site details. system requires user authentication and valid context (search results, visited sites, or favorites list). server connection interruption possible.

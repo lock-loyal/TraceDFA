@@ -1,0 +1,1 @@
+initialize drone, initialize drones by specifying mode (virtual/physical) and start coordinates, drone setup manager. specify mode and start coordinates for drone initialization.

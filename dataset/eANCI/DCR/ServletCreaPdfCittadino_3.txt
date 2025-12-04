@@ -1,0 +1,1 @@
+specify occupancy status, allow citizen to indicate new residence occupancy status, citizen. citizen selects if residence is free or occupied, if occupied enters occupant details, system adds occupancy information to pdf, occupants' names and surnames must follow [az, àèéìòù] format, relationship to declarant must be specified if applicable.

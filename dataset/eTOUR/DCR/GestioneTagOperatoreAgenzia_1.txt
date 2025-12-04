@@ -1,0 +1,1 @@
+manage tag, allow agency operator to perform crud operations on tags, agency operator. access tag management interface, select operation (add, edit, delete), input or modify tag details, validate data, execute operation, confirm success or handle errors. system validates tag name uniqueness and format.

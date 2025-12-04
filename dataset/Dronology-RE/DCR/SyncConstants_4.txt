@@ -1,0 +1,1 @@
+landing coordinate synchronization, coordinate landing steps after uav reaches specified longitude and latitude, mission synchronization manager. system synchronizes landing steps upon reaching target coordinates.

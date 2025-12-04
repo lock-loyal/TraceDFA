@@ -1,0 +1,1 @@
+assign uav to flight plan, associate a managed drone with a flight plan for mission execution, flight planner. flight plan is associated with managed drone for mission execution. flight plan must have a designated drone id for assignment.

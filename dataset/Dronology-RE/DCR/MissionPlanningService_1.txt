@@ -1,0 +1,1 @@
+execute mission plan, execute predefined mission plans for multiple uavs concurrently, mission planner. mission planner executes flight plans for multiple uavs concurrently.

@@ -1,0 +1,1 @@
+execute returntohome, trigger immediate returntohome command for selected uav, uav operator. click returntohome button to initiate uav return sequence.

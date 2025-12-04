@@ -1,0 +1,1 @@
+manage network exceptions, handle socket exceptions and io errors during connection acceptance, ground station connector. server handles socket exceptions and io errors during connection acceptance.

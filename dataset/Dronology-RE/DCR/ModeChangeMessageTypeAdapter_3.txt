@@ -1,0 +1,1 @@
+mode message construction, generate uav mode change messages with converted flight mode and identifiers, message processor. mode change messages constructed with uav id ground station id and converted flight mode.

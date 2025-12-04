@@ -1,0 +1,1 @@
+reload simulator scenarios, reload scenarios from storage during service startup, system. on service start, load all stored simulator scenarios.

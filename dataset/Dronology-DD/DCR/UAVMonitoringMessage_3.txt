@@ -1,0 +1,1 @@
+enable realtime status updates through monitoring messages, provides continuous status updates via dedicated monitoring message type, system. send periodic monitoring messages containing current uav state information.

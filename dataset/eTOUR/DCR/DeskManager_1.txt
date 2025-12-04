@@ -1,0 +1,1 @@
+manage internal frames, allow operator to manipulate application windows, operator. activate window management feature, display window controls menu, select action (minimize all, restore all, close all), confirm action, execute selected operation on windows. system prevents invalid operations on empty desktop.

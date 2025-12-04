@@ -1,0 +1,1 @@
+define general flight plan, create flight plans by specifying a plan name and ordered waypoints without immediate uav assignment, flight plan manager. users create reusable flight plans by defining name and waypoints for later uav assignment.

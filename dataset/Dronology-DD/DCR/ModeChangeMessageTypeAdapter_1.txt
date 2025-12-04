@@ -1,0 +1,1 @@
+mode transition mapping, maps incoming mode change messages from ground station to corresponding uav flight modes, system. receive mode change message, map to flight mode, update uav state.

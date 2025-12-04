@@ -1,0 +1,1 @@
+search rest point, allow agency operator to search rest points by name and tags, agency operator. activate search functionality, display search form, select tags and enter name, submit criteria, process request, return matching rest points list. system returns results within 15 seconds maximum.

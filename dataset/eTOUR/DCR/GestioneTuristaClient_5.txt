@@ -1,0 +1,1 @@
+delete generic preferences, allow tourist to remove preferences, tourist. select delete option, confirm action, remove preferences from system, notify successful deletion. system confirms deletion before proceeding.

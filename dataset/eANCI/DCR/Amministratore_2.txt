@@ -1,0 +1,1 @@
+modify administrator email, allow administrator to update their email address, administrator. administrator accesses email modification form, enters new valid email, system updates and confirms change, exit when email is updated or invalid format triggers error, email must comply with standard format and be unique if required.

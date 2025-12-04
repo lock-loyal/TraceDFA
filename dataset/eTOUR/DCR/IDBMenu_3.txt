@@ -1,0 +1,1 @@
+view menu list, allow user to retrieve all menus of selected rest point, user. select rest point, submit request, system fetches and displays list of menus. system returns error if no menus are available for selected rest point.

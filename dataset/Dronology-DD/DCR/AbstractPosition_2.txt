@@ -1,0 +1,1 @@
+calculate direct and travel distances, provide two distance metrics between positions  direct laser distance and realistic travel distance, system. calculate laser distance via straight line, compute travel distance along earth's surface.

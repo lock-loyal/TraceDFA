@@ -1,0 +1,1 @@
+create flight route, create new flight route via button triggering route creation window, flight route manager. click add button opens window for specifying new route details.

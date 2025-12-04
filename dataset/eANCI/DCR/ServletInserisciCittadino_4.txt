@@ -1,0 +1,1 @@
+incorrect data, handle database exceptions during citizen registration by displaying failure page, employee. system redirects to operation failure screen with error details, employee reviews entered data, system terminates registration process, extends citizen registration use cases for constraint violations.

@@ -1,0 +1,1 @@
+flight pause, pause active uav flight while maintaining current position, flight operator. operator triggers pause during active flight.

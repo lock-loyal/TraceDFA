@@ -1,0 +1,1 @@
+monitor uav status updates, track and process realtime status updates from uavs via monitoring messages, system. receive uav status updates, route to reminds connector for further handling.

@@ -1,0 +1,1 @@
+takeoff and land, execute takeoff to specified altitude and land commands via base station, physical drone operator. takeoff command sent with altitude, land command triggers landing.

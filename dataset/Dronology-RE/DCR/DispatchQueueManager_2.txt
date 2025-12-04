@@ -1,0 +1,1 @@
+command transmission, send commands to uavs via outgoing command queue, ground station operator. outgoing commands are queued and transmitted to uavs.

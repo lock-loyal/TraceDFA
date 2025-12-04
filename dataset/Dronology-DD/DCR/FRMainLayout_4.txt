@@ -1,0 +1,1 @@
+notify unsaved route changes, warns users about potential data loss when modifying routes with pending changes, user. attempt to edit new route while having unsaved changes, display warning dialog.

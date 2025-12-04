@@ -1,0 +1,1 @@
+cancel active mission, terminate currently executing mission and halt all associated uav operations, mission planner. user initiates cancellation of ongoing mission. active mission must be in progress.

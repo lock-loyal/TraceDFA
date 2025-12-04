@@ -1,0 +1,1 @@
+monitor waypoint completion, track when uav reaches designated waypoints during flight, system. trigger message upon reaching each predefined waypoint.

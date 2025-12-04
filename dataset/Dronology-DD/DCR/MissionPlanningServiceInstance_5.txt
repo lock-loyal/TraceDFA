@@ -1,0 +1,1 @@
+coordinate mission synchronization, maintain synchronization of uavs participating in active missions, system. track uav status, update synchronization manager.

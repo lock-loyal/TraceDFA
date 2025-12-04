@@ -1,0 +1,1 @@
+execute predefined mission plans, allows executing predefined mission plans specified in json, system. parse mission plan from json, execute coordinated drone operations.

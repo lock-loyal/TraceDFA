@@ -1,0 +1,1 @@
+monitor battery voltage at checkpoints, record battery voltage at specific checkpoints during flight simulation, system. trigger checkpoint check during flight, log current voltage level.

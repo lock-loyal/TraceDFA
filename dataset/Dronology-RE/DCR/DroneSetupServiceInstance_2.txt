@@ -1,0 +1,1 @@
+deactivate drone, unregister drone and cancel pending flight plans, drone setup operator. drone setup operator unregisters drone and cancels pending flight plans.

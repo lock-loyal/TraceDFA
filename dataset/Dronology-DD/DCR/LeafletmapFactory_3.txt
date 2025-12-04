@@ -1,0 +1,1 @@
+integrate external map tile services, utilize thirdparty tile services for rendering geographical data, system. fetch map tiles from configured external service urls.

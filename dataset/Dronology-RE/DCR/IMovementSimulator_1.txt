@@ -1,0 +1,1 @@
+simulate movement steps, simulate drone movement towards target coordinates in incremental steps, movement simulator. movement simulator calculates drone position changes in incremental steps towards target.

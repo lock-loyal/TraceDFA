@@ -1,0 +1,1 @@
+initiate uav takeoff, enable users to command uavs to take off and reach specified altitude, flight operator. command uav to take off and ascend to defined altitude.

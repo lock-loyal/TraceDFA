@@ -1,0 +1,1 @@
+service connection handling, manage service availability indicators during remote communication failures, system administrator. display connectivity status when backend services become unavailable.

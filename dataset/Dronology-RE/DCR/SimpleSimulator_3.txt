@@ -1,0 +1,1 @@
+voltage monitoring, retrieve current battery voltage level during simulation runtime, system monitoring. voltage monitoring provides realtime battery level information.

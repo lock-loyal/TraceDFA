@@ -1,0 +1,1 @@
+configure safety info, provide optional safetyrelated information for drone operations, safety officer. safety officer can configure optional safety information postinitialization.

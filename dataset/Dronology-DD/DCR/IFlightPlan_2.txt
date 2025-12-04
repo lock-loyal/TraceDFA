@@ -1,0 +1,1 @@
+track flight plan status, monitor whether the flight plan is in progress or completed, system. check flight plan status as flying or completed.

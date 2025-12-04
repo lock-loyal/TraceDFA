@@ -1,0 +1,1 @@
+categorize flight control commands for reminds routing, classify commands like takeoff or goto into flightcontrol category for proper event distribution, system. map command types to flightcontrol scope, route through designated probes.

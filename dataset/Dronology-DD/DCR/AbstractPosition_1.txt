@@ -1,0 +1,1 @@
+wgs84 position reckoning, utilize wgs84 reference system for position reckoning and coordinate conversions, system. convert positions between lla, nvector, and pvector coordinate systems using wgs84 standard.

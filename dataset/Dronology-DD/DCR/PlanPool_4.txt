@@ -1,0 +1,1 @@
+cancel pending flight plans, remove all pending flight plans from queue, system. clear pending plans list, log cancellation.

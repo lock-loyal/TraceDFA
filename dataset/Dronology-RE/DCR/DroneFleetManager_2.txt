@@ -1,0 +1,1 @@
+drone availability check, check if any drones are available for mission assignments, mission dispatcher. check availability status of drones.

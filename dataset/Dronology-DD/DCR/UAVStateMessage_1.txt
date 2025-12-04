@@ -1,0 +1,1 @@
+track uav location, monitor and record uav's current geographical coordinates, system. continuously update and store uav's latitude, longitude, and altitude from state messages.

@@ -1,0 +1,1 @@
+forward uav monitoring messages to reminds, transmits uav monitoring messages to reminds system for tracking, system. capture monitoring messages, convert into events, transmit via dedicated probes.

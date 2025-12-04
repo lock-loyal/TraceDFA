@@ -1,0 +1,1 @@
+view switching, allow users to switch between active flights and flight routes views via navigation menu, operator. user selects active flights or flight routes menu item to display respective section.

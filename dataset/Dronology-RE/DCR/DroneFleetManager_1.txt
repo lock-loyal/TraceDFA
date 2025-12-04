@@ -1,0 +1,1 @@
+drone registration, register individual drones with unique identifiers to the fleet, drone fleet manager. register individual drones with unique identifiers, duplicates prohibited.

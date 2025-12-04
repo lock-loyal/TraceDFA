@@ -1,0 +1,1 @@
+unregister drone connections, remove registered ground station connections and deactivate associated drones, system administrator. ground station disconnects, system removes connection and deactivates linked drones.

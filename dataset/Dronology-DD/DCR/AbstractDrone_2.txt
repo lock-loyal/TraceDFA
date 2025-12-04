@@ -1,0 +1,1 @@
+set home base location, establish uav's designated home base coordinates, system. configure home base location for automatic return operations.

@@ -1,0 +1,1 @@
+execute single waypoint tasks, enables uav to fly to a specified single waypoint as part of mission tasks, system. create flight plan containing single waypoint, assign to uav.

@@ -1,0 +1,1 @@
+manage favorite rest points, allow tourist to add/remove favorite rest points, tourist. select rest point as favorite, save selection, remove favorite when needed, update favorites list, display saved favorites. system maintains favorites list.

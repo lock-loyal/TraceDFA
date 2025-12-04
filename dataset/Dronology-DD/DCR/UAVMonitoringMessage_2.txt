@@ -1,0 +1,1 @@
+associate monitoring messages with uav and ground station, links each monitoring message to specific uav and originating ground station, system. include uavid and groundstationid in monitoring message metadata.

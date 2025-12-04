@@ -1,0 +1,1 @@
+process state messages, parse and dispatch incoming state messages from uavs for status updates, ground station manager. read incoming messages, parse into state messages, dispatch to status update queue.

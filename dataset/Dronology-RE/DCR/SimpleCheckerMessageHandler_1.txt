@@ -1,0 +1,1 @@
+geofence monitoring, monitor uav location against predefined geofence boundaries, monitoring system. check if uav location is within geofence during flight, trigger alert on breach. uav location exceeds geofence boundaries, system triggers emergency stop.

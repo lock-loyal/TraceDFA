@@ -1,0 +1,1 @@
+adjust data refresh rate, configure frequency of ui data updates from backend systems, system administrator. administrator selects refresh rate value to control update intervals.

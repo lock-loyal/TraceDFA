@@ -1,0 +1,1 @@
+monitoring message subscription, enable external systems to subscribe for receiving drone monitoring messages, monitoring system. external systems register message handlers to receive realtime drone monitoring data.

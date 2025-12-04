@@ -1,0 +1,1 @@
+highlight selected uavs, distinguish selected uavs using unique icons for focused and checked states, real time flight ui. focused uav displays focused icon, checked uavs show selected icon.

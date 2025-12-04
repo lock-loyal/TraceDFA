@@ -1,0 +1,1 @@
+view site list, display list of cultural or rest points in table format, user. activate table view, system loads data into table model, show table with site name, city and distance columns. system calculates distance based on current location.

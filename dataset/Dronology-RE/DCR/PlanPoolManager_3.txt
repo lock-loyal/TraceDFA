@@ -1,0 +1,1 @@
+monitor plan completion, check if current flight plan is completed and update status accordingly, flight plan monitor. flight plan marked as completed when execution finishes.

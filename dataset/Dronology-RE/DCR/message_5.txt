@@ -1,0 +1,1 @@
+mode change notification, notify ground station when flight mode is changed, drone operator. drone sends mode change message with new mode name upon mode transition.

@@ -1,0 +1,1 @@
+manage rest point advertisement, allow agency operator to manage advertisement for rest point, agency operator. access advertisement management functionality, create or edit advertisement content, submit for approval, publish advertisement, notify successful publication. advertisement must comply with content policy.

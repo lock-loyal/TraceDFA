@@ -1,0 +1,1 @@
+retrieve flight status information, provides user access to realtime flight data for monitoring, user. request flight info, display status details.

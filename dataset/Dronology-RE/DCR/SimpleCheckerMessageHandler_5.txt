@@ -1,0 +1,1 @@
+emergency stop activation, automatically trigger emergency stop procedure on geofence violation, safety controller. geofence breach detected, system initiates emergency stop command.

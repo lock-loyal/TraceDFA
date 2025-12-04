@@ -1,0 +1,1 @@
+receive and process uav state messages, handle incoming uav state messages from monitoring system, system. receive uav state messages, forward to reminds connector for processing.

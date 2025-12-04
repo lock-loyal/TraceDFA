@@ -1,0 +1,1 @@
+handle missing scenario error, prevent activation of nonexistent scenarios by checking availability, system. scenario must exist in storage before activation.

@@ -1,0 +1,1 @@
+log flight plan events, record flight plan start and completion times with timestamps, system. log start and completion events with formatted timestamps.

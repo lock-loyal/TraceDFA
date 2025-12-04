@@ -1,0 +1,1 @@
+adjust uav ground speed, modifies uav's horizontal movement speed during flight, system. send set_groundspeed command with new speed value.

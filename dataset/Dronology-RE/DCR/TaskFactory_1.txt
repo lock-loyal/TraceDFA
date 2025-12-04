@@ -1,0 +1,1 @@
+create route task, generate route task for uav to follow predefined path, mission planner. mission planner generates route task for uav to follow predefined path.

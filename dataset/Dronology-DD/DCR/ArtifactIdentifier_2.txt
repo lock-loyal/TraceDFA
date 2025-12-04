@@ -1,0 +1,1 @@
+attach monitoring handlers to artifacts, associate handlers with specific artifact identifiers, system. attach handlers to artifacts via identifiers.

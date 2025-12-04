@@ -1,0 +1,1 @@
+command serialization, serialize drone commands into json format for transmission to ground control system, command processing. each command is converted into json format.

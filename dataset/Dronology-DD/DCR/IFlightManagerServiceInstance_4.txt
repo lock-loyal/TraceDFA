@@ -1,0 +1,1 @@
+cancel pending flight plans, enables user to remove queued flight plans for a uav, user. select uav, cancel pending flight plans.

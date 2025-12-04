@@ -1,0 +1,1 @@
+map operations grouping, organize maprelated controls in dedicated panel with descriptive labels, ui designer. map view operations grouped under labeled section with follow and view buttons.

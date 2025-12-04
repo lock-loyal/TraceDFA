@@ -1,0 +1,1 @@
+inair mode activation, switch uav to inair mode upon receiving 'guided' command, system. receive 'guided' command, set flight mode to in_air.

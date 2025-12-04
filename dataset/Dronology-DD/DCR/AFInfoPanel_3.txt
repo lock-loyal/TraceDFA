@@ -1,0 +1,1 @@
+bulk uav selection, allows selecting/deselecting all uavs via single button, user. click select/deselect all button to toggle all checkboxes.

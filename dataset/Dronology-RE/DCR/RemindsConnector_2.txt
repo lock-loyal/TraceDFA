@@ -1,0 +1,1 @@
+categorize monitoring messages, categorize incoming messages into predefined scopes for event routing, monitoring system. messages categorized into scopes like flight control or route planning.

@@ -1,0 +1,1 @@
+monitoring dashboard initialization, launch monitoring interface displaying subscribed event categories, monitoring operator. monitoring interface launches and displays active event subscriptions.

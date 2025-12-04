@@ -1,0 +1,1 @@
+view convention history, allow agency operator to view convention history from selected rest point, agency operator. user accesses historical conventions feature, system retrieves convention data from selected restaurant, system displays convention history for selected restaurant, connection interruption to etour server.

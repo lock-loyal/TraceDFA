@@ -1,0 +1,1 @@
+publish landing waypoints to monitoring system, send landing waypoint information to monitoring system for tracking, system. publish waypoint messages to monitoring system upon task creation.

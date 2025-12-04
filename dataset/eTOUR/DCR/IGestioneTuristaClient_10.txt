@@ -1,0 +1,1 @@
+view visited rest points, allow tourist to see list of visited rest points, tourist. request visited rest points display, system retrieves visit history, display list of visited rest points. data must reflect authenticated tourist visit history.

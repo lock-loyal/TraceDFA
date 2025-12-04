@@ -1,0 +1,1 @@
+return uav to home location, activates returntohome procedure via dedicated button in active flight panel, user. click return home button to cancel routes and initiate landing.

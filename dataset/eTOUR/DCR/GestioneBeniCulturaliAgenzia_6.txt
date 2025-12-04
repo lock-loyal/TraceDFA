@@ -1,0 +1,1 @@
+remove tag from cultural asset, allow agency operator to dissociate tag from cultural asset, agency operator. select cultural asset, choose existing tag, confirm removal, system verifies tag exists for asset, delete tag relationship, notify successful tag removal. system maintains tag relationships for other assets.

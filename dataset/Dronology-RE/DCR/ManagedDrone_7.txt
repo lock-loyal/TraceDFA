@@ -1,0 +1,1 @@
+altitude control, set and validate target altitude before takeoff, flight operator. set and validate target altitude before takeoff, ensure nonzero altitude.

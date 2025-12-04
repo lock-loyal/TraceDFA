@@ -1,0 +1,1 @@
+handle monitoring messages, receive and process monitoring messages containing uav sensor data, monitoring system. monitoring messages containing sensor data are received and processed.

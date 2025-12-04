@@ -1,0 +1,1 @@
+adjust monitoring frequency, set frequency for drone state monitoring updates, monitoring system. operator specifies monitoring interval in seconds or milliseconds.

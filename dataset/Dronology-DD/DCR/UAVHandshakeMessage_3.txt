@@ -1,0 +1,1 @@
+define home position for uav operations, set home coordinates as reference point for uav returntohome operations, system. home coordinates must be valid lla coordinates.

@@ -1,0 +1,1 @@
+retrieve tourist details, allow system to fetch full tourist profile by identifier, system. request tourist data by id, retrieve complete profile including preferences, display or process retrieved information. system ensures accurate data retrieval.

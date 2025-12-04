@@ -1,0 +1,1 @@
+assign tasks to individual uavs, allocate specific tasks to uavs within a mission plan, system. select uav, add task to its mission plan.

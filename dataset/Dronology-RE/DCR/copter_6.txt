@@ -1,0 +1,1 @@
+rtk correction, send realtime kinematic adjustment data to drone for gps accuracy, drone operator. fragment rtk data into packets with sequence numbers.

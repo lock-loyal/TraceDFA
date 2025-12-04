@@ -1,0 +1,1 @@
+delete existing file items, supports removal of file items from service management, system. select item for deletion, remove from storage and update registries.

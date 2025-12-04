@@ -1,0 +1,1 @@
+view menu dishes, allow user to browse available dishes in restaurant menu, user. access restaurant menu section, system retrieves and displays list of dishes with details, user selects specific dish, system shows detailed information. system displays dishes grouped by category when available.

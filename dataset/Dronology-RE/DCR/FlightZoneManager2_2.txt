@@ -1,0 +1,1 @@
+takeoff clearance, manage uav takeoff sequence by checking altitude permissions and airspace capacity, flight zone manager. uav awaits takeoff clearance until altitude permissions granted and maximum inair limit not exceeded.

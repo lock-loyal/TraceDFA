@@ -1,0 +1,1 @@
+service information retrieval, retrieve detailed information about all registered services, administrator. request service info list, receive list with service details.

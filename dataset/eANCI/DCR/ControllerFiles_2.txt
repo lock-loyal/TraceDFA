@@ -1,0 +1,1 @@
+invalid file upload, handle invalid file upload exceptions by redisplaying form, employee. system detects invalid file type or size exceeding limit, displays error message, employee reviews error and retries upload, exit when form is redisplayed with error notification, extends upload change of residence request documents use case.

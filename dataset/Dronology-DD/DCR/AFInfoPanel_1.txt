@@ -1,0 +1,1 @@
+display active uavs, shows active uavs with status, battery, location, and speed info, user. retrieve active uav list from server, display realtime status updates.

@@ -1,0 +1,1 @@
+process multiple message types concurrently, handles state messages, monitoring data and commands through parallel processing, system. utilize thread pool to concurrently process status updates, monitoring data and command delivery.

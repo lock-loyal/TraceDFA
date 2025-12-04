@@ -1,0 +1,1 @@
+safety diversion handling, diverts drone to roundabout path upon safety trigger, system. safety trigger detected, divert drone to predefined roundabout path.

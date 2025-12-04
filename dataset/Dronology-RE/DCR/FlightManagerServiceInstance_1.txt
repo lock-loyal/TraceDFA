@@ -1,0 +1,1 @@
+flight planning, create flight plans with waypoints for uavs, flight manager. users create flight plans specifying waypoints for uav navigation.

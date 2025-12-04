@@ -1,0 +1,1 @@
+handle transmission errors, catch and log exceptions during event transmission attempts, monitoring system. transmission errors logged without stopping processing.

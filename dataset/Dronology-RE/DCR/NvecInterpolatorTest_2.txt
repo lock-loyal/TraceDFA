@@ -1,0 +1,1 @@
+target snapping, snap to target position when remaining distance is less than travel distance, simulation engine. travel distance exceeds remaining distance to target, drone position updates to target location.

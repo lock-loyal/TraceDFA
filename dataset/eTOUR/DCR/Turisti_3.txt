@@ -1,0 +1,1 @@
+activate or deactivate tourist, allow agency operator to toggle activation status of a tourist account, agency operator. select a tourist from the list, click enable/disable button, confirm action, update status in the system, notify successful activation or deactivation. system updates status and reflects change in realtime.

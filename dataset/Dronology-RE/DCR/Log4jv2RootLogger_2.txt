@@ -1,0 +1,1 @@
+distribute log messages, broadcast log messages to all registered appenders based on severity level, logging system. broadcast log messages to registered appenders.

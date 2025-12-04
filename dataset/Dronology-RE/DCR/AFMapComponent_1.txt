@@ -1,0 +1,1 @@
+display active flights, visualize active flight routes and realtime drone positions on a map, flight monitoring operator. flight routes displayed as connected waypoints, drones shown as markers with current coordinates.

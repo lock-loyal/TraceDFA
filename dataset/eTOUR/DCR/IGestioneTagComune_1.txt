@@ -1,0 +1,1 @@
+view tag list, allow operator to retrieve all available tags from database, operator. activate tag management feature, system fetches and displays complete list of tags. system responds within 5 seconds.

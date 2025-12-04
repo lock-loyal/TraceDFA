@@ -1,0 +1,1 @@
+plan uav flight, assign flight plans to uavs including ordered waypoints for navigation, flight operator. flight operator assigns flight plan with ordered waypoints to uav.

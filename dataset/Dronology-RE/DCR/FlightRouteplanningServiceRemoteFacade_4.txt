@@ -1,0 +1,1 @@
+flight route category access, expose flight route category information to remote clients, remote client. remote clients access flight route category information.

@@ -1,0 +1,1 @@
+enable autozoom to route, automatically adjust map viewport to display entire route when selected, user. check zoom to route checkbox for automatic viewport adjustment.

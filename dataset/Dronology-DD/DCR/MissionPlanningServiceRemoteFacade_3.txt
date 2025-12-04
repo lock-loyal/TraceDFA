@@ -1,0 +1,1 @@
+remote mission execution, facilitates execution of mission plans through remote service interface, system. accept mission plan via remote call, forward to mission planning service.

@@ -1,0 +1,1 @@
+retrieve current flight information remotely, enables remote clients to access realtime flight status of uavs, remote client. request flight details for specific uav id.

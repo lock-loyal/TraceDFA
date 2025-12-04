@@ -1,0 +1,1 @@
+cancel active mission, cancel currently active mission and stop all associated uav operations, mission supervisor. cancel active mission and stop all associated uav operations.

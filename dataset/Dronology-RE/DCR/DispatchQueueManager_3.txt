@@ -1,0 +1,1 @@
+safety validation, validate uav safety information during registration, safety validator. uav handshake messages require successful safety case validation before registration.

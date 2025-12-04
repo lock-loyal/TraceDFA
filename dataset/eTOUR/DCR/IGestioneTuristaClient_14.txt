@@ -1,0 +1,1 @@
+add favorite rest point, allow tourist to mark rest point as favorite, tourist. select rest point to favorite, confirm action, system adds to favorites, notify successful addition. same rest point cannot be added multiple times.

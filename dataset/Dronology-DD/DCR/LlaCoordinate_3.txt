@@ -1,0 +1,1 @@
+altitude reference to wgs84 ellipsoid, define altitude measurements relative to wgs84 reference ellipsoid surface, system. altitude represents meters above wgs84 ellipsoid.

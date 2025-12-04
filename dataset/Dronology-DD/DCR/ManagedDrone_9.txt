@@ -1,0 +1,1 @@
+track and enforce safety modes, manage safety modes such as normal and halted states, system. set safety mode based on commands or conditions, enforce mode restrictions.

@@ -1,0 +1,1 @@
+generate plan change messages, create messages when uav flight plans are added modified or removed, flight monitoring system. generate messages when uav flight plans are added, modified, or removed.

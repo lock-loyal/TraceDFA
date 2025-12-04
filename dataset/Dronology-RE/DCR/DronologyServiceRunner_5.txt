@@ -1,0 +1,1 @@
+handle startup exceptions, capture and log errors during service initialization, system administrator. errors during service startup are captured and logged.

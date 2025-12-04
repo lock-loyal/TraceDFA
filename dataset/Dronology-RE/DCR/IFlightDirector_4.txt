@@ -1,0 +1,1 @@
+takeoff and landing readiness, verify operational conditions before permitting takeoff or landing actions, flight director. system verifies operational status before enabling takeoff or landing commands.

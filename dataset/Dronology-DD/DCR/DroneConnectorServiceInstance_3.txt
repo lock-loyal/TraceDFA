@@ -1,0 +1,1 @@
+unregister drones on ground station disconnection, remove associated drones when ground station connection terminates, system. ground station disconnects, unregister all linked drones.

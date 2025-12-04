@@ -1,0 +1,1 @@
+cancel pending plans, remove all pending flight plans assigned to a specific uav, flight plan manager. pending plans for selected uav are removed from queue.

@@ -1,0 +1,1 @@
+emergency hover, trigger all uavs to hover in place during emergency situations, uav operator. user clicks hover button to command all uavs to hover.

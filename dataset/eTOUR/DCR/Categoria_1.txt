@@ -1,0 +1,1 @@
+manage category terms, allow system to store and retrieve term frequencies, distances and relevances for a category, system. add term to category, assign frequency distance and relevance values, update term values, check term existence, retrieve term data. system ensures valid term entry with nonnull values.

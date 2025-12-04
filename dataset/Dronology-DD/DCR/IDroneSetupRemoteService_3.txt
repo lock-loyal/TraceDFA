@@ -1,0 +1,1 @@
+track drone status changes, enables notification upon changes in drone status, user. register listener to receive status change updates.

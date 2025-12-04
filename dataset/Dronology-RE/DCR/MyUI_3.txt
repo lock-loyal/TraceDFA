@@ -1,0 +1,1 @@
+multidrone selection, select multiple drones to display their status and positions simultaneously, operator. operator selects multiple drones, map displays all selected drones.

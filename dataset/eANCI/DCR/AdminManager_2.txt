@@ -1,0 +1,1 @@
+search administrator, allow administrator to find administrator by name, administrator. administrator accesses search function, system displays name entry fields, administrator enters name and submits, system displays matching administrators, exit when results are displayed or none found, administrator must be authenticated in system.

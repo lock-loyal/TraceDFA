@@ -1,0 +1,1 @@
+remove favorite cultural asset, allow tourist to delete cultural asset from favorites, tourist. select favorite cultural asset to remove, confirm action, system deletes from favorites, notify successful removal. asset must exist in favorites list.

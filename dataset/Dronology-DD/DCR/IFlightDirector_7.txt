@@ -1,0 +1,1 @@
+update flight path dynamically, enables modification of waypoints during flight operations, system. add or set new waypoints while flight is active.

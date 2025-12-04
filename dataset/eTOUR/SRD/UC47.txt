@@ -1,0 +1,1 @@
+modify tourist data, allow tourist to modify account data, tourist. access modification functionality, system displays data in form, edit form fields and submit, validate modified data, confirm changes, save updated data, notify successful modification. system implements input validation to prevent invalid data submission.

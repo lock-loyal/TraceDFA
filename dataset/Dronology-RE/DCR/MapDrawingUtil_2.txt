@@ -1,0 +1,1 @@
+update drone positions, dynamically update uav icons on the map reflecting realtime coordinates, real time flight ui. uav icons update positions when location changes.

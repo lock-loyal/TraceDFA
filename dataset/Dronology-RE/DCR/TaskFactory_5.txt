@@ -1,0 +1,1 @@
+plan landing task, establish landing task for uav at designated coordinate, mission planner. establish landing task for uav at designated coordinate.

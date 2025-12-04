@@ -1,0 +1,1 @@
+incorrect data, handle invalid administrator registration inputs by displaying error, administrator. system shows error message for invalid/missing fields, administrator reviews data, system redisplays form with validation hints, exit when corrected submission occurs, extends registration use case for data correction.

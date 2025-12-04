@@ -1,0 +1,1 @@
+command redundancy handling, implements command resending capability for failed transmissions, system. detect failed command transmission, automatically resend last command.

@@ -1,0 +1,1 @@
+view cultural asset feedback, allow user to retrieve feedback related to a cultural asset, user. select cultural asset, system fetches and displays all feedback entries associated with selected cultural asset. system completes operation within 5 seconds.

@@ -1,0 +1,1 @@
+remote service access, provides clients access to specific remote services by service type, client. request service by class, system returns service instance.

@@ -1,0 +1,1 @@
+create flight route with waypoints, allows user to create flight routes by defining waypoints and metadata, user. define waypoints, set category and description, save route with creation timestamp.

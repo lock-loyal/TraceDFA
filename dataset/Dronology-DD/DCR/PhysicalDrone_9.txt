@@ -1,0 +1,1 @@
+verify waypoint proximity, system checks distance to target waypoint to determine arrival, system. calculate distance to target, mark reached when within threshold.

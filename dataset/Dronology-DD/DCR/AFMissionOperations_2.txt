@@ -1,0 +1,1 @@
+cancel active mission, enables user to cancel the currently active mission via a dedicated button, user. click cancel mission button, confirm cancellation.

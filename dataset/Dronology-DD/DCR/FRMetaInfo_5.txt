@@ -1,0 +1,1 @@
+edit route name and description via doubleclick, modify route metadata by doubleclicking labels in info panel, user. doubleclick name or description field, enter edit mode, save on focus loss.

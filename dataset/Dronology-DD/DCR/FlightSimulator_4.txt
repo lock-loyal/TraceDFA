@@ -1,0 +1,1 @@
+update uav coordinates during flight, adjust latitude and longitude based on computed increments, system. calculate new position using step size and angle, set updated coordinates.

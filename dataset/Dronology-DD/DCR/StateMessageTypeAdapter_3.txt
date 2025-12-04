@@ -1,0 +1,1 @@
+monitor uav battery metrics, extracts battery current, voltage, and level from state messages, system. parse battery status section of messages to obtain current, voltage, level values.

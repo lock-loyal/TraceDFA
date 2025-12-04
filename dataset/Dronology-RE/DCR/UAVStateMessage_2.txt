@@ -1,0 +1,1 @@
+track flight mode, monitor uav's active flight mode such as guided or land, monitoring service. active flight modes include guided, land.

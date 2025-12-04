@@ -1,0 +1,1 @@
+landing ascent monitoring, track ascent target achievement during landing phase, mission synchronization manager. system monitors uav reaching ascent target during landing.

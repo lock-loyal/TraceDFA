@@ -1,0 +1,1 @@
+command timestamping, record timestamp when command is transmitted to drone, command processing. command transmission time is recorded.

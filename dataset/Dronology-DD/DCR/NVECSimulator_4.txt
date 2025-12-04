@@ -1,0 +1,1 @@
+convert geographic coordinates to nvector, transforms latitude/longitude/altitude coordinates to nvector representation for flight simulation, system. convert lla coordinates to nvector when setting flight path.

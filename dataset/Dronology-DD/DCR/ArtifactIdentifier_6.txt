@@ -1,0 +1,1 @@
+monitor attached items per artifact, track items associated with each artifact identifier, system. maintain collection of items attached to each identifier.

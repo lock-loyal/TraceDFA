@@ -1,0 +1,1 @@
+virtual drone initialization, initialize virtual drone instances with specified id type and geographical coordinates, virtual drone fleet manager. virtual drone instances initialized with unique id type latitude longitude and altitude, manager assigns coordinates and activates monitoring.

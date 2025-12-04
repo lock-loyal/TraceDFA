@@ -1,0 +1,1 @@
+control arming state, arm or disarm drone via command, flight operator. operator sends boolean command to change arming state.

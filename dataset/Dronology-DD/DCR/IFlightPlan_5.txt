@@ -1,0 +1,1 @@
+enforce flight zone safety, prevent flight plan status changes that violate flight zone constraints, system. flight zone exceptions block invalid status transitions.

@@ -1,0 +1,1 @@
+edit tourist data, allow agency operator to modify tourist account details, agency operator. select a tourist, click edit button, update required fields, save changes, system validates and persists updated data. system ensures no duplicate usernames or invalid contact information.

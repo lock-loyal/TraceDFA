@@ -1,0 +1,1 @@
+ui layout organization, structure user interface with navigation bar containing controls and map sections, operator. navigation bar organizes interface into controls panel and map display areas.

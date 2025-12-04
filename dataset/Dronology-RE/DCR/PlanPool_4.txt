@@ -1,0 +1,1 @@
+plan cancellation, remove all pending flight plans from queue, flight plan operator. pending plans cleared upon cancellation request.

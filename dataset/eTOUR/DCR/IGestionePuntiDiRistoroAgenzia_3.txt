@@ -1,0 +1,1 @@
+update rest point, allow agency operator to modify existing rest point data, agency operator. select rest point, activate edit functionality, modify form fields and submit, validate changes, save updated data. system ensures data consistency after update.

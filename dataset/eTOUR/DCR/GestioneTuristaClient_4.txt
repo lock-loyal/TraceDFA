@@ -1,0 +1,1 @@
+modify generic preferences, allow tourist to update existing preferences, tourist. retrieve current preferences, edit values, submit changes, validate modifications, update stored preferences, notify success. system ensures data integrity during update.

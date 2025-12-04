@@ -1,0 +1,1 @@
+retrieve subscribed handlers, obtain all message handlers subscribed to a specific artifact's monitoring messages, monitoring manager. monitoring manager retrieves handlers subscribed to an artifact's messages.

@@ -1,0 +1,1 @@
+unregister inactive ground station connections, remove inactive or terminated ground station connections from active registry, system. identify inactive ground station by id, remove from registered connections.

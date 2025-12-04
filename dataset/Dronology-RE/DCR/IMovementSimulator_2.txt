@@ -1,0 +1,1 @@
+define flight path, set flight path by specifying current position and target coordinates for drone movement, movement simulator. flight path defined by current position and target coordinates.

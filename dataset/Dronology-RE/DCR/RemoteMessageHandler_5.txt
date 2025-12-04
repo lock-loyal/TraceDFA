@@ -1,0 +1,1 @@
+forward state changes, notify connected components about changes in uav operational state, state change handler. state change handler notifies components upon receiving uav state messages.

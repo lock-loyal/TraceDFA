@@ -1,0 +1,1 @@
+sequential waypoint synchronization, requires uavs to reach intermediate waypoints and confirm before proceeding, system. uavs reach ascent waypoint, trigger sync, reach lateral waypoint, trigger sync, then descend to final target.

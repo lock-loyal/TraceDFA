@@ -1,0 +1,1 @@
+display realtime uav positions on map, updates map to show current positions of all active uavs during flight monitoring, system. continuously update map with latest uav coordinates during active flights.

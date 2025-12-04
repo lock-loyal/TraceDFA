@@ -1,0 +1,1 @@
+monitor uav plan changes, track and log changes to uav flight plans for internal monitoring, system. capture plan change events with uavid, flightid, timestamps, and type.

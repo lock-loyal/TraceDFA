@@ -1,0 +1,1 @@
+flight status aggregation, compile flight status information including current awaiting and completed flights, flight monitoring ui. flight monitoring ui displays current awaiting and completed flights.

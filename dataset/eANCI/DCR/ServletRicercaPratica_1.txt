@@ -1,0 +1,1 @@
+search by application id, allow employee to search for application using unique code, employee. employee accesses application search form, enters application code, system retrieves application details, employee views application data, employee must be authenticated, exit conditions include displaying application details or invoking invalid data use case if code does not exist.

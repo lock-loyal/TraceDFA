@@ -1,0 +1,1 @@
+manage cultural asset, allow agency operator to manage cultural assets, agency operator. access cultural asset management interface, view list of cultural assets, perform actions like add, edit, delete, search cultural assets by name or tags, system displays operation results, handle server communication errors. system must respond within 5 seconds for all operations.

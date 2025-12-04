@@ -1,0 +1,1 @@
+simulate incremental uav movement, update position gradually towards target coordinates, system. calculate movement steps, update coordinates iteratively.

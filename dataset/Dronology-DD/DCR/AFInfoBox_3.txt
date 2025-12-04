@@ -1,0 +1,1 @@
+toggle hover in place mode for uav, enables switching hover mode via toggle switch in active flight info box, user. flip hover switch to activate/deactivate position holding.

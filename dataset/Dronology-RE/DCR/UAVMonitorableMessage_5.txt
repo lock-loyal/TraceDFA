@@ -1,0 +1,1 @@
+geofence violation, identify and log fence breach incidents during flights, safety monitor. uav breaches geofence boundary, system triggers violation alert with location data.

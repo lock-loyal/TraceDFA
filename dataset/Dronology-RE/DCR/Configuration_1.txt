@@ -1,0 +1,1 @@
+configure map display, set default geographic coordinates and zoom level for initial map view, system administrator. administrator sets map center coordinates and default zoom level for initial display.

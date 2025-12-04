@@ -1,0 +1,1 @@
+registration, allow guest user to create a new account, guest user. activate logging feature, view registration form, fill form and submit, validate data, confirm submission, create new account with entered data, notify successful registration, user cancels operation, handle server connection interruption.

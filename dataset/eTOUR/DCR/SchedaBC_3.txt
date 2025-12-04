@@ -1,0 +1,1 @@
+view cultural asset statistics, allow agency operator to access statistical data, agency operator. open cultural asset tab, navigate to statistics section, system displays monthly and total visitor statistics, rating distribution with star visualization. statistics include votes count and average rating.

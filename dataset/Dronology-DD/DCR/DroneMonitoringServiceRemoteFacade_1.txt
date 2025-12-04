@@ -1,0 +1,1 @@
+subscribe to monitoring messages, allows clients to subscribe to all drone monitoring messages, client. register monitoring message handler to receive all messages.

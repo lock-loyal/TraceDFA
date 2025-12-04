@@ -1,0 +1,1 @@
+monitor realtime uav state, parses incoming uav state messages to extract location, attitude, velocity, system. parse uav state messages, extract location, attitude, velocity data.

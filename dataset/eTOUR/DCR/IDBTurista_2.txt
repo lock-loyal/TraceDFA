@@ -1,0 +1,1 @@
+modify tourist, allow agency operator to update tourist information, agency operator. select tourist record, activate modification feature, edit form fields, submit changes, update tourist data in database, notify successful modification. system ensures data consistency.

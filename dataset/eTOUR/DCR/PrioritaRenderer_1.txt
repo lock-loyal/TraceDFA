@@ -1,0 +1,1 @@
+set priority, allow agency operator to assign priority level to news items, agency operator. activate priority setting feature, display priority slider, select priority value between 1 and 5, confirm selection, update news item with selected priority. system validates priority range and highlights selection.

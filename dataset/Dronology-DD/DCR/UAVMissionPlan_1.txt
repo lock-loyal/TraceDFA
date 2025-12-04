@@ -1,0 +1,1 @@
+create mission plan with tasks, allows mission planner to create mission plans containing routes, waypoints, takeoff, landing, and synchronization tasks, mission planner. define sequence of tasks including routes, waypoints, takeoff, landing, and synchronization points.

@@ -1,0 +1,1 @@
+incorrect data, handle invalid input during residence declaration, citizen. system redisplays form with error messages for invalid fields, citizen corrects entries and resubmits, exit when valid submission occurs, extends residence change use case.

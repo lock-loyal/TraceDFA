@@ -1,0 +1,1 @@
+waypoint management, add or remove waypoints to adjust flight route paths, flight route editor. add or remove waypoints from existing flight routes.

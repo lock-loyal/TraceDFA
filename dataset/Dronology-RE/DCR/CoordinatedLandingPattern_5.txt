@@ -1,0 +1,1 @@
+mission monitoring, publish waypoints to monitoring system during landing pattern execution, mission planner. publish each waypoint to monitoring system when reached.

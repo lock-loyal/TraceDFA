@@ -1,0 +1,1 @@
+manage restaurant operator account, allow restaurant operator to maintain personal information, restaurant operator. access account management feature, view current details in form, edit required fields, submit changes, validate updated data, save modifications, notify successful update. system enforces data validation rules to prevent incorrect submissions.

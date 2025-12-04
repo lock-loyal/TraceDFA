@@ -1,0 +1,1 @@
+manage drone flight modes, track and update the current flight mode of a drone, system. handle transitions between on_ground, awaiting_takeoff_clearance, taking_off, flying, in_air, landing, user_controlled.

@@ -1,0 +1,1 @@
+implement emergency stop functionality, system provides emergency stop capability to immediately halt uav operations, system. trigger emergency stop, immediately halt uav movement and operations.

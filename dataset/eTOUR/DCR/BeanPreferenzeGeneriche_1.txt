@@ -1,0 +1,1 @@
+manage general preferences, allow tourist to set application preferences, tourist. activate preferences management, view preferences form, adjust font size, select font type, choose theme, save settings, system applies selected preferences, user cancels operation. preferences are saved persistently for future sessions.

@@ -1,0 +1,1 @@
+flight route definition, define flight routes as ordered sequences of waypoints for uav navigation, flight route manager. flight routes created/modified as ordered waypoint sequences.

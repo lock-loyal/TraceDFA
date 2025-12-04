@@ -1,0 +1,1 @@
+automatic map centering, center map view on average position of selected uavs when exiting follow mode, active flights ui. map automatically centers on selected uavs' average position.

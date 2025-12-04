@@ -1,0 +1,1 @@
+refresh flight route list, update displayed routes after modifications or system changes, system. trigger refresh, fetch latest routes from backend, reload ui panel.

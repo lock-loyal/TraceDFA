@@ -1,0 +1,1 @@
+uav selection, allow users to select one or multiple uavs via checkboxes, flight monitoring operator. select uavs using checkboxes for subsequent operations.

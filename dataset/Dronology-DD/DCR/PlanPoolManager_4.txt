@@ -1,0 +1,1 @@
+cancel pending flight plans, allows cancellation of all pending flight plans for a specific uav, operator. select uav, cancel all pending flight plans.

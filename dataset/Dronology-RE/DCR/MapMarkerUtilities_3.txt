@@ -1,0 +1,1 @@
+insert intermediate waypoints, users add new waypoints between existing route points by clicking path segments, flight route planner. click existing flight path segment to insert new waypoint at clicked position, reorders subsequent waypoints.

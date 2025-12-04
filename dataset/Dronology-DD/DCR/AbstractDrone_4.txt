@@ -1,0 +1,1 @@
+maintain uav status information, manage and expose uav's current velocity and battery level, system. update velocity and battery level data through dedicated status object.

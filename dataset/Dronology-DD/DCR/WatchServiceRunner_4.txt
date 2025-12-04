@@ -1,0 +1,1 @@
+recursive directory monitoring, enable monitoring of nested subdirectories when configured, system administrator. configure watch service to include all subdirectories under specified path.

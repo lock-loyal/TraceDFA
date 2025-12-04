@@ -1,0 +1,1 @@
+coordinate modification, update assigned drone's starting position through coordinate adjustments, simulator setup manager. modify assigned drone's starting coordinates by adjusting latitude, longitude, or altitude values.

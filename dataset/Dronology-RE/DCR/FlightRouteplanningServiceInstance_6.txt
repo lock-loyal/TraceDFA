@@ -1,0 +1,1 @@
+calculate route distance, automatically compute total distance of flight routes based on waypoint coordinates, system. route distance calculated when loading routes from storage.

@@ -1,0 +1,1 @@
+timestamp command transmission, records exact time when command is dispatched, system. capture current system time when sending command.

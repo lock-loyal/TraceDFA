@@ -1,0 +1,1 @@
+display satellite map, provide satellite map layer for flight visualization, map viewer. users select satellite map layer to view geographical details.

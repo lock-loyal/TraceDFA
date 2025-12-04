@@ -1,0 +1,1 @@
+track realtime position, update and maintain current uav position in system, system. continuously update uav's latitude, longitude, and altitude coordinates.

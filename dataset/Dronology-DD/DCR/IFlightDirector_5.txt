@@ -1,0 +1,1 @@
+validate takeoff readiness, confirms uav readiness for takeoff before launch, system. perform checks via readytotakeoff method prior to takeoff.

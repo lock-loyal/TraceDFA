@@ -1,0 +1,1 @@
+check destination proximity during flight, verifies if drone has reached target coordinates within allowed distance threshold, system. compare current position to target after each movement step, trigger destination reached status.

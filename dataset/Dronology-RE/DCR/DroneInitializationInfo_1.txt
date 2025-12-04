@@ -1,0 +1,1 @@
+specify drone mode, select between virtual or physical mode during drone initialization, drone operator. drone operator selects virtual or physical mode during initialization. mode must be specified.

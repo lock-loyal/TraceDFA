@@ -1,0 +1,1 @@
+singleton logger access, provide single root logger instance for centralized logging control, logging system. access logging through single root instance.

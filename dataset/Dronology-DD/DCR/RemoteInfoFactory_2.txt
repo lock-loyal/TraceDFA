@@ -1,0 +1,1 @@
+flight plan information aggregation, collect flight plan details including assigned drone, waypoints, and timestamps into a structured format, system. aggregate flight plan details into flight info object for remote clients.

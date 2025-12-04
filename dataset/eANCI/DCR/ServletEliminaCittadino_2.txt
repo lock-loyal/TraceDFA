@@ -1,0 +1,1 @@
+replace family unit head, allow employee to assign new head when deleting current head, employee. system detects citizen being deleted is family unit head with multiple members, prompts employee to enter new head's identity card code, employee enters valid code, system updates family unit head, employee must provide valid identity card code for existing family member.

@@ -1,0 +1,1 @@
+flight route categorization, organize flight routes into predefined categories for structured access, system. assign each flight route to one or more predefined categories.

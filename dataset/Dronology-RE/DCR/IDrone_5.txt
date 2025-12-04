@@ -1,0 +1,1 @@
+adjust movement parameters, set ground speed and velocity components for drone movement, flight planner. flight planner updates speed or velocity values, drone adjusts movement accordingly.

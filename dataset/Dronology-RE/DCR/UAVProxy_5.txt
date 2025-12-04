@@ -1,0 +1,1 @@
+assign home location, define and retrieve home base coordinates for uav return operations, mission planner. define home coordinates for uav return functionality.

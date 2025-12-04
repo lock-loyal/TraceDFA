@@ -1,0 +1,1 @@
+detect collision events, identify and log collision occurrences during uav flights, system. monitor for collision events, generate alert message upon detection.

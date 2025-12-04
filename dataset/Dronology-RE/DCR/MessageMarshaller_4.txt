@@ -1,0 +1,1 @@
+command transmission, generate message when command is sent to uav, monitoring system. command sent to uav, system generates transmission message.

@@ -1,0 +1,1 @@
+forward uav state messages to reminds, transmits uav state messages to reminds system for monitoring, system. capture uav state messages, transform into transmittable events, send to reminds.

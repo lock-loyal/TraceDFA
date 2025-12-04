@@ -1,0 +1,1 @@
+search tourist, return list of tourist accounts based on specified criteria, agency operator. access tourist search functionality, display search form, fill form with search criteria and submit, process request, return matching tourist accounts.

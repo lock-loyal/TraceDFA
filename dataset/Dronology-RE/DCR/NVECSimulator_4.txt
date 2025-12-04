@@ -1,0 +1,1 @@
+movement interpolation, calculate intermediate positions between current and target coordinates per simulation step, path following system. calculate precise intermediate positions during each movement iteration.

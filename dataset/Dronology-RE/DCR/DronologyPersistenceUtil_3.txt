@@ -1,0 +1,1 @@
+waypoint persistence, map waypoint entities to xml elements during serialization, flight route manager. waypoint entities mapped to corresponding xml elements.

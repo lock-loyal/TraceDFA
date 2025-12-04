@@ -1,0 +1,1 @@
+register command handlers, manage drone command handlers for communication with physical or simulated drones, system. register command handler with unique id, prevent duplicate registrations. handler id must be unique.

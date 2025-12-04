@@ -1,0 +1,1 @@
+update family head, allow employee to designate new family head when current head changes unit, employee. employee enters new head's identity card code, system verifies code exists and updates family unit head, previous head's unit member count decreases, new unit count increases, exit on success or error if new head's identity code invalid.

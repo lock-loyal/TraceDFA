@@ -1,0 +1,1 @@
+add new cultural asset, allow agency operator to create new cultural asset entry, agency operator. activate new entry form, fill required details, submit form, validate data, store new cultural asset in database, notify successful creation. system must prevent duplicate entries.

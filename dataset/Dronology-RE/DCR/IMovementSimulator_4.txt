@@ -1,0 +1,1 @@
+destination reached check, determine if drone has reached final destination based on distance moved per time step, movement simulator. destination considered reached when cumulative movement meets threshold.

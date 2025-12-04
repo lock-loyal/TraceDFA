@@ -1,0 +1,1 @@
+record fence breach incidents, capture unauthorized uav entries into restricted zones, system. detect fence breach, generate message with breach details.

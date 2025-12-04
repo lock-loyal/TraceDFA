@@ -1,0 +1,1 @@
+initialize core services, start all core services required for dronology operations, system administrator. system administrator initiates startup sequence for core operational services.

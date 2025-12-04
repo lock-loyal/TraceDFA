@@ -1,0 +1,1 @@
+manage flight plan status transitions, enforce valid status transitions from planned to flying to completed, system. planned can transition to flying, flying to completed. invalid transitions throw exceptions.

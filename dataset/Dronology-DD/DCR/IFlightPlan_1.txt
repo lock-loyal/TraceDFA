@@ -1,0 +1,1 @@
+assign drone to flight plan, link a specific drone to execute the flight plan, system. flight plan must have a designated drone for execution, managed drone required for flight execution.

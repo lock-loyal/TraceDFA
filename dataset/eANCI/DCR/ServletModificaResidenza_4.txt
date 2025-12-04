@@ -1,0 +1,1 @@
+handle missing request files, manage absence of required residence change documents, employee. system detects missing pdf file for provided citizen id and date, displays error message prompting employee to verify input or contact citizen, exit when error page shown, extends search use case to cover file not found scenarios.

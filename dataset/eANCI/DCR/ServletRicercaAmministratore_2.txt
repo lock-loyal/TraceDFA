@@ -1,0 +1,1 @@
+invalid administrator id, handle nonexistent administrator id during search, administrator. system displays error message indicating id not found, administrator reads notification, system returns to search form, exit when form is redisplayed, extends search administrator use case to handle invalid id.

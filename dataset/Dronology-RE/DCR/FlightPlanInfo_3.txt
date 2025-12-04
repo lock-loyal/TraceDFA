@@ -1,0 +1,1 @@
+track flight duration, record start and end times for flight plan execution monitoring, flight manager. flight plan execution monitored via start and end times.

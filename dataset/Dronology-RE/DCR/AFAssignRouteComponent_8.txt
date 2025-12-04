@@ -1,0 +1,1 @@
+integrate realtime uav status, display current uav status and telemetry during route assignment, uav operator. interface shows battery level, coordinates, altitude, and health indicators.

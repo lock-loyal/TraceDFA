@@ -1,0 +1,1 @@
+flight termination check, determine when uav reaches target coordinates within movement threshold, navigation monitor. check remaining distance to target against movement threshold for termination.

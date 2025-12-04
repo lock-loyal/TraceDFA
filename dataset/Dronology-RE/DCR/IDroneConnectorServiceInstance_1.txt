@@ -1,0 +1,1 @@
+register ground station connection, establish and record new connections from ground stations to the system, ground station connector manager. new connection request received, system registers ground station. invalid or duplicate connection requests trigger exceptions.

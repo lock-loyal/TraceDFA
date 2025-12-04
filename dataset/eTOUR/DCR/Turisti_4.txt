@@ -1,0 +1,1 @@
+delete tourist account, allow agency operator to permanently remove a tourist account, agency operator. select a tourist entry, click delete button, confirm deletion, system removes account and notifies successful deletion. system prevents deletion of currently loggedin user or associated active data.

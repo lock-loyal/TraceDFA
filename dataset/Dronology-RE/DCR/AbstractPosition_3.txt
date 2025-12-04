@@ -1,0 +1,1 @@
+ned coordinate transformation, transform global positions into local northeastdown coordinates, system core. determine relative positions in ned coordinates from a specified origin.

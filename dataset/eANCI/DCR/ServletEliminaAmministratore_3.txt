@@ -1,0 +1,1 @@
+incorrect data, handle invalid employee id input during administrator deletion, administrator. system validates employee id format, detects invalid characters or missing data, displays error message, redisplays search form, exit when form is redisplayed, extends delete administrator use case to handle input errors.

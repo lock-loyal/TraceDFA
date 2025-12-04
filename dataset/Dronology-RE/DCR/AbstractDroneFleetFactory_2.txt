@@ -1,0 +1,1 @@
+assign drone identifier, generate and assign unique identifiers for each drone during initialization, drone provisioning system. provisioning system generates unique identifiers for each new drone instance.

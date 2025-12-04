@@ -1,0 +1,1 @@
+cancel queued flight plans, enables removal of pending flight assignments for uavs, user. select uav, clear unexecuted flight plans.

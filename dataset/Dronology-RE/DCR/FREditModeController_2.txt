@@ -1,0 +1,1 @@
+waypoint coordinate entry, allow users to input waypoint coordinates as longitude, latitude, and altitude values, flight route editor. each waypoint requires longitude, latitude, and altitude inputs.

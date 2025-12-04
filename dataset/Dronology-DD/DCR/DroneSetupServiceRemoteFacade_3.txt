@@ -1,0 +1,1 @@
+retrieve active uavs, provides list of currently active uavs including their proxy representations, monitoring system. request active uav list, receive collection of active uav proxies.

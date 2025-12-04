@@ -1,0 +1,1 @@
+register message handlers for monitoring, allows external systems to register handlers for receiving monitoring messages, system. external system registers message handler to receive monitoring updates.

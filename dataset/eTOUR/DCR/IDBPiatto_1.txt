@@ -1,0 +1,1 @@
+add dish, allow restaurant operator to add new dish to menu, restaurant operator. activate add functionality, display dish form, fill form fields and submit, validate data, insert new dish into database, notify successful addition. system checks for duplicate dish names within same menu.

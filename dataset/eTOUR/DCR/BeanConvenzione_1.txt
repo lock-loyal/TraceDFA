@@ -1,0 +1,1 @@
+manage convention agreement, allow agency operator to create and manage convention agreements with rest points, agency operator. activate convention management feature, view agreement details, set start and end dates, define maximum banners allowed, specify pricing terms, save agreement data, update or delete existing agreements, system validates date ranges and numeric values.

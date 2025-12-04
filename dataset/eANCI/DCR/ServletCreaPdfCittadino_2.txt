@@ -1,0 +1,1 @@
+declare family status, allow citizen to declare family unit composition during residence change, citizen. citizen lists family members with names, birthplaces, and birth dates, system includes family data in residence declaration pdf, family members must be valid with correctly formatted data, parentela fields require valid kinship terms.

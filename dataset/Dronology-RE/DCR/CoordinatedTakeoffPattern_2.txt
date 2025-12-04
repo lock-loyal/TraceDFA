@@ -1,0 +1,1 @@
+altitude synchronization, ensure all uavs reach the same altitude before proceeding to next step, mission planner. uavs reach predefined coordination altitude before moving to target latitude/longitude.

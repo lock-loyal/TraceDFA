@@ -1,0 +1,1 @@
+retrieve cultural asset preferences, allow tourist to view saved cultural assets, tourist. activate favorites feature, request preference list, fetch and display cultural asset records. system returns complete list of saved items.

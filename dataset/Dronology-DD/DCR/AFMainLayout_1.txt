@@ -1,0 +1,1 @@
+toggle between map views, allows users to switch between different map viewing modes such as follow mode and average center view, user. click view button to set average center, click follow button to enable follow mode.

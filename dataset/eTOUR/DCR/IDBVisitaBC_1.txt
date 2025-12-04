@@ -1,0 +1,1 @@
+record cultural asset visit, allow tourist to record visit to cultural asset, tourist. activate visit recording feature, system checks if cultural asset exists, verify tourist identity, submit visit record, system stores visit data. visit cannot be recorded if cultural asset id is invalid.

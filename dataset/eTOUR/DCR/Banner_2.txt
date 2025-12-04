@@ -1,0 +1,1 @@
+rest point search, allow user to search rest points by name and tags, agency operator. access search panel, enter rest point name, select tags from tag panel, submit search criteria, reset search fields. system filters rest points based on provided criteria.

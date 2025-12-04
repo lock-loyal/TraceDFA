@@ -1,0 +1,1 @@
+flight simulation, simulate flight movement between specified start and target coordinates, simulator manager. flight simulator calculates movement steps between current position and target coordinates.

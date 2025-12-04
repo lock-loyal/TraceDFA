@@ -1,0 +1,1 @@
+display multiple map layers, allows users to switch between different base map layers and overlays for flight visualization, user. select from available map layers including world imagery and satellite views.

@@ -1,0 +1,1 @@
+flight mode transition, update flight mode to usercontrolled upon receiving mode change notification, system. flight mode updated to usercontrolled when notification received.

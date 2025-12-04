@@ -1,0 +1,1 @@
+monitor uav status changes, allow adding and removing listeners for uav status change events, external monitoring system. add or remove listeners to receive uav status change notifications.

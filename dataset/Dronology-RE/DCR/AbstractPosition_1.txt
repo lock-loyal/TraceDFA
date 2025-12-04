@@ -1,0 +1,1 @@
+coordinate conversion, enable conversion between terrestrial coordinate systems (lla nvector pvector), system core. users convert positions between latitude/longitude/altitude, nvector, and pvector coordinate systems.

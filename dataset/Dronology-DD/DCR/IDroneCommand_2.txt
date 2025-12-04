@@ -1,0 +1,1 @@
+serialize drone commands to json, convert drone commands to json format for transmission, system. commands are converted to json before transmission.

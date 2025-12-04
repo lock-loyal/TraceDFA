@@ -1,0 +1,1 @@
+view cultural asset details, allow user to access detailed information of selected cultural asset, agency operator. select cultural asset from list, open details view, view full information including location, ratings, and metadata, system displays data or error if unavailable. system must load data within 5 seconds.

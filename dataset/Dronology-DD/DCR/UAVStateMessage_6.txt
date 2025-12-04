@@ -1,0 +1,1 @@
+record uav operational status, track highlevel state indicators like active/emergency/critical, system. maintain status history based on state message updates from ground control station.

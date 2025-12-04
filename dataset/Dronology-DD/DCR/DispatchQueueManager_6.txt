@@ -1,0 +1,1 @@
+terminate ground station connections cleanly, unregisters ground stations and stops dispatch threads during shutdown, system. initiate teardown process, cancel dispatch threads, unregister groundstation from connector service.

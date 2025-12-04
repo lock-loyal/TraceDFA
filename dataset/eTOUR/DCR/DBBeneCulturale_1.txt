@@ -1,0 +1,1 @@
+manage cultural asset, allow operator to add, modify or delete cultural asset records, operator. activate management functionality, select action type, fill or edit form data, submit request, validate data, perform action, notify success or error. system prevents duplicate entries during addition.

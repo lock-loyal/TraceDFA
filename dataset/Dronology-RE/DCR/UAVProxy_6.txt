@@ -1,0 +1,1 @@
+associate ground station, link uav to specific ground control station through identifier, fleet management. link uav to ground station via identifier.

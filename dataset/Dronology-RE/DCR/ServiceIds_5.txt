@@ -1,0 +1,1 @@
+drone initialization configuration, set up initial drone parameters including virtual/physical mode and starting coordinates, setup technician. technician configures mode/coordinates during preflight preparation.

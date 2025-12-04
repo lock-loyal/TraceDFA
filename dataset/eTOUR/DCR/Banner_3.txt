@@ -1,0 +1,1 @@
+banner assignment, allow agency operator to assign or replace banner via file selection, agency operator. open banner dialog from tree selection, browse and select banner image file, confirm and save selection, update tree node with new banner icon. system supports cancel operation during selection.

@@ -1,0 +1,1 @@
+connection limit enforcement, enforce maximum number of simultaneous ground station connections, system administrator. connection requests exceeding maximum limit trigger rejection warnings.

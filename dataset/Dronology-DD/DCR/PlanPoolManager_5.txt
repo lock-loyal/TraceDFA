@@ -1,0 +1,1 @@
+flight plan status notifications, notify monitoring systems when flight plan status changes, system. publish status updates upon plan activation/completion/cancellation.

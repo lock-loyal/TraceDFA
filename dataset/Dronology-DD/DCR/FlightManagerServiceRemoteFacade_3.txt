@@ -1,0 +1,1 @@
+trigger return to home remotely, enables remote clients to command uavs to return to home location, remote client. select uav, activate returntohome operation.

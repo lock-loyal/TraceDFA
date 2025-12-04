@@ -1,0 +1,1 @@
+execute safety validation, integrate safety checks before dispatching uav commands, safety officer. command is validated against safety rules before transmission.

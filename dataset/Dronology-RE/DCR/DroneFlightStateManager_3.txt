@@ -1,0 +1,1 @@
+state change notification, notify registered listeners upon drone state changes, flight state manager. state change occurs, listeners receive notification.

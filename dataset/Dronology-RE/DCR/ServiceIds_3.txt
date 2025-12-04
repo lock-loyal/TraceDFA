@@ -1,0 +1,1 @@
+remote command execution, enable sending control commands to drones through remote interfaces, remote operator. remote operator issues commands via dedicated communication channels.

@@ -1,0 +1,1 @@
+manage socket connection for message reception, maintain socket connection to continuously receive messages from ground control stations, system. establish socket connection, read incoming data, handle connection errors.

@@ -1,0 +1,1 @@
+retrieve command handlers, access registered command handlers by id during drone operations, system. use handler id to retrieve corresponding command handler. handler must be registered.

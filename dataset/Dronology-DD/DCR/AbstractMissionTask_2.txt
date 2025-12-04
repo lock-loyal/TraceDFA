@@ -1,0 +1,1 @@
+restrict waypoint specification to relevant tasks, ensures waypoints are only defined for tasks requiring navigation, system. waypoints specified only for tasks requiring navigation, others throw error.

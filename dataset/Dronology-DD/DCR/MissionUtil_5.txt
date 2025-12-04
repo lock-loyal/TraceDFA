@@ -1,0 +1,1 @@
+emergency stop uav, immediately halt uav operations via emergency stop command, system. send emergency stop signal to specified uav.

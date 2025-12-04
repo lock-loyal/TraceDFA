@@ -1,0 +1,1 @@
+drone identification, uniquely identify drones using assigned names during mission assignments, mission planner. drones are uniquely identified by their assigned names during mission configuration.

@@ -1,0 +1,1 @@
+destination verification, check if drone has reached target coordinates within allowed distance threshold, simulator manager. destination verification triggers upon movement completion.

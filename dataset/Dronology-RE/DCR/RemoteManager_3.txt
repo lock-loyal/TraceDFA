@@ -1,0 +1,1 @@
+service discovery, enable clients to retrieve lists of available core and filebased services, remote client. clients retrieve lists of available services.

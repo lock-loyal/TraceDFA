@@ -1,0 +1,1 @@
+status indication, indicate uav operational status through icons such as ok or usercontrolled, status monitoring panel. uav status changes, corresponding status icon updates.

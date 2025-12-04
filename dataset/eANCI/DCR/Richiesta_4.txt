@@ -1,0 +1,1 @@
+cancel request, allow citizen to withdraw pending requests, citizen. citizen views active requests list, citizen selects pending request and chooses cancel option, system confirms cancellation and updates status to withdrawn, exit when request is canceled or service unavailable case invoked, cancellation only allowed if status is pending.

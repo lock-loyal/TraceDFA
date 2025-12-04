@@ -1,0 +1,1 @@
+waypoint sequence for landing, define sequence of waypoints including ascent, target location at altitude, and final landing point, system. generate waypoints at coordination altitude, target location, landing position.

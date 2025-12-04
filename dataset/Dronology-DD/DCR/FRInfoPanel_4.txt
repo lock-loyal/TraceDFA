@@ -1,0 +1,1 @@
+switch between flight route selections, enable users to select different routes from the list, user. click route entry, highlight selected route, update map display.

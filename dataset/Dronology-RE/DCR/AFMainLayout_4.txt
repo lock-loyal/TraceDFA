@@ -1,0 +1,1 @@
+persistent follow mode, maintain active tracking of selected uavs during map updates, active flights ui. follow mode persists through map refresh/update cycles.

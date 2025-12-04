@@ -1,0 +1,1 @@
+initialize uavs with mode and coordinate, allows initializing uavs in virtual or physical mode with specified coordinates, system. provide initialization parameters including mode and start coordinates, activate uav instance.

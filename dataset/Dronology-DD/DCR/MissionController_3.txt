@@ -1,0 +1,1 @@
+mission cancellation, allows operator to cancel the currently active mission, operator. request mission cancellation, stop all active tasks, reset synchronization states. mission must be active to cancel.

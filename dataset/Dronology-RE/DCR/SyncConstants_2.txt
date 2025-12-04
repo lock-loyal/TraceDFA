@@ -1,0 +1,1 @@
+takeoff waypoint synchronization, synchronize mission steps upon reaching first waypoint post takeoff, mission synchronization manager. system triggers next steps when uav reaches first waypoint after takeoff.

@@ -1,0 +1,1 @@
+edit generic preferences, allow tourist to modify generic personal preferences, tourist. access modification functionality, system loads preferences into form, user edits form fields and submits, system asks confirmation, user confirms changes, system stores updated preferences, notify successful modification. system requirements

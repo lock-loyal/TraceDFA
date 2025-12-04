@@ -1,0 +1,1 @@
+execute takeoff task, initiate takeoff task for uav at specified coordinate, mission planner. initiate takeoff task for uav at specified coordinate.

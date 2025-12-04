@@ -1,0 +1,1 @@
+manage flight route categories, handle the organization of flight routes into categories, system. create, update, or delete flight route categories as needed.

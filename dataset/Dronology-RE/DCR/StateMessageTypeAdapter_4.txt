@@ -1,0 +1,1 @@
+validate arming status, verify armed and armable statuses to ensure safe operation readiness, safety manager. check armed status indicates active motors, armable status confirms preflight checks completion.

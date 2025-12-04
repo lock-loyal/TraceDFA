@@ -1,0 +1,1 @@
+manage pending plans, maintain a queue of pending flight plans for each uav and track their status, flight plan scheduler. each uav has a queue of pending flight plans with tracked status.

@@ -1,0 +1,1 @@
+manage news, allow operator to create and maintain news content, operator. activate news management feature, display news form, fill news details including message, publication date, expiry date and priority, submit form, validate data, save news entry, notify successful creation or update. news must have valid dates and nonempty message content.

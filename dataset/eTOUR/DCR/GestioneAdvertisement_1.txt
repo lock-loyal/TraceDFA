@@ -1,0 +1,1 @@
+manage advertisement, allow agency operator to manage advertisements for refreshment points, agency operator. view advertisement management interface, select operation (add, modify, delete), provide required data, system validates input, execute operation, notify success or error. system ensures maximum banner limit per refreshment point is not exceeded.

@@ -1,0 +1,1 @@
+manage pending flight plans, allow addition and retrieval of pending flight plans for a uav, system. add new flight plans to pending list, retrieve list when needed.

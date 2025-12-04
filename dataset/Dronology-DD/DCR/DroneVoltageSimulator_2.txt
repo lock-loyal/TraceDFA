@@ -1,0 +1,1 @@
+recharge battery, reset battery voltage to full capacity when recharging, system. recharge resets voltage to 15.0 volts.

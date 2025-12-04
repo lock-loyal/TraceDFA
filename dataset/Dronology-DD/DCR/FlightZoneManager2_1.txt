@@ -1,0 +1,1 @@
+manage pending flight plans, system manages pending flight plans and assigns them to available uavs, system. check for pending flight plans, assign to available uavs when possible.

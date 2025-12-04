@@ -1,0 +1,1 @@
+movement progression, advance drone position along flight path based on specified distance per time step, simulator manager. movement progression calculates new position each simulation step.

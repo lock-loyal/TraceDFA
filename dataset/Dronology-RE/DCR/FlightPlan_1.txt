@@ -1,0 +1,1 @@
+flight plan lifecycle, manage flight plan status transitions from planned to flying to completed, flight plan manager. flight plan transitions status from planned to flying when drone starts, to completed when flight finishes, business constraint: status transitions allowed only from planned to flying and flying to completed.

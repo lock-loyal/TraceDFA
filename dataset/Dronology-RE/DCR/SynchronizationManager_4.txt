@@ -1,0 +1,1 @@
+synchronization checkpoint clearance, allow uavs to proceed only when all registered at synchronization point have arrived, mission planner. uavs continue mission tasks after all registered uavs reach the point.

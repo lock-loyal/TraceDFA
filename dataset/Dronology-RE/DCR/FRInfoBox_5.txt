@@ -1,0 +1,1 @@
+format route metadata, display timestamps and distance measurements in standardized formats, flight route viewer. creation and modification dates formatted as 'mmm d, yyyy, hh:mm aaa', route length shown in meters.

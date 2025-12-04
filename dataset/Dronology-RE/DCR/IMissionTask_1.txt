@@ -1,0 +1,1 @@
+define mission task, associate each mission task with a specific uav and waypoint, mission planner. each mission task is associated with a specific uav and contains target waypoint coordinates.

@@ -1,0 +1,1 @@
+delete request, allow administrator to remove invalid requests from system, administrator. administrator locates target request via search, system displays request details, administrator confirms deletion, system removes request record, exit when deletion completes, administrator must have higher privilege level than standard employees.

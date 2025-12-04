@@ -1,0 +1,1 @@
+display pending flight plans for selected uav, shows list of pending flight plans assigned to a specific uav in the active flights view, user. select uav, view pending flight plans in draganddrop layout.

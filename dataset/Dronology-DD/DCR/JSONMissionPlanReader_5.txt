@@ -1,0 +1,1 @@
+validate mission plan structure, ensures json mission plans contain required uav and task definitions, system. check for presence of uav ids and task specifications in imported json.

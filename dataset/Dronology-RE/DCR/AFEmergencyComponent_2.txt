@@ -1,0 +1,1 @@
+emergency return home, trigger all uavs to return to home location during emergencies, uav operator. user clicks return home button to command all uavs to return.

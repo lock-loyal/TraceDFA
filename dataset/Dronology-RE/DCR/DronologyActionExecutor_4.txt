@@ -1,0 +1,1 @@
+cancel pending flights, cancel all pending flight plans for specified uav when assigning new routes, route assignment operator. new route assignment triggers cancellation of existing pending flights.

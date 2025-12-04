@@ -1,0 +1,1 @@
+retrieve flight routes by id, allows fetching detailed flight route information using unique identifier, system. use route id to fetch corresponding flight route details.

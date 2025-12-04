@@ -1,0 +1,1 @@
+assign flight routes to uav, allows user to assign one or multiple flight routes to a selected uav with confirmation, user. select uav, choose routes, confirm assignment, cancel pending flights, activate new routes. uav must not be on ground for return home.

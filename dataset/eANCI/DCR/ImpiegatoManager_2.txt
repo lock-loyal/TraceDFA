@@ -1,0 +1,1 @@
+search employee by id, allow administrator to retrieve employee details via unique identifier, administrator. administrator enters employee id in search form, system displays employee information, employee must be registered in system.

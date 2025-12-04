@@ -1,0 +1,1 @@
+handle invalid family unit, notify employee when entering nonexistent family unit identifier, employee. system displays error message indicating invalid family unit id, employee rechecks identifier, system prevents citizen registration until valid id provided, extends family unit management use cases.

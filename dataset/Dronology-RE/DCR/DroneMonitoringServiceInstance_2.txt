@@ -1,0 +1,1 @@
+hierarchical handler subscription, organize message handlers in a hierarchical tree structure based on artifact identifiers, monitoring system. message handlers organized in hierarchical tree structure reflecting artifact relationships.

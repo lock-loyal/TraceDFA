@@ -1,0 +1,1 @@
+display followed uavs list, allows ui to show a list of uavs currently being followed on the map, user. select uavs to follow, display list in follow bar.

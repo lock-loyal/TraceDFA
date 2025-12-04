@@ -1,0 +1,1 @@
+flight plan creation, define flight plans with specified waypoints and assign to uavs, flight manager. user creates flight plan with waypoints and assigns to uav.

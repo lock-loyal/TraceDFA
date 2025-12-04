@@ -1,0 +1,1 @@
+delete cultural asset, allow agency operator to remove cultural asset from system, agency operator. select cultural asset for deletion, confirm deletion action, system removes asset from database, notify successful deletion. deletion is irreversible.

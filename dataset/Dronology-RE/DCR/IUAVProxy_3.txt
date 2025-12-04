@@ -1,0 +1,1 @@
+access uav metadata, retrieve static uav information such as assigned ground station and unique identifier, configuration manager. configuration manager accesses uav metadata.

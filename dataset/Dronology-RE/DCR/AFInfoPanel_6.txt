@@ -1,0 +1,1 @@
+uav list management, dynamically add remove uav entries based on activation status, system. automatically update panel when uavs become active inactive.

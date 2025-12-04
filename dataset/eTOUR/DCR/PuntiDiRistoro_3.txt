@@ -1,0 +1,1 @@
+modify rest point data, allow operator to edit rest point details, agency operator. select rest point from list, click edit button, modify form fields including name, description, location, contact details, save changes. system validates data format before update.

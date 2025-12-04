@@ -1,0 +1,1 @@
+retrieve subscribed message handlers, obtain all handlers subscribed to a specific artifact identifier or its parents, system. find all parent identifiers, collect attached handlers.

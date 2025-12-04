@@ -1,0 +1,1 @@
+singleton access enforcement, ensure only one instance of monitoring manager exists for centralized message handling, system administrator. system enforces singleton pattern for monitoring manager.

@@ -1,0 +1,1 @@
+emergency stop on geofence breach, automatically stop uav when geofence boundary violation is detected, system. detect geofence breach via monitoring messages, execute emergency stop command.

@@ -1,0 +1,1 @@
+enforce positive takeoff altitude, requires takeoff altitude value to be positive number during route configuration, system. altitude <=0 throws illegal argument exception.

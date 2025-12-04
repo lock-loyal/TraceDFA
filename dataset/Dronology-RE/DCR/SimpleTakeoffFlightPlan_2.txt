@@ -1,0 +1,1 @@
+enforce altitude limit, restrict takeoff altitude to predefined maximum value, flight plan manager. altitude exceeding maximum triggers override and warning.

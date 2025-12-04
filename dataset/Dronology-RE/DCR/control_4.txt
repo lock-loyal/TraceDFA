@@ -1,0 +1,1 @@
+rtk adjustment, provide realtime kinematic adjustments to rtkenabled uavs, control station. send rtk correction data to uavs equipped with rtk capability.

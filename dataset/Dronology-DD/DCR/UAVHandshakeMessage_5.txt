@@ -1,0 +1,1 @@
+enforce safety case compliance, require uavs to provide safety case identifier before allowing operational commands, system. block commands if safety case is invalid or missing.

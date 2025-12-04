@@ -1,0 +1,1 @@
+view statistical report, allow agency operator to view statistical report for selected location, agency operator. activate statistical report feature, display list of places, select location, retrieve average site feedback via search site use case, prepare statistical report, display report. business constraint: server connection interruption may occur.

@@ -1,0 +1,1 @@
+upload mission plan via ui, allows user to upload mission plan file through the ui for execution, user. select mission file, upload via ui, system executes mission plan.

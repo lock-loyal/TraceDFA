@@ -1,0 +1,1 @@
+error handling, log errors encountered during movement computation steps, simulation engine. errors during movement computation logged.

@@ -1,0 +1,1 @@
+manage tags, allow operator to handle cultural asset tags, operator. activate tag management, display tag options, select action, perform create/update/delete operation, confirm action success. system validates tag data integrity.

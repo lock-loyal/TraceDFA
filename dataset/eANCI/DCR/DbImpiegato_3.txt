@@ -1,0 +1,1 @@
+search employee by name, allow employee to find colleagues via name criteria, employee. employee enters name and surname in search form, system returns matching records, exit when results displayed or no matches found.

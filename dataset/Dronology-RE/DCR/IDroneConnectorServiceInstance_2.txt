@@ -1,0 +1,1 @@
+unregister ground station connection, remove existing ground station connections from the system registry, ground station connector manager. ground station disconnects, system unregisters connection.

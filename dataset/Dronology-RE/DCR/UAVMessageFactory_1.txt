@@ -1,0 +1,1 @@
+uav state update, process uav state messages containing current status information, ground station connector. process uav state messages with current status info.

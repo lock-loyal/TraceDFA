@@ -1,0 +1,1 @@
+flight mode conversion, convert incoming mode change commands from ground station to standardized flight mode representations, uav communication handler. incoming mode commands converted from ground stationspecific terms to systemstandardized flight modes.

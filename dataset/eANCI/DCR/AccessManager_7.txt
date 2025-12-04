@@ -1,0 +1,1 @@
+verify credentials, authenticate users during login process, user. system compares input login/password with stored access records, grants session upon match, exit conditions include successful login or invalid credentials error.

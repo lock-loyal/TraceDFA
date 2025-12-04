@@ -1,0 +1,1 @@
+handle subscriber disconnection, automatically unregister monitoring handlers upon communication failure, monitoring system. remote communication failure detected, system unregisters affected handler.

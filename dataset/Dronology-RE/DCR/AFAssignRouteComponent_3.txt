@@ -1,0 +1,1 @@
+remove assigned routes, enable removal of assigned routes from the pending list, uav operator. select assigned route in panel, click remove button to delete from list.

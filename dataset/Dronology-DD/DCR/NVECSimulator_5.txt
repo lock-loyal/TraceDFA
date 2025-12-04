@@ -1,0 +1,1 @@
+maintain flight path parameters, stores current and target positions for ongoing flight simulation, system. update position parameters when new flight path is assigned.

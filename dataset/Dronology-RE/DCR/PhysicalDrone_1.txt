@@ -1,0 +1,1 @@
+waypoint navigation, send flyto commands with target coordinates and speed to base station for execution, physical drone operator. flyto command includes target coordinates and optional speed, command sent to base station.

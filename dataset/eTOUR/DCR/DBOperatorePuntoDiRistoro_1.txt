@@ -1,0 +1,1 @@
+manage refreshment point operator, allow agency operator to perform crud operations on refreshment point operators, agency operator. access operator management, select operation type (add/edit/delete), provide required data, validate input, execute operation, confirm success or display error. system ensures unique operator assignment per refreshment point.

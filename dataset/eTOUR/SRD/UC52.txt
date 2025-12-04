@@ -1,0 +1,1 @@
+delete site from bookmarks, allow tourist to remove a site from bookmarks, tourist. view site details, select remove from bookmarks via specific features, system prompts removal confirmation, user confirms removal, system removes selected site from bookmarks, notify successful removal. system handles operation cancellation by tourist or server connection interruption.

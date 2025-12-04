@@ -1,0 +1,1 @@
+execute mission plan, initiate execution of a predefined mission plan involving multiple uavs, mission planner. mission planner initiates execution of predefined mission plan with multiple uavs.

@@ -1,0 +1,1 @@
+feedback already submitted, a feedback has already been submitted for the selected site, user. system notifies user that feedback already submitted for site, cancels new feedback insertion, user confirms notification reading, system resumes previous state, system returns control to user interaction. system ensures no duplicate feedback submissions.

@@ -1,0 +1,1 @@
+monitoring telemetry, provide detailed telemetry data including gps information and sensor readings, monitoring system. drone sends telemetry data with gps coordinates velocity battery levels and sensor readings.

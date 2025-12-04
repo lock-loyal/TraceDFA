@@ -1,0 +1,1 @@
+configure ui refresh rate, set interval for automatic ui updates based on configuration settings, system. use predefined refresh rate from configuration for update scheduling.

@@ -1,0 +1,1 @@
+enforce plan completion before transition, require current plan to complete before setting next plan, system. current plan must be completed before transitioning to next.

@@ -1,0 +1,1 @@
+delete tourist account, allow agency operator to remove tourist profile from system, agency operator. select tourist account, confirm deletion, system verifies account status, remove account data, notify successful deletion. operation restricted to active accounts only

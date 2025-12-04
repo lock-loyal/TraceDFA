@@ -1,0 +1,1 @@
+view location statistics, allow operator to retrieve average ratings for locations, operator. activate statistics feature, select location, system calculates average ratings from cultural assets and rest points, display combined average. system retrieves data from database.

@@ -1,0 +1,1 @@
+unsaved changes handling, alert users to unsaved modifications before navigating away, flight route manager. user attempts to exit with unsaved changes, system displays warning.

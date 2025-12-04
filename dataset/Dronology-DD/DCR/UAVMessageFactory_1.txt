@@ -1,0 +1,1 @@
+process uav state messages, parse and handle incoming state update messages from uavs, system. receive state message, parse json data, update internal uav state. message type must be valid.

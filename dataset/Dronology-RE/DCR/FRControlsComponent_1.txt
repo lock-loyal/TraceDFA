@@ -1,0 +1,1 @@
+display flight routes list, present a list of available flight routes in a dedicated panel for user selection, flight route operator. flight routes list appears in leftside panel for viewing and selection.

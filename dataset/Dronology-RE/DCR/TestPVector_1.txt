@@ -1,0 +1,1 @@
+validate coordinate conversion, ensure accurate conversion between geographic coordinates and internal vector representation, simulator. convert latitude longitude altitude coordinates to internal vector format and back with precision.

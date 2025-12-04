@@ -1,0 +1,1 @@
+expand flight patterns, decompose highlevel flight patterns into executable task sequences, mission planner. decompose flight patterns into executable task sequences.

@@ -1,0 +1,1 @@
+simulator scenario activation, activate predefined simulation scenarios containing drone configurations and flight paths, simulation manager. simulation manager selects/activates scenario triggering virtual drone initialization.

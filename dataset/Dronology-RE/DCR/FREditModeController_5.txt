@@ -1,0 +1,1 @@
+edit conflict detection, verify saved route matches user changes before finalizing updates, flight route editor. system checks for discrepancies between edited and persisted route data.

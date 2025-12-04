@@ -1,0 +1,1 @@
+retrieve flight route list, fetch and display all available flight routes, user. request route list, system returns all stored routes.

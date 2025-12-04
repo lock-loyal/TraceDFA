@@ -1,0 +1,1 @@
+deactivate uavs, deactivate selected uavs to remove from active operations, uav setup manager. deactivate selected uavs.

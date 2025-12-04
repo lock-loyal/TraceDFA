@@ -1,0 +1,1 @@
+manage tags, allow operator to add, modify and delete tags, operator. activate tag management feature, select operation type, fill tag details, submit request, validate data, perform operation, notify success or error. system prevents duplicate tag names.

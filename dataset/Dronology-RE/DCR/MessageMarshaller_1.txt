@@ -1,0 +1,1 @@
+state transition tracking, track uav state transitions between different flight modes, monitoring system. track transitions between flight modes like takeoff, landing, hovering.

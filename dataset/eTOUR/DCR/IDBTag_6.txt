@@ -1,0 +1,1 @@
+remove tag from rest point, allow operator to delete tag links from rest points, operator. select rest point, access tag list, select tags for removal, confirm action, update tag relationships, notify result. system maintains remaining tag associations intact.

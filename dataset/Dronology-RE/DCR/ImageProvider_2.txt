@@ -1,0 +1,1 @@
+flight operation icons, provide visual icons for takeoff, returntohome, and route assignment commands, flight control ui. display takeoff, returntohome, and assign route buttons with dedicated icons.

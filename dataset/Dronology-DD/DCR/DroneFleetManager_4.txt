@@ -1,0 +1,1 @@
+designated drone retrieval, retrieve a specific drone by id from available pool, system. search available drones by id, mark as busy if found.

@@ -1,0 +1,1 @@
+track uav synchronization progress, monitor number of unsynchronized uavs at each synchronization point, system. count remaining uavs needing to reach synchronization point.

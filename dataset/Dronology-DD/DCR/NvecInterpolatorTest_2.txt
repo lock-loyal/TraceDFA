@@ -1,0 +1,1 @@
+handle overshooting target waypoint, snap drone position to target when remaining distance is less than travel distance, system. compare remaining and intended travel distance, update position to target if within threshold.

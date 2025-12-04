@@ -1,0 +1,1 @@
+assign drone to mission, associate individual drones with missions including their starting coordinates, mission planner. each drone is assigned to a mission with specific starting coordinates defined by latitude, longitude, and altitude.

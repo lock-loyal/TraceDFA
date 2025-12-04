@@ -1,0 +1,1 @@
+monitor service status changes, enable clients to track service status changes via listeners, client. register listener, receive notifications on service status changes.

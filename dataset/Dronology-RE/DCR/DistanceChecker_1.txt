@@ -1,0 +1,1 @@
+collision detection, monitor realtime distances between uavs and trigger alerts when below minimum threshold, monitoring system. continuously monitor uav positions, calculate pairwise distances, trigger alert if distance below 5 meters.

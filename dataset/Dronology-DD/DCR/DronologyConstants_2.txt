@@ -1,0 +1,1 @@
+specification file storage, store specification files with .specification extension in specifications directory, system. specification files saved with .specification extension in specifications folder.

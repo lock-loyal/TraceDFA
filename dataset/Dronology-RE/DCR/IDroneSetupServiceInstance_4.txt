@@ -1,0 +1,1 @@
+command retry, resend previous command to uav after communication failure, drone communication handler. resend command upon communication failure.

@@ -1,0 +1,1 @@
+retry command transmission, resend previous command to uav when communication failure occurs, drone setup manager. resend command to uav upon communication failure.

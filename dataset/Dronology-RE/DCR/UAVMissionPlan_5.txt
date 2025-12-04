@@ -1,0 +1,1 @@
+mission task equality check, ensure mission plan equality based on unique uav identifier, mission plan manager. mission plans considered equal if uav identifiers match.

@@ -1,0 +1,1 @@
+display active flights map, shows realtime map with active uavs and flight routes, user. request active uavs and flight routes, display on map with dynamic positioning.

@@ -1,0 +1,1 @@
+coordinate uniqueness in collections, prevent duplicate coordinates in hashbased collections, system validator. hashbased collections reject duplicate coordinates based on latitude longitude and altitude.

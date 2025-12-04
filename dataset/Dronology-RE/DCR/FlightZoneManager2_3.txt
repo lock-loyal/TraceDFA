@@ -1,0 +1,1 @@
+return home command, create automatic flight plan to guide uav back to base coordinates with safe altitude, flight operator. uav returns to home via predefined route when command triggered.

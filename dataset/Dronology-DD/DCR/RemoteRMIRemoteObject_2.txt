@@ -1,0 +1,1 @@
+remote service discovery, enables clients to retrieve a list of available remote services, client. client requests service list, system returns available services.

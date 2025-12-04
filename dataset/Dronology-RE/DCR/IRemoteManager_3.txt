@@ -1,0 +1,1 @@
+service status monitoring, enable clients to subscribe to service status change notifications, service consumer. clients add listeners via addservicelistener to monitor service availability.

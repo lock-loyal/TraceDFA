@@ -1,0 +1,1 @@
+handle database errors, manage persistence layer failures during request operations, system. system detects database connection/query failure during crud operations, displays service unavailable message, rolls back transaction, exit when error message displays, applies to all request management use cases requiring data persistence.

@@ -1,0 +1,1 @@
+update flight plan status, update flight plan status between pending active and completed states, flight plan executor. flight plan transitions from pending to active upon execution, then to completed after finishing.

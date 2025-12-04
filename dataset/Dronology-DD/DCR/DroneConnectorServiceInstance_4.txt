@@ -1,0 +1,1 @@
+integrate with drone setup service for drone deactivation, coordinate with drone setup service during ground station disconnection, system. invoke drone deactivation through drone setup service when disconnecting.

@@ -1,0 +1,1 @@
+uav assignment to flight plans, assign specific uavs to flight plans during planning phase, user. select uav during flight plan creation, link to flight plan.

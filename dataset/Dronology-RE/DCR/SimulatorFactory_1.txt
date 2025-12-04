@@ -1,0 +1,1 @@
+simulator selection, select between simple and nvec simulator implementations based on configuration, simulator manager. system selects simulator type for virtual drone based on configuration flag.

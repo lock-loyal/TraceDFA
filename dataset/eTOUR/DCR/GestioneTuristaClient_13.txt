@@ -1,0 +1,1 @@
+view visited rest points, allow tourist to review visit history, tourist. access visit history section, display list of visited rest points, view details of each visit. system retrieves and displays visit records.

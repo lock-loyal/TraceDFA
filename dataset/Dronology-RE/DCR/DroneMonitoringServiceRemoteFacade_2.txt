@@ -1,0 +1,1 @@
+subscribe artifactspecific messages, enable external systems to subscribe to monitoring messages for specific drone components, monitoring system. external systems subscribe to receive messages for specific drone components by identifier.

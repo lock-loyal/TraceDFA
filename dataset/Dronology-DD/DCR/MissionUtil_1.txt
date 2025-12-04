@@ -1,0 +1,1 @@
+activate predefined flight routes, allows system to execute predefined flight routes by name during mission execution, system. fetch route by name, plan flight using route's waypoints, throw error if route not found. route must exist in available routes.

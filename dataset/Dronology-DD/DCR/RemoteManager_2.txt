@@ -1,0 +1,1 @@
+service listener registration, allow clients to register listeners for service status changes, system. clients register listeners to receive service status updates.

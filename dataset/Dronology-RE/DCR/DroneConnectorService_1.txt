@@ -1,0 +1,1 @@
+manage ground station connections, handle registration and unregistration of ground station connectors, drone connector manager. manage registration and unregistration of ground station connectors.

@@ -1,0 +1,1 @@
+initialize server workspace, set up root directory and subdirectories for flight routes and drone specifications, system supervisor. system supervisor sets up root directory and required subdirectories.

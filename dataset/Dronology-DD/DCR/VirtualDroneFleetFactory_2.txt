@@ -1,0 +1,1 @@
+track virtual drone activation status, monitor and publish activation status of virtual drones, system. publish virtual_uav_activated message upon successful initialization.

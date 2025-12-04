@@ -1,0 +1,1 @@
+autozoom toggle, enable automatic zoom to route extent during selection, flight route ui. check or uncheck zoom checkbox to enable/disable autozoom.

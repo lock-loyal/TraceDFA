@@ -1,0 +1,1 @@
+resend previous command to uav, allows resending last command through dedicated button when communication issues occur, user. click resend command button to retransmit last instruction.

@@ -1,0 +1,1 @@
+view employee details, allow employee to access colleague profiles, employee. employee selects colleague via matricola/login, system displays full profile (name, surname, email, credentials), exit when data appears or invalid identifier error occurs.

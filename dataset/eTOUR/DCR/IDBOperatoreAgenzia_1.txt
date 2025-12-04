@@ -1,0 +1,1 @@
+retrieve agency operator data, allow system to fetch agency operator details by username, system. request operator data, database returns matching record or no result. database must respond within 5 seconds.

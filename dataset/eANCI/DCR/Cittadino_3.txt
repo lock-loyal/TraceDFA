@@ -1,0 +1,1 @@
+manage family unit association, allow citizen to link to family unit, citizen. citizen accesses family unit section, system displays current association or input form, citizen enters family unit identifier, system validates and links citizen, exit conditions include successful linkage or invalid family unit invoking error handling.

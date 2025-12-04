@@ -1,0 +1,1 @@
+handle connection termination gracefully, clean up resources when disconnecting from ground stations, system. terminate dispatchers, cancel active missions during teardown.

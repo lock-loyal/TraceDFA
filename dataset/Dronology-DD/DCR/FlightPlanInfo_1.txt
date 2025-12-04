@@ -1,0 +1,1 @@
+create flight plan with waypoints and schedule, allows defining a flight plan including waypoints and schedule for a uav, user. define flight plan name, set waypoints, start location, start time, end time, assign to uav.

@@ -1,0 +1,1 @@
+insert news, allow agency operator to create new news, agency operator. activate news management interface, display insertion form, fill text field, set priority, define duration, submit form, validate content length, confirm submission, store new news in system, notify successful insertion. system limits text to 200 characters.

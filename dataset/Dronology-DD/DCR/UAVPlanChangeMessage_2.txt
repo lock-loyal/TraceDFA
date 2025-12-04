@@ -1,0 +1,1 @@
+associate plan changes with specific uavs, link each plan change message to a particular uav using unique identifiers, system. include uavid in plan change messages for tracking.

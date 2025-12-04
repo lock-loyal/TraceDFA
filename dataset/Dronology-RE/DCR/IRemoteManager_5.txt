@@ -1,0 +1,1 @@
+service lifecycle management, manage initialization and termination of registered remote services, service manager. remote manager handles service startup and shutdown via initialize and teardown.

@@ -1,0 +1,1 @@
+capture flight timing details, record scheduled start and end times for the flight plan, system. flight plan includes start and end timestamps.

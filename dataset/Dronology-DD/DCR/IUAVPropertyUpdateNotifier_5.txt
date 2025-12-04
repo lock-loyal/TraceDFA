@@ -1,0 +1,1 @@
+update uav operational mode, track changes in uav's operational mode during missions, system. detect mode transitions and update system records accordingly.

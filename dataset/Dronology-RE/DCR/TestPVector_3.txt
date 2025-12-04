@@ -1,0 +1,1 @@
+validate string representation, ensure coordinate vector string displays correct x y z values, simulator. coordinate vector string format matches expected precision and structure.

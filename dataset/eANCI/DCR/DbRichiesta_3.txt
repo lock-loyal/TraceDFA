@@ -1,0 +1,1 @@
+filter requests by status, allow employee to filter citizen requests by current status, employee. employee selects status filter (pending, approved, rejected), system retrieves and displays matching requests sorted by date, employee views list for processing, exit when employee selects another action, employee must have valid system access permissions.

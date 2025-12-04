@@ -1,0 +1,1 @@
+add favorite cultural asset, allow tourist to mark cultural asset as favorite, tourist. select cultural asset to favorite, confirm action, system adds to favorites, notify successful addition. same asset cannot be added multiple times.

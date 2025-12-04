@@ -1,0 +1,1 @@
+service information retrieval, provide detailed information about registered services, remote client. retrieve detailed information about each registered service.

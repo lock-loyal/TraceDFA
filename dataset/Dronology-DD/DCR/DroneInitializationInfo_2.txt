@@ -1,0 +1,1 @@
+set safety information for drones, allows adding or updating safetyrelated information for a drone, operator. provide safety details during or after drone initialization.

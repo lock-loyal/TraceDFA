@@ -1,0 +1,1 @@
+track visited rest points, allow system to record rest point visits, system. log visit when user accesses rest point, store visit data, associate with tourist profile, maintain visit history. system automatically tracks visits.

@@ -1,0 +1,1 @@
+column management, display waypoint order as numeric sequence starting from 1 in table, flight route manager. display waypoint order as 1based index.

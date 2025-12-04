@@ -1,0 +1,1 @@
+reload simulator scenarios, automatically reload scenarios when changes are detected in file system, system service. changes to scenario files trigger automatic reloading into system.

@@ -1,0 +1,1 @@
+validate waypoint completion, confirms drone arrival at intermediate checkpoints along flight path, system. assess position against checkpoint coordinates, trigger next segment upon confirmation.

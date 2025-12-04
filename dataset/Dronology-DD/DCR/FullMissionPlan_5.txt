@@ -1,0 +1,1 @@
+expand complex flight patterns, decompose highlevel flight patterns into executable tasks, system. process flight patterns, generate corresponding waypoints or routes.

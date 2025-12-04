@@ -1,0 +1,1 @@
+verify credentials, authenticate user login attempts, citizen/employee/administrator. user enters login and password during authentication, system checks credentials against stored data, grants access if valid, exit conditions include successful login or invalid credentials error.

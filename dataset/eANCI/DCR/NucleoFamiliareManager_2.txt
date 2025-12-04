@@ -1,0 +1,1 @@
+verify family existence, enable employee to confirm family unit validity before administrative operations, employee. employee enters family unit identifier during record processing, system checks database for matching entry, returns existence status, family identifier must be numeric and correspond to valid format.

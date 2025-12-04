@@ -1,0 +1,1 @@
+safety mode management, toggle safety modes between normal and halted states with automatic resumption, safety manager. toggle safety modes between normal and halted, halted mode automatically resumes after specified time.

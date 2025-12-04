@@ -1,0 +1,1 @@
+automated landing, initiate landing sequence when flight plan completes or conditions met, flight director. initiate landing sequence when flight plan completes or conditions met.

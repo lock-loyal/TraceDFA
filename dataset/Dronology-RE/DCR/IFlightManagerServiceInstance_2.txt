@@ -1,0 +1,1 @@
+return to base, initiate automatic return of uav to its home location, flight operator. operator triggers return to home command for selected uav.

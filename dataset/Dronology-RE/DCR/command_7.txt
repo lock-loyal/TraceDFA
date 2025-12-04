@@ -1,0 +1,1 @@
+adjust groundspeed, set horizontal movement speed during flight, flight operator. operator specifies speed value for drone's ground movement.

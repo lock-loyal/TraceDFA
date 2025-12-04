@@ -1,0 +1,1 @@
+initiate takeoff, initiate takeoff command with specified altitude, flight operator. operator sends takeoff command with target altitude parameter.

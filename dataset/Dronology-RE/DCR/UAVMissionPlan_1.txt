@@ -1,0 +1,1 @@
+synchronized takeoff and landing, enable synchronized takeoff and landing for multiple uavs through predefined flight patterns, mission planner. mission planner enables synchronized takeoff and landing using predefined flight patterns.

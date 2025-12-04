@@ -1,0 +1,1 @@
+enforce nonempty routes, prevent assignment of flight routes without defined waypoints, route validation. selected flight route contains no waypoints, system displays error notification.

@@ -1,0 +1,1 @@
+collision detection, detect potential collisions between uavs by monitoring their proximity, monitoring checker. detect potential collisions when distance between two uavs falls below safety threshold.

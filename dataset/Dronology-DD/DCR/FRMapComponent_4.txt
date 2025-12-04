@@ -1,0 +1,1 @@
+confirm waypoint deletion during edit mode, requires user confirmation before removing waypoints to prevent accidental deletion, user. attempt waypoint deletion, prompt confirmation, proceed upon approval.

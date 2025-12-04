@@ -1,0 +1,1 @@
+implement bidirectional communication channels, maintain separate threads for incoming and outgoing messages, system. create readdispatcher and writedispatcher for socket communication.

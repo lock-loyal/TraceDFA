@@ -1,0 +1,1 @@
+track command transmission status, log each command sent to uav for monitoring purposes, system. record timestamp and command details in log upon transmission.

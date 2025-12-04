@@ -1,0 +1,1 @@
+search by application status, allow employee to filter applications by acceptance state, employee. employee selects status filter (accepted/rejected), system displays applications matching selected status, employee reviews filtered results, applications must exist in selected state.

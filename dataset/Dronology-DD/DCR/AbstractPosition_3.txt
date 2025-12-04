@@ -1,0 +1,1 @@
+coordinate transformations for navigation, enable conversion between global coordinates and local ned coordinates relative to reference position, system. transform positions to northeastdown coordinates using rotation matrices for navigation calculations.

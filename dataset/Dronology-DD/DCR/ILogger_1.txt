@@ -1,0 +1,1 @@
+hardware status monitoring, log hardwarerelated events with severity levels, system. log hardware events using hwtrace, hwinfo, hwfatal methods based on severity.

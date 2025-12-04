@@ -1,0 +1,1 @@
+flight path execution, direct uav to fly through ordered sequence of waypoints at specified approach speeds, flight director. uav follows ordered sequence of waypoints with approach speeds.

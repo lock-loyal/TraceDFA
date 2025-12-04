@@ -1,0 +1,1 @@
+exit route editing mode, enables users to exit route editing mode without saving changes, user. trigger exit edit mode, revert to previous route configuration.

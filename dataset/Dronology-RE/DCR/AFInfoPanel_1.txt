@@ -1,0 +1,1 @@
+display active uavs, display all active uavs with current status and location info, flight monitoring operator. display list of active uavs showing status battery life coordinates and speed.

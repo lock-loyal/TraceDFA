@@ -1,0 +1,1 @@
+collision avoidance, enforce minimum safety distance between uavs during takeoff and flight, safety manager. enforce minimum safety distance between uavs during takeoff and flight.

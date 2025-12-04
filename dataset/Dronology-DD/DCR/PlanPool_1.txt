@@ -1,0 +1,1 @@
+manage flight plans for uav, manage pending, executing, and completed flight plans for a single uav, system. maintain lists for pending, executing, completed flight plans.

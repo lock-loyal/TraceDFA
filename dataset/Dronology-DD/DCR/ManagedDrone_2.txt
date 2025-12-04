@@ -1,0 +1,1 @@
+enforce safety distance during takeoff, ensure safe distance from other drones before allowing takeoff, system. check distances to other drones, prevent takeoff if within safety zone.

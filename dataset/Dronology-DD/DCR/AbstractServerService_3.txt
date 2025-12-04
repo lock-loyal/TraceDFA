@@ -1,0 +1,1 @@
+workspace configuration, set custom workspace directory for service operations, administrator. specify custom workspace path, apply to all services.

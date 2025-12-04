@@ -1,0 +1,1 @@
+validate expatriation authorization, allow employee to set expatriation validity on identity card, employee. employee selects expatriation validity field during card creation/modification, system toggles authorization status, system enforces legal compliance checks, exit when authorization is saved, validity depends on citizenship and residency status.

@@ -1,0 +1,1 @@
+delete user access, allow administrator to remove user from system, administrator. administrator selects target user, confirms deletion action, system deletes access record, exit conditions include access removed or dependency conflict error preventing deletion.

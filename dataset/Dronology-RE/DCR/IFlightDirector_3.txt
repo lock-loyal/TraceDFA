@@ -1,0 +1,1 @@
+return home command, initiate automated return to predefined home coordinates, flight director. drone returns to home coordinates when return home command is activated.

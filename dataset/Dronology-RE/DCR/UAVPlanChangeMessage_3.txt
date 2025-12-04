@@ -1,0 +1,1 @@
+associate flight identifiers, link flight plan changes to specific flight identifiers, flight monitoring system. each plan change message is associated with a specific flight identifier.

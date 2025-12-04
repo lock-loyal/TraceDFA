@@ -1,0 +1,1 @@
+select cartographic base map, enable selection of cartographic map layer with labeled features, map viewer. users switch to cartographic map for labeled geographical features.

@@ -1,0 +1,1 @@
+switch to usercontrolled mode, transition uav flight control to manual user operation, system. change flight mode state to usercontrolled when permitted.

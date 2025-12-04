@@ -1,0 +1,1 @@
+monitoring service registration, register message handlers for specific monitoring artifact types, monitoring backend. register message handlers to receive updates for selected monitoring artifacts.

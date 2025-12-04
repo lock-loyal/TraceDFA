@@ -1,0 +1,1 @@
+track waypoint status, monitor whether uav has reached each predefined waypoint during flight, monitoring system. system tracks reached status for each waypoint during flight execution.

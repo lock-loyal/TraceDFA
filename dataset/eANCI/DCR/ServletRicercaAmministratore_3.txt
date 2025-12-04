@@ -1,0 +1,1 @@
+unauthenticated access prevention, redirect unauthenticated users to login page when accessing administrator search, administrator. user attempts to access administrator search without valid session, system redirects to login page, exit when login page is displayed, user must have active session for administrator functions.

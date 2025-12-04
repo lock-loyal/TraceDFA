@@ -1,0 +1,1 @@
+execute emergency stop, immediately terminate uav's flight operations, user. activate emergency stop command during flight.

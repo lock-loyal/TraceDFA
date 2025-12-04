@@ -1,0 +1,1 @@
+standard search, allow user to perform standard search for cultural assets or rest points, user. activate standard search feature, input search criteria including keywords and location, submit search, system processes request, return matching list of cultural assets or rest points. search results displayed within 10 seconds.

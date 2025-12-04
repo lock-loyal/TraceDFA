@@ -1,0 +1,1 @@
+view cultural asset details, allow user to access information about a specific cultural asset, user. select cultural asset from list, request details, system retrieves and displays asset information including description, location and category. system displays error if asset does not exist.

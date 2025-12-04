@@ -1,0 +1,1 @@
+adjust waypoint positions, users reposition existing waypoints by dragging markers on the map, flight route planner. drag existing waypoint markers to new locations, automatically updates connecting flight path segments.

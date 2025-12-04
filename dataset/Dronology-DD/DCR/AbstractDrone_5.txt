@@ -1,0 +1,1 @@
+enforce flight mode transition rules, restrict mode changes based on current flight zone conditions, system. prevent invalid mode transitions according to flight zone constraints.

@@ -1,0 +1,1 @@
+configure status monitoring frequency, sets interval for receiving uav status updates, system. send set_monitor_frequency command with specified interval.

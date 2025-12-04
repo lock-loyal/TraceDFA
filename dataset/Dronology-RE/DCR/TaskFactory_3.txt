@@ -1,0 +1,1 @@
+define waypoint task, create waypoint task directing uav to specific coordinate, mission planner. create waypoint task directing uav to specific coordinate.

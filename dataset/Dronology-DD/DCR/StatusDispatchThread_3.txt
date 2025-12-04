@@ -1,0 +1,1 @@
+process incoming uav messages, parse and dispatch different uav message types for appropriate handling, system. categorize messages as state or mode change, trigger corresponding updates.

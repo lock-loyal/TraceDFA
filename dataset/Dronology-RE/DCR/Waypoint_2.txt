@@ -1,0 +1,1 @@
+define approach speed, set approaching speed for each waypoint to control uav movement between points, flight route manager. waypoints include configurable approaching speed parameter.

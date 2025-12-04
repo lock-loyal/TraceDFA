@@ -1,0 +1,1 @@
+establish initial connection parameters, exchange necessary parameters between uav and ground station during handshake, system. parameters include home coordinates and safety case.

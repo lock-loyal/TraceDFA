@@ -1,0 +1,1 @@
+external service contribution, enable external systems to contribute custom services to the dronology ecosystem, system. external systems provide service class and instance, system registers them for access.

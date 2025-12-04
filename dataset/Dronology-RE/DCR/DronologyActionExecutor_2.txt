@@ -1,0 +1,1 @@
+confirm route assignment, require user confirmation before assigning new flight routes to uav, route assignment operator. user must confirm route assignments through dialog.

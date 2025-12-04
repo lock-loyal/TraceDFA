@@ -1,0 +1,1 @@
+base position configuration, sets home coordinates for drone return operations, operator. define base coordinates as reference point for returntohome functionality.

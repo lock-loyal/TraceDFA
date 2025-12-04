@@ -1,0 +1,1 @@
+handle handshake messages, manage initial handshake messages from uavs to establish communication, ground station manager. receive handshake message, post to handshake processing queue.

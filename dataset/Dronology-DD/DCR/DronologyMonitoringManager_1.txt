@@ -1,0 +1,1 @@
+publish monitoring messages, allows components to publish monitoring messages to the monitoring manager, system. components publish messages, monitoring manager queues messages for processing.

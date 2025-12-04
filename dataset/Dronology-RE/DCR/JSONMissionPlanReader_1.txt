@@ -1,0 +1,1 @@
+define mission with multiple uavs, define coordinated missions involving multiple uavs each with assigned tasks, mission planner. mission planner defines coordinated missions involving multiple uavs each with assigned tasks.

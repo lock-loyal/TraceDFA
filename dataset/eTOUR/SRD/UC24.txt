@@ -1,0 +1,1 @@
+view feedback, allow agency operator to view all feedback for a selected site, agency operator. view sites from search results, select site and activate feedback view function, system retrieves and displays site feedback, notify successful display. system ensures feedback visibility upon selection.

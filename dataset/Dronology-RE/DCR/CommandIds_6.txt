@@ -1,0 +1,1 @@
+location targeting, command uav to move to specific location using goto command, uav operator. user sends goto location command with coordinates.

@@ -1,0 +1,1 @@
+manage cultural asset preference, allow tourist to add preferred cultural asset, tourist. browse cultural assets, select favorite item, save preference, update preference list, notify successful addition. system prevents duplicate entries.

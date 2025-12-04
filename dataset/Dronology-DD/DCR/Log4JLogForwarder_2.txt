@@ -1,0 +1,1 @@
+forward log messages to root logger, system forwards log messages to root logger for centralized handling, system. send info/warn/error level messages to root logger.

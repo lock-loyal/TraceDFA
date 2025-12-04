@@ -1,0 +1,1 @@
+monitoring handler registration, register a data handler to process incoming monitoring messages, monitoring components. monitoring components register handler to start processing messages.

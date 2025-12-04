@@ -1,0 +1,1 @@
+validate pvector conversion accuracy, ensures correct transformation from nvector to pvector coordinates, system. convert nvector to pvector, compare with precomputed values within error margin.

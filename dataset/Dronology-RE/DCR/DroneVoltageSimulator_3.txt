@@ -1,0 +1,1 @@
+battery state management, track battery states including charging depleting and stable, drone simulator. battery state transitions between charging depleting and stable based on operations.

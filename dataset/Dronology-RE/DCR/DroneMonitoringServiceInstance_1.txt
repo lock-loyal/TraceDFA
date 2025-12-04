@@ -1,0 +1,1 @@
+monitoring handler registration, register message handlers for processing monitoring data based on artifact identifiers, monitoring system. register message handlers to process monitoring data for specific artifact identifiers.

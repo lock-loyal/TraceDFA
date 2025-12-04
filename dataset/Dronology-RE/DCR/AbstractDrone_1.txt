@@ -1,0 +1,1 @@
+manage base position, set base location as drone's home coordinates for return operations, drone operator. base location set as drone's home coordinates for return operations.

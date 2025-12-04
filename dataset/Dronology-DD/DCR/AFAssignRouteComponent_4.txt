@@ -1,0 +1,1 @@
+maintain uav status visibility during route assignment, display realtime status indicators including battery level and health status during route configuration, system. show battery percentage, health color coding, and operational status throughout assignment process.

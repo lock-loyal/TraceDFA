@@ -1,0 +1,1 @@
+modify refreshment point feedback, allow tourist to edit their existing comment for a refreshment point, tourist. select rest point, edit comment text and submit changes, system validates unchanged rating, update comment in database, notify successful modification. system prevents rating change during feedback edit.

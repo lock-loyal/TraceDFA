@@ -1,0 +1,1 @@
+monitor directory for file changes, track file modifications in specified directories and notify registered services, system. detect file creation, modification, deletion events in monitored directories, send notifications to subscribed services.

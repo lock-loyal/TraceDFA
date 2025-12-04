@@ -1,0 +1,1 @@
+monitor battery voltage levels, provides realtime voltage status during flight operations, system. retrieve current voltage level from battery simulation component.

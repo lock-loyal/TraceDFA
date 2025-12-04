@@ -1,0 +1,1 @@
+modify general preferences, allow tourist to update existing general preferences, tourist. activate preferences modification, edit preferences fields and submit, validate updated data, confirm changes, save updated preferences, notify successful update. changes apply only to authenticated tourist preferences.

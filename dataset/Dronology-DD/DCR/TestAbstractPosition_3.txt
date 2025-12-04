@@ -1,0 +1,1 @@
+distance calculation accuracy, verify precise distance computation between geographic coordinates, system. calculate distance between two lla points, ensure results match expected values within tolerance.

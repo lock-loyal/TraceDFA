@@ -1,0 +1,1 @@
+service discovery, allow clients to retrieve list of available services or specific service instances, service consumer. clients retrieve services via getservice or getservices.

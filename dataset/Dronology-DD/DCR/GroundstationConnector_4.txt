@@ -1,0 +1,1 @@
+enforce unique listener registration, prevent duplicate status listeners for the same uav identifier, system. check existing registrations before adding new status listener.

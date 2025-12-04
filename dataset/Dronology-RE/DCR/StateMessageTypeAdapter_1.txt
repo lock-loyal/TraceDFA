@@ -1,0 +1,1 @@
+monitor drone state, track realtime status including location attitude velocity and operational mode, monitoring system. continuously track drone state parameters such as location, attitude, velocity, and operational mode.

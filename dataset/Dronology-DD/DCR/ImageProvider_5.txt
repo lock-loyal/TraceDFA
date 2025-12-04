@@ -1,0 +1,1 @@
+represent uav waypoints with dot icons, use dot icons to mark waypoints on the map, ui. load dot icon from resources, display at waypoint coordinates.

@@ -1,0 +1,1 @@
+prevent concurrent edits, block simultaneous modifications by prompting unsaved changes confirmation, flight route editor. user attempts to edit another route during active edit, system shows warning dialog.

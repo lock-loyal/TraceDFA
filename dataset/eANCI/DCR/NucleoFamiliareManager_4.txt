@@ -1,0 +1,1 @@
+adjust family membership count, let employee increment/decrement member numbers during lifecycle changes, employee. employee accesses family profile management, system shows current member count, employee triggers add/remove action based on civil events, system updates official composition records, changes require valid justification documentation.

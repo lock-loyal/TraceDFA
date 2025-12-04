@@ -1,0 +1,1 @@
+ground station connection registration, allow ground stations to register and establish communication channels, ground station operator. ground station sends registration request, system verifies uniqueness and establishes connection, ground station id must be unique.

@@ -1,0 +1,1 @@
+ensure continuous command dispatch, maintain active connection and process commands until shutdown is triggered, system. monitor queue for new commands, continue processing until shutdown signal received.

@@ -1,0 +1,1 @@
+velocity tracking, track and report current velocity of uav in realtime, monitoring system. monitoring system receives velocity updates during flight.

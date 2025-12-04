@@ -1,0 +1,1 @@
+view rest point details, display comprehensive rest point information in card format, agency operator. select rest point from list, click point card button, view detailed attributes including geographic coordinates, operating hours, ratings. system shows data in structured form layout.

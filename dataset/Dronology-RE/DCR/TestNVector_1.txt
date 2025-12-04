@@ -1,0 +1,1 @@
+coordinate conversion validation, validate accurate conversion between nvector and lla coordinate systems, coordinate system manager. ensure accurate conversion between coordinate systems for precise drone navigation.

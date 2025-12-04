@@ -1,0 +1,1 @@
+retrieve cultural assets, allow agency operator to view full list of cultural assets, agency operator. request cultural assets list display, system fetches and displays all cultural assets. operation completes within 10 seconds.

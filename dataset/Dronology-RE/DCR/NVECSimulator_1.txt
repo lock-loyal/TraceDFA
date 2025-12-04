@@ -1,0 +1,1 @@
+flight path simulation, simulate uav movement along flight path using nvector coordinate system, simulation manager. simulate uav movement between waypoints using nvector coordinate calculations.

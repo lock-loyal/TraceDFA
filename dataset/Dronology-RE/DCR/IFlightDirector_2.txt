@@ -1,0 +1,1 @@
+waypoint management, allow adding and clearing waypoints during flight operations, flight director. add new waypoints to flight path or clear existing waypoints during flight.

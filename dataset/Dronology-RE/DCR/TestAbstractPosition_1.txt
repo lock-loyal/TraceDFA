@@ -1,0 +1,1 @@
+validate ned conversion, verify conversion between lla coordinates and ned vectors maintains accuracy for drone positioning, flight route manager. convert lla coordinates to ned vectors and back to confirm precise positioning.

@@ -1,0 +1,1 @@
+handle duplicate employee, manage duplicate employee registration attempts, administrator. system detects duplicate matricola or login during registration, displays error message, administrator reviews entered data and resubmits corrected information, exit when registration succeeds or administrator cancels operation, extends insert employee use case to handle conflicts.

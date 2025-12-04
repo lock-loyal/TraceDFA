@@ -1,0 +1,1 @@
+coordinate persistence, map coordinate entities to xml elements during serialization, coordinate manager. coordinate entities mapped to corresponding xml elements.

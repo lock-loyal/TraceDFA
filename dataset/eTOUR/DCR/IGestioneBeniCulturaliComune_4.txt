@@ -1,0 +1,1 @@
+view cultural asset statistics, allow operator to retrieve last 30 days statistics for a cultural asset, operator. select cultural asset, system fetches and displays statistics showing feedback distribution over last 30 days. system must return data within 5 seconds.

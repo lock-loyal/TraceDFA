@@ -1,0 +1,1 @@
+real time state monitoring, process and forward real time uav state messages to monitoring components, monitoring system. monitoring system processes real time uav state messages and forwards to components.

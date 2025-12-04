@@ -1,0 +1,1 @@
+track uav state changes, monitor and update operational states of uavs during missions, system. detect state changes in uavs and update system records accordingly.

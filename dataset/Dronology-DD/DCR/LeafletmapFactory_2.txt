@@ -1,0 +1,1 @@
+configure default map view, sets initial map center coordinates and zoom level upon initialization, system. load map with predefined center coordinates and zoom level.

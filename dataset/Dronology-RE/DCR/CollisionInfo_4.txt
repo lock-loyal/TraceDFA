@@ -1,0 +1,1 @@
+collision alert generation, generate alerts when uavs exceed minimum separation distance, safety monitor. alerts triggered when interuav distance violates safety parameters.

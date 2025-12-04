@@ -1,0 +1,1 @@
+initiate uav takeoff sequence, triggers takeoff procedure through dedicated button with altitude specification, user. click takeoff button, input target altitude, confirm takeoff.

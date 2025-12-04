@@ -1,0 +1,1 @@
+command transmission, transmit drone commands via network connection to uavs, ground station connector. dispatcher sends commands from queue through output stream to uav.

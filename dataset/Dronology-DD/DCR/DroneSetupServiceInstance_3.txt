@@ -1,0 +1,1 @@
+resend commands to uavs, allows resending commands to a uav in case of communication failure, user. select uav, resend command.

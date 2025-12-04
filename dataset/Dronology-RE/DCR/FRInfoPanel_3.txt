@@ -1,0 +1,1 @@
+route selection, select flight route from list to view and edit details, flight route manager. click route in list highlights it and displays details.

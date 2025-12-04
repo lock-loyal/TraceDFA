@@ -1,0 +1,1 @@
+create rest point, allow agency operator to add new rest point data, agency operator. activate rest point creation feature, display empty form, fill form fields and submit, validate data, confirm submission, save new rest point with entered data, notify successful creation. system validates input to prevent incomplete or invalid data submission.

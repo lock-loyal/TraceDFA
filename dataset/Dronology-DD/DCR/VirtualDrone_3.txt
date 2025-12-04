@@ -1,0 +1,1 @@
+simulate uav landing procedures, executes landing sequence including battery drain checkpoint, system. initiate landing, stop battery drain, verify battery checkpoint.

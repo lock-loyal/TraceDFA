@@ -1,0 +1,1 @@
+enforce safety directives, checks if flight is under safetyrelated restrictions during operations, system. verify safety status before proceeding with flight commands.

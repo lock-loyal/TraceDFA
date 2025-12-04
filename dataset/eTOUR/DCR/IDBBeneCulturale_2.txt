@@ -1,0 +1,1 @@
+modify cultural asset, allow agency operator to edit existing cultural asset details, agency operator. select cultural asset for editing, view data in form, make changes and submit, validate updated data, update database with new information, notify successful modification. system ensures data consistency during update.

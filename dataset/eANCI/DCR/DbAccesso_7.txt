@@ -1,0 +1,1 @@
+list all accesses, enable administrators to view all registered system users, administrator. administrator requests full access list, system displays logins with types, exit conditions include complete list display or database error.

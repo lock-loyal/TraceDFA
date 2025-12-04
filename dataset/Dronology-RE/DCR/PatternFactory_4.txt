@@ -1,0 +1,1 @@
+enforce pattern validity, restrict pattern creation to predefined supported types, flight pattern factory. unsupported pattern types trigger error during creation.

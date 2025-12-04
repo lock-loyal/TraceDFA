@@ -1,0 +1,1 @@
+configure online map sources, integrate thirdparty online map services through predefined urls, system administrator. administrator configures external map services by specifying provider urls.

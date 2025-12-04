@@ -1,0 +1,1 @@
+inline edit route info, enable inline editing of route name and description via doubleclick, flight route ui. doubleclick route name or description to edit in text fields.

@@ -1,0 +1,1 @@
+retrieve search preferences, allow tourist to view all search preferences, tourist. request search preferences display, system fetches preferences list, display all saved search preferences. results must include all preferences associated with authenticated tourist.

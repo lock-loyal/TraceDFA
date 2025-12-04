@@ -1,0 +1,1 @@
+altitude workaround, temporarily set altitude to fixed value during testing phase, drone fleet manager. altitude temporarily fixed at 10 meters during testing.

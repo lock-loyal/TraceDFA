@@ -1,0 +1,1 @@
+define flight waypoints, specify ordered list of waypoints representing the flight path, flight route designer. flight plan includes ordered waypoints defining the flight path from start to end location.

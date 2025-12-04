@@ -1,0 +1,1 @@
+resend uav commands, resend commands to uavs in case of communication failures, uav command handler. resend commands when previous attempts fail.

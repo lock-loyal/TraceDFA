@@ -1,0 +1,1 @@
+handshake communication, establish initial communication between drone and ground station upon connection, drone operator. drone sends handshake message with home coordinates and safety case upon connection.

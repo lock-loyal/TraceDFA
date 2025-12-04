@@ -1,0 +1,1 @@
+pause flight, temporarily suspend uav flight progress while maintaining current position, flight operator. uav halts in midair when pause command received, resumes upon instruction.

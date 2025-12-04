@@ -1,0 +1,1 @@
+deserialize mode change messages, convert json mode change messages into internal message format, system. parse json message, extract uavid, gsid, mode, create internal message.

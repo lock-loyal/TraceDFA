@@ -1,0 +1,1 @@
+autocenter map view on selected route, automatically adjusts map viewport to display entire selected flight route, system. calculate route bounding coordinates, set map center and zoom level.

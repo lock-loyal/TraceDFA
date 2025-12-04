@@ -1,0 +1,1 @@
+transmit files between client and server, enables transferring files from client to server and vice versa, system. client transmits file to server, server processes and stores file.

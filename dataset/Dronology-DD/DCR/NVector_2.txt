@@ -1,0 +1,1 @@
+convert between coordinate systems, allows conversion between nvector and latitude/longitude/altitude coordinate systems, system. provide bidirectional conversion between nvector and lla coordinate representations.

@@ -1,0 +1,1 @@
+advanced search, allow tourist to perform advanced search using enhanced features, tourist. enable advanced search from personal area, view advanced search form, fill form and submit, system obtains user location and processes request, display results. system completes transaction within 15 seconds.

@@ -1,0 +1,1 @@
+manage menu, allow restaurant operator to create or edit menu items for a specific day, restaurant operator. access menu management interface, select day and restaurant, input or update menu details, save changes, system confirms successful update. only authorized operators can modify menu data.

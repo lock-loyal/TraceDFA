@@ -1,0 +1,1 @@
+cancel active missions, halt all uavs and terminate mission execution, system. issue stop commands to all uavs in mission, clear active tasks.

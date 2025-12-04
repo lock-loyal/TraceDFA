@@ -1,0 +1,1 @@
+manage banner, allow agency operator to associate banner image to rest point, agency operator. select rest point, upload banner image file, save association, display confirmation message. file size must not exceed 2mb.

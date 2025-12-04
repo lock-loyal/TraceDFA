@@ -1,0 +1,1 @@
+manage command queue for uav communication, process outgoing commands in queue and send to uav via socket connection, system. add commands to queue, process each command in order, send via socket.

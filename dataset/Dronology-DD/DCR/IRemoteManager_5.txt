@@ -1,0 +1,1 @@
+service lifecycle control, manage initialization and shutdown of remote services, system. initialize services on startup, shut down services on termination.

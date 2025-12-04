@@ -1,0 +1,1 @@
+automatic map scaling, adjust map viewport to contain all active drones and flight routes, flight monitoring operator. map zooms to encompass all active flight elements during initial view.

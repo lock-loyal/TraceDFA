@@ -1,0 +1,1 @@
+simulate multidrone scenario, create simulation scenarios with multiple drones in predefined locations, demo coordinator. demo coordinator creates scenarios with multiple drones at predefined coordinates.

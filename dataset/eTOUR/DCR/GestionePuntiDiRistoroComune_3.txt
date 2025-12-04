@@ -1,0 +1,1 @@
+view refreshment point ratings, allow user to view rating statistics for a rest point, user. select rest point, system retrieves and displays number of votes categorized from 1 to 5 based on feedback from last 30 days. data is displayed in graphical format.

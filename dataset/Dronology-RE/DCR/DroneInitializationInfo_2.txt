@@ -1,0 +1,1 @@
+assign initial location, define initial location using longitude latitude and altitude coordinates during drone setup, drone operator. initial location must be provided with coordinates during setup.

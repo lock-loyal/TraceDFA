@@ -1,0 +1,1 @@
+periodic task activation, check for activatable tasks at fixed rate during mission execution, mission controller. controller periodically checks for tasks ready for activation.

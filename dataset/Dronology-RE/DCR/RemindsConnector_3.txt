@@ -1,0 +1,1 @@
+transmit event data, send serialized event data through dedicated communication probes, monitoring system. events transmitted via probes after json serialization.

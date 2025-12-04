@@ -1,0 +1,1 @@
+handle message parsing errors, detect and log errors during message parsing to ensure system stability, system. catch parsing exceptions, log error details, continue processing.

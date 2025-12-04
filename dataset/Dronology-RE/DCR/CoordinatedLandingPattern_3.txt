@@ -1,0 +1,1 @@
+altitude coordination, set coordination altitude for uavs during landing pattern, mission planner. set coordination altitude if not already defined.

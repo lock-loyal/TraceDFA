@@ -1,0 +1,1 @@
+search by requester id, allow employee to list applications submitted by specific citizen, employee. employee selects requester search option, enters citizen identifier, system retrieves all applications linked to citizen, employee views application list, employee must have valid access permissions.

@@ -1,0 +1,1 @@
+altitude takeoff, initiate uav takeoff procedure with specified target altitude parameter, flight operator. operator specifies altitude parameter for takeoff.

@@ -1,0 +1,1 @@
+assign flight plan to uav, enables assigning a predefined flight plan to a specific uav identified by uav_id, user. select uav, choose flight plan, assign to uav.

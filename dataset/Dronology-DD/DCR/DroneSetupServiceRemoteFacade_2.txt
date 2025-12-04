@@ -1,0 +1,1 @@
+monitor drone status changes, enables adding and removing listeners to track changes in drone operational status, system. add listener to receive status updates, remove listener when no longer needed.

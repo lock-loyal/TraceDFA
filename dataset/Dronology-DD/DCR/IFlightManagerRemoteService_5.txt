@@ -1,0 +1,1 @@
+pause active flight, enables pausing the current flight of a selected uav, user. select uav in flight, activate pause command.

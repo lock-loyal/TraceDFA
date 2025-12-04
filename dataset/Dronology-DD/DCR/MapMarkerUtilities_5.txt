@@ -1,0 +1,1 @@
+restrict map interactions during nonedit mode, prevents waypoint modifications when edit mode is inactive, system. disable drag/add operations when not in edit mode.

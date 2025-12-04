@@ -1,0 +1,1 @@
+takeoff procedure, execute vertical ascent of uav to predefined altitude, flight operator. operator initiates takeoff sequence with target altitude.

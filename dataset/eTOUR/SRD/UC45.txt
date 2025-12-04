@@ -1,0 +1,1 @@
+visualize personal statistics, allow rest point operator to view personal statistics, rest point operator. select display personal statistics feature, system displays statistics data form for rest point. system displays data on screen, server connection interruption.

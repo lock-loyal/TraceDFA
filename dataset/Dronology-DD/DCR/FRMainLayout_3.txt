@@ -1,0 +1,1 @@
+highlight selected flight route, visually distinguishes selected route from others in the list, user. click route in list, highlight selected item.

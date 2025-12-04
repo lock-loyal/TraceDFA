@@ -1,0 +1,1 @@
+server connection management, establish and maintain connection to backend service for data exchange, system. ui connects to backend service at specified host and port to exchange data.

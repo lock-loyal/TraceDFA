@@ -1,0 +1,1 @@
+command acknowledgment, acknowledge receipt and processing of commands sent to the drone, ground station. drone sends acknowledgment message with command identifier upon receiving instructions.

@@ -1,0 +1,1 @@
+add entries to keyspecific list, enables adding new entries to a list associated with a specific key, system. check if key exists, create new list or append to existing.

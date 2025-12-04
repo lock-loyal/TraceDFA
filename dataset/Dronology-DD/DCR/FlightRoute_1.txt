@@ -1,0 +1,1 @@
+flight route creation and management, allows users to create and manage flight routes containing waypoints, user. create route, add/remove waypoints, set name and description.

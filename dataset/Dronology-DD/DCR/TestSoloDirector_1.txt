@@ -1,0 +1,1 @@
+validate return to home command with invalid coordinates, ensures returntohome command fails when provided coordinates are not in the flight plan, system. check if provided coordinates exist in flight plan, throw exception if not present.

@@ -1,0 +1,1 @@
+display navigation bar with drone controls, set navigation bar as main ui component containing flight controls and views, user. load navigation bar on ui startup, provide access to flight controls.

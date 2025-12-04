@@ -1,0 +1,1 @@
+define flight route extension, establish .froute as standard file extension for flight route definitions, flight route manager. flight route definitions saved with .froute extension.

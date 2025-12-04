@@ -1,0 +1,1 @@
+view administrator by login, allow administrator to find administrator via login credentials, administrator. administrator enters login identifier, system returns corresponding administrator data, exit when data displays or invalid login error occurs, login must exist in system and be associated with administrator role.

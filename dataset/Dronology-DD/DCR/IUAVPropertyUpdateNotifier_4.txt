@@ -1,0 +1,1 @@
+track uav velocity, monitor and update realtime velocity of uavs during flight, system. maintain current velocity data for active uavs during missions.

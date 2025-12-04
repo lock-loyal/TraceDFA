@@ -1,0 +1,1 @@
+associate uavs with ground stations, link each uav to specific ground station for management purposes, system. assign and update ground station id for each uav.

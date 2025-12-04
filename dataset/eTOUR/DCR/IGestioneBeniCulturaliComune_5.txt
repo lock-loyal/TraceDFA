@@ -1,0 +1,1 @@
+modify cultural asset feedback, allow tourist to update existing feedback for a cultural asset, tourist. select cultural asset and edit feedback, system validates and saves changes, notify successful update or modification failure. system prevents invalid or incomplete feedback submission.

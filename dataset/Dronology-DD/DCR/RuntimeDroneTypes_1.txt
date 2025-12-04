@@ -1,0 +1,1 @@
+set runtime environment mode, configure system to operate in simulation or physical mode during initialization, system. select simulation or physical mode during initialization, cannot change after initial setup. mode can only be set once during execution.

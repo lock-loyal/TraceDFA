@@ -1,0 +1,1 @@
+verify destination reached status, check if drone has reached target coordinates within simulation step, system. compare current position to target, return true if within distance threshold.

@@ -1,0 +1,1 @@
+view all administrators, allow administrator to list all registered administrators, administrator. administrator accesses administrator management section, system displays complete list of administrators with key details, exit when list displays or empty database notification occurs.

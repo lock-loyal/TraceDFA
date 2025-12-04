@@ -1,0 +1,1 @@
+list active flights, displays all currently active flights in the system, user. access flight manager, view active flights list.

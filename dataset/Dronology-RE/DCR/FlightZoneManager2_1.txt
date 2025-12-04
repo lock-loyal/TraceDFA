@@ -1,0 +1,1 @@
+flight plan scheduling, assign pending flight plans to available uavs and manage takeoff order, flight zone manager. flight zone manager assigns pending flight plans to available uavs, manages takeoff order based on readiness checks.

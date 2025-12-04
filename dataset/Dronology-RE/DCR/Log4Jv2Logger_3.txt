@@ -1,0 +1,1 @@
+error severity differentiation, differentiate error severity levels for mission and hardware components, system administrator. mission errors logged with mission error level, hardware failures logged with hw fatal level.

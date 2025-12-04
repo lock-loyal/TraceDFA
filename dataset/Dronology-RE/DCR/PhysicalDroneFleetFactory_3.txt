@@ -1,0 +1,1 @@
+coordinate assignment, set initial geographic coordinates including latitude and longitude for drone activation, drone fleet manager. initial coordinates set during drone activation.

@@ -1,0 +1,1 @@
+handle automatic takeoff clearance, system checks uav readiness and grants takeoff clearance when conditions are met, system. check uav readiness, grant takeoff clearance if conditions satisfied.

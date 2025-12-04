@@ -1,0 +1,1 @@
+track uav state, monitor realtime state of uav including location altitude velocity and battery level, uav monitoring system. monitor uav state with location, altitude, velocity, and battery level.

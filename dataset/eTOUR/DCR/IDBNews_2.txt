@@ -1,0 +1,1 @@
+update news, allow agency operator to modify existing news, agency operator. select news for editing, display news data in form, edit fields and submit changes, validate updated data, save changes to database, notify successful update. system ensures news exists before modification.

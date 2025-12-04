@@ -1,0 +1,1 @@
+implement hover mode toggle, allow users to enable/disable hoverinplace capability during flight operations through switch control, user. toggle hover mode switch to activate/deactivate position holding feature.

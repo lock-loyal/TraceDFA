@@ -1,0 +1,1 @@
+flight path sequencing, process waypoints in specified order during flight execution, flight director. flight director processes waypoints in specified order, drone proceeds to next waypoint after completing current.

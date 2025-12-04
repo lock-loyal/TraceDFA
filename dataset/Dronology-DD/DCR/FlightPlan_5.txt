@@ -1,0 +1,1 @@
+flight plan validation, ensure flight plan transitions adhere to valid status sequences, system. prevent invalid status changes like completed to flying.

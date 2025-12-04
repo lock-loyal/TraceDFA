@@ -1,0 +1,1 @@
+handle routebased task dependencies, require route tasks to have defined waypoints before pattern expansion, system. validate presence of route waypoints before processing flight patterns.

@@ -1,0 +1,1 @@
+error on duplicate route, throw error when same route assigned to multiple uavs within route set, mission manager. same route assigned to multiple uavs in route set triggers error.

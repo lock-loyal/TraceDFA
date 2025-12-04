@@ -1,0 +1,1 @@
+retrieve feedback, allow agency operator to view tourist feedback for rest point, agency operator. select rest point, request feedback, system displays list of feedback entries with tourist identifiers. system filters feedback based on rest point selection.

@@ -1,0 +1,1 @@
+task identification, retrieve uav identifier and task name for mission task tracking, mission monitoring system. system retrieves uav identifier and task name when tracking mission progress.

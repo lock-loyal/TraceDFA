@@ -1,0 +1,1 @@
+validate coordinate system conversions, ensures accurate conversion between lla and nvector coordinate systems, system. convert lla coordinates to nvector and back, verify accuracy within 5 millimeters.

@@ -1,0 +1,1 @@
+resend failed commands to uav, enables resending commands when previous attempts fail, system. detect command failure, automatically resend command to specified uav.

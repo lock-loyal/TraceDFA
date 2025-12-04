@@ -1,0 +1,1 @@
+drone availability check, verify if drones are available for mission assignment, system. check available drones pool, return boolean status.

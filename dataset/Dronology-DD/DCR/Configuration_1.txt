@@ -1,0 +1,1 @@
+configure initial map view settings, allows setting the initial map center coordinates and zoom level through configuration, user. set map center latitude, longitude, and default zoom level in configuration settings.

@@ -1,0 +1,1 @@
+activate simulator scenario, initialize virtual drones and assign predefined flight routes upon scenario activation, drone simulator operator. activating scenario initializes virtual drones and assigns their predefined flight routes. scenario must exist and have valid drone/flight path assignments.

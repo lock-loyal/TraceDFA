@@ -1,0 +1,1 @@
+manage rest point conventions, enable operator to activate historical conventions for selected rest point, agency operator. select rest point from list, click historical conventions button, view historical convention records in new window. system displays convention history with dates and terms.

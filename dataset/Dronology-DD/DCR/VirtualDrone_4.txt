@@ -1,0 +1,1 @@
+monitor simulated battery consumption, track battery level changes during flight operations, system. update battery status during takeoff, flight, and landing phases.

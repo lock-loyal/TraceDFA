@@ -1,0 +1,1 @@
+coordinate system equality, verify equality of coordinate instances with same latitude longitude and altitude, coordinate system manager. coordinate instances with identical values are considered equal.

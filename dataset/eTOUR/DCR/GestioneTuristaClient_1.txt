@@ -1,0 +1,1 @@
+manage tourist profile, allow tourist to modify personal data, tourist. access profile management, view current data, edit fields and submit changes, validate updated information, save modifications, notify successful update. system checks data validity before saving.

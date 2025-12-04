@@ -1,0 +1,1 @@
+handle session expiration, redirect unauthenticated users to login page, system. system detects expired or invalid session during access modification, redirects user to appropriate login page based on origin (citizen/employee portal), exit when user reaches login screen.

@@ -1,0 +1,1 @@
+transit speed requirement, enforce positive transit speed values for waypoints, flight route manager. transit speed must be greater than zero.

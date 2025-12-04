@@ -1,0 +1,1 @@
+flight mode transition, transition uav flight mode to inair after completing all waypoints, flight director. all waypoints completed, flight director transitions uav to inair mode.

@@ -1,0 +1,1 @@
+terminate battery drain simulation, stop battery consumption process when flight simulation ends, system. halt voltage drain updates upon flight completion.

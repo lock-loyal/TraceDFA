@@ -1,0 +1,1 @@
+resend command to drone, allows resending commands to a specific drone, user. select drone, resend command. drone must exist and be active.

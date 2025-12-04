@@ -1,0 +1,1 @@
+define flight route, specify ordered sequence of waypoints for uav navigation, flight manager. flight route defined as ordered list of waypoints.

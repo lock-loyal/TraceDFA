@@ -1,0 +1,1 @@
+monitor uav status changes, enables realtime monitoring of uav status changes through listeners, system. register listeners to receive notifications on uav status updates.

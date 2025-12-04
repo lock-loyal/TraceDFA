@@ -1,0 +1,1 @@
+physical drone initialization, create physical drone instances with unique identifiers and geographic coordinates, drone fleet manager. drone fleet manager creates physical drone instances with unique identifiers and coordinates.

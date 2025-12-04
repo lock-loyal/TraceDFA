@@ -1,0 +1,1 @@
+view latest comments, allow user to view recent feedback on a rest point, user. select rest point, system retrieves latest 10 comments, display comments in chronological order. system limits retrieval to 3 seconds.

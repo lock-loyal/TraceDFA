@@ -1,0 +1,1 @@
+check destination reached status, verify if uav is within proximity of target waypoint, system. compare current and target positions, return true if within threshold.

@@ -1,0 +1,1 @@
+validate flight pattern parameters, check validity of current and target coordinates before task generation, system. coordinates must be unique and sufficiently separated.

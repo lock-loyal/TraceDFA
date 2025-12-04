@@ -1,0 +1,1 @@
+collision monitoring, perform periodic collision avoidance checks during uav flights, safety system. system executes scheduled collision checks at defined frequency during flight operations.

@@ -1,0 +1,1 @@
+clear all entries for a key, removes all entries from the list associated with a specified key while retaining the key, system. retain key after clearing entries, return success status.

@@ -1,0 +1,1 @@
+delete rest point, remove selected rest point from system, agency operator. select rest point from list, click delete button, confirm deletion action, system removes record from database. deletion cannot be undone.

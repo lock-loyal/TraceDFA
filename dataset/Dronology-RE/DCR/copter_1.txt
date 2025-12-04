@@ -1,0 +1,1 @@
+drone connection, establish connection to physical or simulated drones based on specified parameters, drone operator. connect to drone via ip or launch simulated instance with home coordinates and speedup.

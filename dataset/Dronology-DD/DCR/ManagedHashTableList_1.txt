@@ -1,0 +1,1 @@
+manage grouped entries, allows storage and retrieval of grouped entries with automatic empty list handling, system. store entries grouped by key, return empty list when no entries exist, prevent null returns.

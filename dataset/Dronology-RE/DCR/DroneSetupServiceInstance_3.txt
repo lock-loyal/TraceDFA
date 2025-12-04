@@ -1,0 +1,1 @@
+retrieve active uavs, provide list of currently active uavs with status information, drone setup operator. drone setup operator retrieves list of active uavs.

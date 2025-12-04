@@ -1,0 +1,1 @@
+manage tourist records, allow agency operator to view, modify, activate or delete tourist accounts, agency operator. access tourist management interface, view list of tourists, select a tourist entry, perform actions like edit, activate, delete or view detailed profile, confirm changes or operations. system ensures data consistency and validation during modifications.

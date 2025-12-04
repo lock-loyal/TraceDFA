@@ -1,0 +1,1 @@
+remote service registration, allows remote components to register their services with the system, system. remote component sends registration request, system registers service.

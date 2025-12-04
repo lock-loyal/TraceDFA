@@ -1,0 +1,1 @@
+logout citizen session, allow citizen to terminate their session, citizen. citizen clicks logout button, system invalidates session data, citizen redirected to home page, exit when session terminated. citizen must have active session.

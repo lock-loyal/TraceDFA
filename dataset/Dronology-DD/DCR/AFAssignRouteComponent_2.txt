@@ -1,0 +1,1 @@
+confirm route validity before assignment, ensure selected routes contain valid waypoint configurations before assigning to uav, system. check waypoint count exceeds zero when user attempts route assignment.

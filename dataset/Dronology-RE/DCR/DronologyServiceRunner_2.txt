@@ -1,0 +1,1 @@
+configure runtime environment, set runtime environment to physical drone operations mode, system administrator. system administrator configures environment for physical drone operations.

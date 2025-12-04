@@ -1,0 +1,1 @@
+validate unit vector normalization, ensure nvector components form unit vector during instantiation, system. automatically normalize vector components to unit length during object creation.

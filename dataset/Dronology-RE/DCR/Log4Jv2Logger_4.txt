@@ -1,0 +1,1 @@
+exception logging with context, log exceptions with context markers for mission or hardware categories, system administrator. exceptions include mission or hardware context markers based on error source.

@@ -1,0 +1,1 @@
+coordinate conversion, convert lla coordinates to nvector representation for geodetic calculations, system. convert lla coordinates to nvector format when required for spatial computations.

@@ -1,0 +1,1 @@
+simulate uav takeoff procedures, simulates takeoff process including altitude gain and battery drain, system. initiate takeoff sequence, update altitude, start battery consumption.

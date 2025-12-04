@@ -1,0 +1,1 @@
+search tourists, allow agency operator to search tourists by name and activation status, agency operator. access search functionality, specify search criteria including name and status, submit search, display matching results. system filters results based on active or inactive status and partial name match.

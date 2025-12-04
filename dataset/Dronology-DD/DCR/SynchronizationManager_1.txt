@@ -1,0 +1,1 @@
+synchronize uavs at designated points, coordinate multiple uavs to wait at designated synchronization points until all arrive, system. create synchronization points, register uavs, hold until all uavs arrive.

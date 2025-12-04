@@ -1,0 +1,1 @@
+update uav coordinates, system updates uav's current coordinates during flight, system. continuously update coordinates based on uav's position.

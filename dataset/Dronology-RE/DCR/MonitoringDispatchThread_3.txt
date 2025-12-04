@@ -1,0 +1,1 @@
+publish status updates, publish uav status updates to monitoring manager for systemwide tracking, monitoring system. dispatcher publishes each incoming uav message to monitoring manager.

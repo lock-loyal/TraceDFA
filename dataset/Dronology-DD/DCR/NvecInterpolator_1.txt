@@ -1,0 +1,1 @@
+calculate intermediate flight positions, compute precise intermediate positions for uav movement between waypoints using bisection method, system. iteratively adjust position estimates until within 1mm tolerance of target distance.

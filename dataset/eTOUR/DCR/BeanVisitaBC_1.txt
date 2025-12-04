@@ -1,0 +1,1 @@
+leave feedback for cultural asset, allow tourist to submit feedback after visiting cultural asset, tourist. activate feedback form, enter rating and comments, submit form, validate input, store feedback data. feedback submission requires valid authentication.

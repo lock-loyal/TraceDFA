@@ -1,0 +1,1 @@
+register user access, allow administrator to create new system user, administrator. administrator navigates to user registration form, enters login, password, and type, system validates login uniqueness and creates access, exit conditions include access created or duplicate login error, login must be unique and conform to [azaz09._] characters under 30 length.

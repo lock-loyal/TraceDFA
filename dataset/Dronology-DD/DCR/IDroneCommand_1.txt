@@ -1,0 +1,1 @@
+define standard drone commands, ensure all drone commands include uav id, system. each command must include uav identifier.

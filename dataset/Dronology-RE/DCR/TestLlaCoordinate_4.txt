@@ -1,0 +1,1 @@
+string representation consistency, maintain standardized string format for lla coordinate display, system. coordinates displayed as llacoordinate(lat, lon, alt) with six decimal places precision.

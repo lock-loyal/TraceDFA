@@ -1,0 +1,1 @@
+command queue management, maintain ordered queue for outgoing drone commands, ground station connector. outgoing commands are queued and processed in sequence.

@@ -1,0 +1,1 @@
+route selection confirmation, prompt user confirmation before deleting a flight route, flight route manager. user initiates route deletion, system prompts confirmation.

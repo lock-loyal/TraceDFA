@@ -1,0 +1,1 @@
+validate ground station connection requests, ensure only properly formatted connection requests are accepted, system. verify message type as connectionrequestmessage during handshake.

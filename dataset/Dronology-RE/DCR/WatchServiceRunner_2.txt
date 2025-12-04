@@ -1,0 +1,1 @@
+batch file change notifications, aggregate multiple file changes within short period into single notification, system service. multiple file changes detected within 500 milliseconds trigger single aggregated notification.

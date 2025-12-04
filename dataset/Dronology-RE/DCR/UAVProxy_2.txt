@@ -1,0 +1,1 @@
+update uav coordinates, update uav's current position with latitude longitude and altitude values, uav telemetry handler. update uav's current position using latitude, longitude, and altitude.

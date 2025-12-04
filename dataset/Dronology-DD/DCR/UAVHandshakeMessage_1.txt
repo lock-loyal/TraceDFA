@@ -1,0 +1,1 @@
+exchange home position during handshake, transmit uav home coordinates during initial connection handshake with ground station, system. ground station and uav exchange home coordinates during connection handshake.

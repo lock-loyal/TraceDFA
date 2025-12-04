@@ -1,0 +1,1 @@
+coordinate collision avoidance checks, system performs regular collision avoidance checks during flight operations, system. execute collision detection algorithms at fixed intervals, adjust flight paths if needed.

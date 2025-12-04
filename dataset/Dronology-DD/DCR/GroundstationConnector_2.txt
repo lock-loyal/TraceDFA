@@ -1,0 +1,1 @@
+forward drone commands to gcs, enables sending drone commands from dronology to connected ground control stations, system. send commands through established communication channels to gcs.

@@ -1,0 +1,1 @@
+view search preferences, allow operator to retrieve and display search preferences associated with a tourist, cultural asset or rest point, operator. select entity to view preferences, system fetches and displays associated search preferences, handle no preferences found. system must return valid list even if empty.

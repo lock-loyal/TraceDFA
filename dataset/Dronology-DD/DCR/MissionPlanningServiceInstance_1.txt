@@ -1,0 +1,1 @@
+execute predefined mission plans, allows user to execute predefined mission plans stored in the system, user. select mission plan, trigger execution through mission controller.

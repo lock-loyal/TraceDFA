@@ -1,0 +1,1 @@
+login, authenticate registered user, registered user. activate login feature, enter username and password, select user type, submit credentials, validate data, grant access upon successful authentication or deny access, notify authentication failure. system locks account after 3 invalid attempts.

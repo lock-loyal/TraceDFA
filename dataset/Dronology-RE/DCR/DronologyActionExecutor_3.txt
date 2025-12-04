@@ -1,0 +1,1 @@
+return to home, initiate uav return to home location with status validation, flight operator. validate uav status before executing return home command.

@@ -1,0 +1,1 @@
+realtime mission waypoint monitoring, subscribe to and display realtime updates on mission waypoint changes, monitoring operator. monitoring operator subscribes to mission waypoint updates for realtime display.

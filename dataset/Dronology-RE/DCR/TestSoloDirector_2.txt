@@ -1,0 +1,1 @@
+home coordinate position, handle home coordinate as first last or intermediate waypoint in flight plan, flight plan scheduler. home coordinate is first, last, or intermediate waypoint in flight plan.

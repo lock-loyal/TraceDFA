@@ -1,0 +1,1 @@
+delete waypoint entries, provides delete button per waypoint row with confirmation dialog, user. click delete button, confirm deletion in dialog. prevent accidental deletions through confirmation.

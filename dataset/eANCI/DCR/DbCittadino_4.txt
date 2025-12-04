@@ -1,0 +1,1 @@
+search citizen records, allow employee to retrieve citizen information, employee. employee enters search criteria (full name or tax code), system returns matching citizen profiles with core attributes, employee must have search permissions, exit conditions include displaying results or handling nomatch scenarios through empty result set.

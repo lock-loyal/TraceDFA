@@ -1,0 +1,1 @@
+flight status management, manage flight status transitions from planned to flying to completed, system. flight status changes only allowed from planned to flying, flying to completed.

@@ -1,0 +1,1 @@
+position calculation, compute next position based on current location target and travel distance maintaining consistent altitude, simulation engine. drone movement calculates next position using current location target and specified distance, altitude remains unchanged during movement.

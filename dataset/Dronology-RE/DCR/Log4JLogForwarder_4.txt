@@ -1,0 +1,1 @@
+integrate logging components, integrate with log4j2 framework for logging functionality, logging system. integrates with log4j2 framework for logging.

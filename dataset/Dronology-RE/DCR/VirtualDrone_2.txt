@@ -1,0 +1,1 @@
+battery level tracking, track and update battery level during flight operations, flight simulator. battery level tracked and updated during flight operations.

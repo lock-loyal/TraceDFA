@@ -1,0 +1,1 @@
+flight route configuration, define flight routes by specifying waypoints and takeoff altitude, flight route manager. flight routes configured with ordered waypoints and takeoff altitude.

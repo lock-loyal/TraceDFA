@@ -1,0 +1,1 @@
+define project identity, specify project name for display in user interface elements, system administrator. administrator enters project name to be shown in ui headers or titles.

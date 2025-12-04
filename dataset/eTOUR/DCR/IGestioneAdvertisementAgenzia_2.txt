@@ -1,0 +1,1 @@
+delete advertisement, allow agency operator to remove existing advertisement, agency operator. select advertisement for deletion, confirm deletion action, system removes advertisement, notify successful deletion. system verifies advertisement existence before deletion.

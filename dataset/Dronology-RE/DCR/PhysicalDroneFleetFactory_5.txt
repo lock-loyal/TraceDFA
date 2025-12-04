@@ -1,0 +1,1 @@
+fleet registration, automatically register initialized drones with central fleet management system, drone fleet manager. initialized drones automatically registered to central fleet.

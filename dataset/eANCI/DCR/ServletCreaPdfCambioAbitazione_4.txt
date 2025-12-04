@@ -1,0 +1,1 @@
+validate property occupancy, ensure declared residence occupancy compliance, employee. system crosschecks property ownership/rental status with municipal registry, employee confirms occupancy legitimacy through police municipal report, exit when pdf includes authorized officer's disposition statement, rental properties require active contract registration in municipal archive.

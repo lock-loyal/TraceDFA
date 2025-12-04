@@ -1,0 +1,1 @@
+coordinatebased initialization, initialize drone positions using latitude longitude and altitude coordinates, drone fleet configuration. drone positions initialized via coordinate values (latitude longitude altitude).

@@ -1,0 +1,1 @@
+realtime position tracking, collect and store uav position updates including latitude longitude and altitude, monitoring system. process incoming uav state messages to update current positions.

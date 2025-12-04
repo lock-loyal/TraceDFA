@@ -1,0 +1,1 @@
+automatic uav list refresh, updates active uav list when new drones connect or existing disconnect, system. periodically check server for active uav changes, update ui accordingly.

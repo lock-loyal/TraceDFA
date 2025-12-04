@@ -1,0 +1,1 @@
+incorrect data, handle invalid search parameters by redisplaying form, employee. system shows error message for invalid code/status input, employee corrects search criteria, extends search use cases when invalid parameters detected.

@@ -1,0 +1,1 @@
+navigate to next waypoint, directs uav to proceed to next predefined waypoint in flight plan, system. execute flytonextpoint command after reaching current waypoint.

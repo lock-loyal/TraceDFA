@@ -1,0 +1,1 @@
+checkpoint recording, capture current battery state at specific simulation intervals, system monitoring. checkpoint recording tracks battery status at defined points.

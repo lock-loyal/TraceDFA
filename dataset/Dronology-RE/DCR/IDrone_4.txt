@@ -1,0 +1,1 @@
+send drone commands, transmit control instructions to drone including velocity adjustments, control system. commands sent to drone, executed if valid, exceptions thrown for invalid commands.

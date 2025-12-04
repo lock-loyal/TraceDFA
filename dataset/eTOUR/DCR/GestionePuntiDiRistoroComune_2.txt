@@ -1,0 +1,1 @@
+view refreshment point comments, allow tourist to view latest comments left by visitors, tourist. select rest point, system fetches and displays last 10 comments sorted by date. comments are retrieved within 3 seconds.

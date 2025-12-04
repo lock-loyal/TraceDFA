@@ -1,0 +1,1 @@
+realtime flight operations, manage ongoing flight activities including takeoff navigation and landing procedures, flight manager. flight manager monitors/adjusts active flight parameters.

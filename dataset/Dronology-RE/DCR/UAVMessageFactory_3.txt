@@ -1,0 +1,1 @@
+monitor uav status, process monitoring messages to track uav operational parameters, ground station connector. process monitoring messages to track operational parameters.

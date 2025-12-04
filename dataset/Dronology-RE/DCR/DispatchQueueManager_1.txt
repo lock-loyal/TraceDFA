@@ -1,0 +1,1 @@
+uav status updates, post status updates from uavs to their respective queues, ground station manager. status updates from uavs are added to their designated queues and forwarded to validation.

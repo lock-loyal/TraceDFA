@@ -1,0 +1,1 @@
+modify citizen name, allow citizen to update their legal name, citizen. citizen accesses name change form, enters new name and submits, system validates and updates record, name must contain only [azàèéìòù] characters with 130 length.

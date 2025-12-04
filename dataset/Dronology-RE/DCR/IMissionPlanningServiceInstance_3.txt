@@ -1,0 +1,1 @@
+remove uav from mission, remove specified uav from mission participation while maintaining mission integrity, mission planner. user removes uav from active or planned mission. uav must be assigned to mission.

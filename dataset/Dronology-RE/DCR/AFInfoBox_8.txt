@@ -1,0 +1,1 @@
+altitude validation, prevent takeoff commands when uav already airborne, flight safety system. blocks takeoff if status not 'on_ground'.

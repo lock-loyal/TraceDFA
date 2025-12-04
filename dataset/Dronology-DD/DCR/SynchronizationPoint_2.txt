@@ -1,0 +1,1 @@
+manage collaborators for synchronization points, allows adding and removing uavs from synchronization points, system. add uavs to synchronization point, remove upon arrival, track remaining collaborators.

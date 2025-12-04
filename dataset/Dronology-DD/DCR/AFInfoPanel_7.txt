@@ -1,0 +1,1 @@
+connection loss handling, manages ui state when backend connection is lost, system. display reconnection notifications, clear uav list on prolonged disconnection.

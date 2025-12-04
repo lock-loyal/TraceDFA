@@ -1,0 +1,1 @@
+view cultural asset details, allow user to retrieve information about a specific cultural asset, user. select cultural asset from list, system fetches and displays detailed information about selected cultural asset, user navigates through displayed data. system responds within 5 seconds.

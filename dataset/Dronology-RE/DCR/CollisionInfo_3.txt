@@ -1,0 +1,1 @@
+proximity tracking, track realtime distance between uav pairs during flight operations, monitoring system. continuously track distance between all active uav pairs.

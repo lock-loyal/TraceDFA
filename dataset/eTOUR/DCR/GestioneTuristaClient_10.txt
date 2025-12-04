@@ -1,0 +1,1 @@
+manage favorite cultural assets, allow tourist to add/remove favorite cultural assets, tourist. select cultural asset as favorite, save selection, remove favorite when needed, update favorites list, display saved favorites. system maintains favorites list.

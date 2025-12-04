@@ -1,0 +1,1 @@
+remove feedback, allow agency operator to delete selected feedback entry, agency operator. select feedback row, activate delete function, confirm deletion, system removes entry from table, notify successful removal. system prevents deletion if no row is selected.

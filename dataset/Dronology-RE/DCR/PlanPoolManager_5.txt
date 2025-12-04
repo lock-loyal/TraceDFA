@@ -1,0 +1,1 @@
+status change notification, notify registered listeners when flight plan status changes, monitoring service. listeners receive updates on flight plan status changes.

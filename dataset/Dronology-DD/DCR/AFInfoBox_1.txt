@@ -1,0 +1,1 @@
+assign new flight route to uav, allows user to assign a new flight route to a selected uav via ui button, user. click assign route button, select from available routes, confirm assignment.

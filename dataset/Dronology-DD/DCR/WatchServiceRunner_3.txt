@@ -1,0 +1,1 @@
+batch multiple file change notifications, aggregate rapid successive file changes into single notification events, system. collect changes within 500ms window, send consolidated event list to prevent overload.

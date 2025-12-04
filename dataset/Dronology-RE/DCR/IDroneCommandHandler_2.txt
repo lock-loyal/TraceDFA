@@ -1,0 +1,1 @@
+realtime status monitoring, set up callback listeners for receiving uav status updates, status monitor. callback listener receives realtime updates on uav status changes, communication failure prevents status updates.

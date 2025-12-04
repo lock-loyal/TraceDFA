@@ -1,0 +1,1 @@
+simulate drone movement to waypoints, simulates virtual drone movement along a flight path towards assigned waypoints, system. calculate movement steps, update drone position towards target coordinates.

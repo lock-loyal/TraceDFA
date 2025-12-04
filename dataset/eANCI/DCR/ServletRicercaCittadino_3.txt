@@ -1,0 +1,1 @@
+handle no search results, manage scenarios where citizen search yields no matches, employee. system displays no results message, employee reviews search criteria, system redisplays search form, exit when form is redisplayed, extends citizen search use cases to handle empty result sets.

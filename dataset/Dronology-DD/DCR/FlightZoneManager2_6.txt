@@ -1,0 +1,1 @@
+schedule periodic status checks, system performs periodic checks on uav status and flight plan progress, system. execute status checks at fixed intervals, update uav states accordingly.

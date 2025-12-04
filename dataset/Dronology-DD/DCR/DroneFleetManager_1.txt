@@ -1,0 +1,1 @@
+drone registration management, manage registration and unregistration of drones, system. register drone, check if already registered, add to available pool or throw exception.

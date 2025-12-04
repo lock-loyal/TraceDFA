@@ -1,0 +1,1 @@
+validate distance before calculation, check if target distance exceeds remaining path length to avoid unnecessary computation, system. compare meters to travel with currenttotarget distance, return target if exceeded.

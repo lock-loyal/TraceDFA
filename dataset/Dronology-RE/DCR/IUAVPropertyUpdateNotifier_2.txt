@@ -1,0 +1,1 @@
+state change notifications, notify about changes in uav operational state such as flying or idle, monitoring system. monitoring system receives notifications when uav state changes.

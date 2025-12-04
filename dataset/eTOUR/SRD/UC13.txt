@@ -1,0 +1,1 @@
+activate / disable tourist account, allow agency operator to enable or disable tourist account, agency operator. activate activation/deactivation feature for selected tourist record, system requests confirmation, user confirms operation, system enables/disables selected tourist account, notify outcome. interruption of etour server connection.

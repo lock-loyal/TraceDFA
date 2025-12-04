@@ -1,0 +1,1 @@
+delegate connection handling, transfer accepted gcs connections to drone connector service for further processing, ground station connector. upon new connection, server delegates to drone connector service.

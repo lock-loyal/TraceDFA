@@ -1,0 +1,1 @@
+return to home, initiate returntohome procedure for selected uavs, flight monitoring operator. confirm selection then send returntohome command for chosen uavs.

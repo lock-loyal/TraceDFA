@@ -1,0 +1,1 @@
+battery voltage simulation during flight, simulate battery voltage decrease during flight based on elapsed time, system. voltage decreases by 0.25 volts per minute of flight.

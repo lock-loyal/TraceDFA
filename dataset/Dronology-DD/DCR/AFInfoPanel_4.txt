@@ -1,0 +1,1 @@
+expand/collapse uav details, toggle visibility of detailed uav information panels, user. click expand/collapse all button to show/hide details.

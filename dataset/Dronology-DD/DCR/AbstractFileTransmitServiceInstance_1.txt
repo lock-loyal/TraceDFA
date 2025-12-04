@@ -1,0 +1,1 @@
+filebased item management, manage items stored as files including addition, update, and deletion, system. track file changes, notify listeners, maintain item list.

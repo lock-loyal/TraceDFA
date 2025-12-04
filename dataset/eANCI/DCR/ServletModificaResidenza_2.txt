@@ -1,0 +1,1 @@
+validate identity card code, ensure citizen's identity card code corresponds to existing record, employee. system checks code against database, retrieves associated citizen id, if invalid code system invokes error handling, valid codes must match [azaz09] format and exist in identity card registry.

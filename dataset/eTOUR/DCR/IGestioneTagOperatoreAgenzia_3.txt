@@ -1,0 +1,1 @@
+edit tag, allow agency operator to update tag details, agency operator. select tag for editing, modify form fields and submit, validate updated data, persist changes, notify successful update. system ensures tag remains linked to associated items after edit.

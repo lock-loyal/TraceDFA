@@ -1,0 +1,1 @@
+search employees by name, allow administrator to find employees via name criteria, administrator. administrator inputs employee name and surname, system returns matching employee records, at least one search parameter must be provided.

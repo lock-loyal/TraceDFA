@@ -1,0 +1,1 @@
+logout, end current session, registered user. access disconnection functionality, system requests confirmation, user confirms logout, system disconnects user, notify successful session termination.

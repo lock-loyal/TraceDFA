@@ -1,0 +1,1 @@
+distribute info messages to appenders, routes infolevel log messages to all registered appenders, system. log info message, send to all appenders.

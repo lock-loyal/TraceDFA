@@ -1,0 +1,1 @@
+add citizen to existing family unit, allow employee to add citizen to preregistered family unit, employee. employee selects existing family unit id, system displays citizen data entry form, employee fills citizen information and submits, system verifies family unit existence and increments member count, exit conditions include successful addition or error for invalid family id.

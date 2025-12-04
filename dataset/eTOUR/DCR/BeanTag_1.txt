@@ -1,0 +1,1 @@
+manage tag data, allow operator to handle tag information, operator. perform operations on tag data, retrieve and store tag details, ensure data consistency. system validates input integrity.

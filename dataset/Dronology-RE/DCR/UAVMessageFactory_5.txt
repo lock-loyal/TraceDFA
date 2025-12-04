@@ -1,0 +1,1 @@
+mode transition handling, process mode change messages to update uav operational states, ground station connector. process mode change messages to update operational states.

@@ -1,0 +1,1 @@
+set uav operational mode, allows changing the uav's current operational mode through command, system. send set_mode command with specified mode parameters to uav.

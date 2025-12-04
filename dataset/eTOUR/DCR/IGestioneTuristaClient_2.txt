@@ -1,0 +1,1 @@
+insert general preferences, allow tourist to set general preferences, tourist. activate general preferences setup, input preferences data and submit, validate preferences, save preferences, notify successful preferences registration. preferences must be associated with valid tourist account.

@@ -1,0 +1,1 @@
+flight path assignment, define flight path by specifying current and target geographical coordinates, simulator manager. flight path requires defining start and target coordinates.

@@ -1,0 +1,1 @@
+establish uav handshake connection, handle initial connection handshake messages between uav and ground station, system. receive handshake message, validate format, establish communication channel.

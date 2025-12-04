@@ -1,0 +1,1 @@
+automatic map centering, automatically center map view on active flight route waypoints, flight route viewer. map view centers on active route waypoints when autozoom enabled.

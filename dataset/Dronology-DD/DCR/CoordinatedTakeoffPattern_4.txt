@@ -1,0 +1,1 @@
+collision avoidance during ascent, assigns unique altitudes when coordination altitude not predefined, system. generate unique altitude levels if coordination altitude parameter is unset.

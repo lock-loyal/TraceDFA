@@ -1,0 +1,1 @@
+enforce connection constraints, ensure valid and authorized ground station connections through registration validation, drone connector manager. registration requires valid connection request message.

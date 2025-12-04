@@ -1,0 +1,1 @@
+view record rest point, allow agency operator to view selected rest point details, agency operator. view rest points from search results, select and activate view record function, system uploads data to selected restaurant, system displays selected rest point details. connection interruption to server etour

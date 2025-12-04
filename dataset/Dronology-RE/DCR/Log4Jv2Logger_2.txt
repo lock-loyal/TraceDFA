@@ -1,0 +1,1 @@
+hardware status tracking, track hardware status changes using hw info hw trace and hw fatal levels, hardware manager. hardware status changes logged with hw info hw trace or hw fatal levels.

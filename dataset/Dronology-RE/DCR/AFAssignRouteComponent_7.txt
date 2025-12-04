@@ -1,0 +1,1 @@
+validate route selection, require explicit selection before adding or removing routes, uav operator. attempt to add/remove without selection triggers notification prompting user action.

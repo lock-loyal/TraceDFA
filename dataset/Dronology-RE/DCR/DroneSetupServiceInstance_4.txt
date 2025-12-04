@@ -1,0 +1,1 @@
+resend command, resend latest command to uav for recovery from communication failure, drone setup operator. resend command to uav when communication failure occurs.

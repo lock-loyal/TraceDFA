@@ -1,0 +1,1 @@
+provide safety case, include safety case information in handshake message for compliance verification, safety manager. handshake message contains safety case details for validation.

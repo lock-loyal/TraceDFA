@@ -1,0 +1,1 @@
+coordinate altitude for mission operations, set common altitude for synchronized flight operations, mission planner. specify coordination altitude for takeoff/landing patterns.

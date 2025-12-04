@@ -1,0 +1,1 @@
+initialize uavs in physical or virtual mode, allows initializing uavs in either physical or virtual mode based on user selection, user. select mode (physical/virtual), initialize uav accordingly.

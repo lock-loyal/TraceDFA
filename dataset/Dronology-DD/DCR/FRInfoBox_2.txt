@@ -1,0 +1,1 @@
+confirm unsaved changes before editing another route, prompt user to save changes when attempting to edit a different route while current edits are unsaved, user. initiate edit on another route during active editing, show unsaved changes confirmation.

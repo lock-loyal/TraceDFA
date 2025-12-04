@@ -1,0 +1,1 @@
+task sequencing, define sequence of tasks for coordinated landing including waypoints and sync tasks, mission planner. sequence tasks as waypoint, sync, waypoint, sync, land, sync.

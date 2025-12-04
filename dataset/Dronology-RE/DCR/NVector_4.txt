@@ -1,0 +1,1 @@
+travel simulation, estimate travel distance through incremental movement steps between positions, path simulator. compute travel distance via stepwise interpolation between coordinates.

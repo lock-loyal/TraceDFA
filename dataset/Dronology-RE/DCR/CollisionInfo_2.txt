@@ -1,0 +1,1 @@
+collision logging, log collision events with involved uav identifiers and measured distance, monitoring checker. collision events include identifiers of both uavs and distance measurement.

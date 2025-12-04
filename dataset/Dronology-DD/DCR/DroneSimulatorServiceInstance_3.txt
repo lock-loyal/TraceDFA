@@ -1,0 +1,1 @@
+manage scenario categories, provide predefined categories for organizing simulator scenarios, system. scenarios are organized under predefined categories such as default.

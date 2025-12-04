@@ -1,0 +1,1 @@
+check login existence, validate login uniqueness during registration, administrator. system verifies proposed login against existing records during user creation, administrator receives availability status, exit condition is unique login confirmed or duplicate error triggered.

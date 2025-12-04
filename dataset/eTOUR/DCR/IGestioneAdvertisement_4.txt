@@ -1,0 +1,1 @@
+view banners, allow user to see list of advertisement banners for a rest point, user. select rest point, system retrieves associated banners, display banners in gallery format. banners must be linked to selected rest point.

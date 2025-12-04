@@ -1,0 +1,1 @@
+flight path reset, reset flight path when new target assigned or destination reached, simulation engine. flight path reset upon new target assignment or destination reached.

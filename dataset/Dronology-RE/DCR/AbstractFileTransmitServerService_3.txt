@@ -1,0 +1,1 @@
+item lifecycle management, enable creation and deletion of service items, service manager. create new service items and delete existing ones.

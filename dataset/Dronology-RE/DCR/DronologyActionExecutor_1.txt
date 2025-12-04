@@ -1,0 +1,1 @@
+assign flight route, assign selected flight routes to uav via route assignment ui, route assignment operator. select existing routes and confirm assignment to uav through dialog.

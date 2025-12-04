@@ -1,0 +1,1 @@
+coordinate multidrone mission phases through synchronization markers, enable mission planner to synchronize drone activities using predefined synchronization identifiers, mission planner. use synchronization markers to coordinate progress through takeoff/landing sequences.

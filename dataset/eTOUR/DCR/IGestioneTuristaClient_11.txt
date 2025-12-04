@@ -1,0 +1,1 @@
+record cultural asset visit, allow tourist to log cultural asset visit, tourist. activate visit registration, input visit details and submit, validate data, save visit record, notify successful registration. visit must be associated with valid cultural asset and tourist.

@@ -1,0 +1,1 @@
+resend commands, allow resending previous flight commands to uavs, command recovery ui. click resend button retransmits last command.

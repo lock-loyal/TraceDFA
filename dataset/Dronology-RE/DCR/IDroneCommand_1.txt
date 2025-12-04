@@ -1,0 +1,1 @@
+define command parameters, specify command attributes including altitude, speed, and mode for uav operations, command generator. commands include parameters altitude, speed, mode.

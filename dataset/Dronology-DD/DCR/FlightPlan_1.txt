@@ -1,0 +1,1 @@
+flight plan creation, create flight plans with waypoints and assign to uavs, user. define waypoints, assign to uav, save as flight plan. flight plan must include start and end coordinates.

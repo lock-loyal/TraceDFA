@@ -1,0 +1,1 @@
+drone fleet registration, add initialized virtual drones to central fleet management system, drone fleet manager. initialized virtual drones added to fleet management for operational control.

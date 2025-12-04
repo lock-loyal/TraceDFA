@@ -1,0 +1,1 @@
+service registration, allow registration of remote services with the system, ui middleware. remote services register with the system to become available.

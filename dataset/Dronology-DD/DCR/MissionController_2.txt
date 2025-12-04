@@ -1,0 +1,1 @@
+sequential task activation, activates mission tasks automatically when previous tasks are completed, system. check for completed tasks, activate next task in sequence upon completion.

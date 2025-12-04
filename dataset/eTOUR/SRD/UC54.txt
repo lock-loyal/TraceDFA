@@ -1,0 +1,1 @@
+edit comment, allow tourist to modify an existing feedback comment for a site, tourist. tourist views site details, selects edit function, system validates data and requests confirmation, user confirms changes, system updates selected feedback comment, notify successful update. system validates data integrity during edit process.

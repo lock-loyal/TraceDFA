@@ -1,0 +1,1 @@
+integrate with mission planning service, coordinate mission cancellation during connection loss, system. trigger mission cancellation through missionplanningservice when disconnecting.

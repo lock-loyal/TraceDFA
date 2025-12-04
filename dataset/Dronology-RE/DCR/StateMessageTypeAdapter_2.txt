@@ -1,0 +1,1 @@
+track battery status, monitor battery parameters including current voltage and charge level, monitoring system. monitor current voltage and charge level of drone battery, invalid battery parameters trigger error logging.

@@ -1,0 +1,1 @@
+manage advertisement, allow agency operator to manage advertisements, agency operator. activate advertisement management feature, view advertisement list, select action (add, edit, delete), input advertisement details and submit, validate data, perform operation, notify success or error. system enforces maximum advertisement limit of 100 entries.

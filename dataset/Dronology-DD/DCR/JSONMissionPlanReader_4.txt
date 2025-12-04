@@ -1,0 +1,1 @@
+handle task duration parameters, supports specifying time durations for individual tasks during mission planning, system. allow duration parameter in task definitions within json configuration.

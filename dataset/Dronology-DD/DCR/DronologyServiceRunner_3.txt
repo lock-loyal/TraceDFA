@@ -1,0 +1,1 @@
+remote service management, enables remote access to drone monitoring services, system. contribute drone monitoring service to remote manager for remote access.

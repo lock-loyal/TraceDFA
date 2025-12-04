@@ -1,0 +1,1 @@
+view refreshment feedback, allow agency operator to retrieve feedback given by tourist for rest points, agency operator. select tourist, request rest point feedback, system fetches and displays feedback list. system returns data within set time

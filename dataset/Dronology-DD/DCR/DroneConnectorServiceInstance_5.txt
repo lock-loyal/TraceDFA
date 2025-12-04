@@ -1,0 +1,1 @@
+handle incoming ground station connection requests, process new connection requests from ground stations, system. receive connection request, validate uniqueness, register if acceptable.

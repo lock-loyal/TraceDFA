@@ -1,0 +1,1 @@
+initiate uav takeoff, launch uav to specified altitude, user. set target altitude, trigger takeoff sequence.

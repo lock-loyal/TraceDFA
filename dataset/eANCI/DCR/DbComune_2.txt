@@ -1,0 +1,1 @@
+delete municipality, allow administrator to remove municipality records, administrator. administrator selects municipality to delete, system verifies existence, administrator confirms deletion, system removes record, exit conditions include successful deletion or error if municipality does not exist, municipality must exist in system.

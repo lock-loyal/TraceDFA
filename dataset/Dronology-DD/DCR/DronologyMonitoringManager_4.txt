@@ -1,0 +1,1 @@
+handle monitoring queue overflow, log error when monitoring queue reaches capacity and cannot accept new messages, system. log error if monitoring queue is full.

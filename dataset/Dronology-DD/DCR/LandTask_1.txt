@@ -1,0 +1,1 @@
+create landing task, define a landing task with specified coordinates for a uav, system. define landing task with lla coordinates, assign to uav.

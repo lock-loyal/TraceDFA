@@ -1,0 +1,1 @@
+message type handling, differentiate between uav state messages and monitoring messages for appropriate processing, message dispatcher. message dispatcher differentiates message types for processing.

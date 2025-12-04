@@ -1,0 +1,1 @@
+flight route controls, provide interactive controls for managing flight route display and actions, flight route manager. controls include route selection, deletion, and map interaction.

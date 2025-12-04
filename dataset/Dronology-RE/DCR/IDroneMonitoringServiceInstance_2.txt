@@ -1,0 +1,1 @@
+artifactspecific message handling, associate monitoring message handlers with specific drone artifacts for targeted data processing, monitoring system. handlers are registered with artifact identifiers to receive monitoring data for specific drone components.

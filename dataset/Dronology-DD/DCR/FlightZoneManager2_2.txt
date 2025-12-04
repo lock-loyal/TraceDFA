@@ -1,0 +1,1 @@
+enforce maximum uavs in air limit, system ensures number of active uavs does not exceed predefined maximum, system. check active uav count before takeoff, allow takeoff only if below limit.

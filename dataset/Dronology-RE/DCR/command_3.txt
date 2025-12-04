@@ -1,0 +1,1 @@
+command velocity adjustment, send velocity command with north east down components, flight operator. operator defines velocity using ned coordinates.

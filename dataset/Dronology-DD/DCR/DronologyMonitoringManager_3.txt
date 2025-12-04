@@ -1,0 +1,1 @@
+limit monitoring queue capacity, restrict monitoring queue to 500 messages to prevent resource exhaustion, system. monitoring queue capacity set to 500 messages.

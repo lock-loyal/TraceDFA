@@ -1,0 +1,1 @@
+view preferences, allow authenticated user to retrieve and display stored generic preferences, authenticated user. request preferences data, system fetches preferences based on tourist id, display preferences in readable format. system returns empty data if no preferences found for the user.

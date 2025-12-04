@@ -1,0 +1,1 @@
+modify cultural asset feedback, allow user to update their feedback for a cultural asset, user. select cultural asset, edit feedback, submit changes, system updates feedback if vote remains unchanged. system displays error if vote has changed or data is invalid.

@@ -1,0 +1,1 @@
+execute mission plan, initiate execution of predefined mission plans via remote command, mission planner. user triggers execution of predefined mission plan.

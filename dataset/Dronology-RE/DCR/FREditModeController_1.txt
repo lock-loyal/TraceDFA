@@ -1,0 +1,1 @@
+flight route editing, enable users to enter and exit edit mode for modifying flight route details, flight route manager. users enter edit mode to modify waypoints, exit to cancel or save changes.

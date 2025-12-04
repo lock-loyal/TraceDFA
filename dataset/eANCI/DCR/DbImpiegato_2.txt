@@ -1,0 +1,1 @@
+delete employee record, allow administrator to remove employee from system, administrator. administrator selects employee via matricola, system verifies identity, removes employee data, exit when deletion confirmed or error occurs for invalid matricola.

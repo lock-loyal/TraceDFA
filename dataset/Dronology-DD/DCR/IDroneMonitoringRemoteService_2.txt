@@ -1,0 +1,1 @@
+specify monitoring frequency per uav, enables setting the frequency of monitoring data updates for individual uavs, operator. select uav, set desired monitoring frequency.

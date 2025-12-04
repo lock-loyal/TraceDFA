@@ -1,0 +1,1 @@
+activate emergency stop, implement immediate termination of all uav operations for safety critical situations, safety officer. instantly stop all uav movement and systems.

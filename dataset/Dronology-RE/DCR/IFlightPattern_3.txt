@@ -1,0 +1,1 @@
+coordinate validation, ensure unique separation between uav start and target positions during pattern expansion, flight safety system. start and target positions must maintain unique separation.

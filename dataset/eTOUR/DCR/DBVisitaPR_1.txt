@@ -1,0 +1,1 @@
+record visit, allow tourist to record a visit to a rest point with rating and comment, tourist. activate visit recording feature, system checks if visit exists, enter visit details and submit, validate data, save visit record and update rest point rating, notify successful recording. system prevents duplicate entries for same rest point.

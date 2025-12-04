@@ -1,0 +1,1 @@
+dynamic handler management, allow adding and removing monitoring message handlers during runtime, monitoring system. handlers can be registered and unregistered dynamically based on monitoring needs.

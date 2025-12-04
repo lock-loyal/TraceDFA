@@ -1,0 +1,1 @@
+set flight path for uav, defines path from current position to target coordinates, system. initialize current and target positions, reset reached status upon new path assignment.

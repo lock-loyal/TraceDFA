@@ -1,0 +1,1 @@
+delete file item, remove file items from server storage, file manager. client removes file items from server storage.

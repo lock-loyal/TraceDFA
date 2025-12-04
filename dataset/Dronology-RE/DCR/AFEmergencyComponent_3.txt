@@ -1,0 +1,1 @@
+emergency operations grouping, display emergency operation controls in grouped ui component, uav operator. emergency operations grouped in dedicated ui section.

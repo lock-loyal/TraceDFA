@@ -1,0 +1,1 @@
+flight plan queuing, queue pending flight plans for a single uav, flight plan manager. new flight plans added to pending queue, each uav maintains separate queue.

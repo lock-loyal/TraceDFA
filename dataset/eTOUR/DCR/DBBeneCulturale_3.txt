@@ -1,0 +1,1 @@
+search cultural asset, allow user to search cultural assets by keyword and tags, user. activate search feature, enter search criteria, submit request, system filters and displays matching results, user views detailed information. search results appear within 5 seconds.

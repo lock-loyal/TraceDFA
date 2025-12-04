@@ -1,0 +1,1 @@
+flight mode transition, switch drone control to usercontrolled mode from autonomous operations, flight mode manager. flight mode switched to usercontrolled from autonomous.

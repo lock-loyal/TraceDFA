@@ -1,0 +1,1 @@
+synchronize flight plan order with backend, updates backend service with new flight plan order after user rearrangement, system. upon draganddrop reorder, send updated sequence to flight management service.

@@ -1,0 +1,1 @@
+manage menu, allow agency operator to add, modify or delete menu for rest point, agency operator. access menu management feature, select action to perform, provide required data, confirm action, system processes request, update database accordingly. database operations must complete within 5 seconds.

@@ -1,0 +1,1 @@
+provide visual indicators for uav commands, display icons for commands such as takeoff, rtl, assign route, and resend command, ui. load command icons from image resources, display in relevant ui components.

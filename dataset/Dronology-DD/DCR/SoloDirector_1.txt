@@ -1,0 +1,1 @@
+waypointbased flight navigation, directs drone to next waypoint in the flight plan, system. drone reaches current waypoint, system directs to next waypoint in sequence.

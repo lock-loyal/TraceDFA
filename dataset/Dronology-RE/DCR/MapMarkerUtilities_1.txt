@@ -1,0 +1,1 @@
+define flight route via map clicks, users define flight routes by clicking on map locations to place waypoints, flight route planner. user clicks map locations to add waypoints, first waypoint marked with green icon, last with red icon, intermediate waypoints with blue icons.

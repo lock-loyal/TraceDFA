@@ -1,0 +1,1 @@
+initialize drones, allows initializing drones in either virtual or physical mode based on provided initialization info, system. initialize drones with specified mode (virtual/physical) using provided drone initialization info.

@@ -1,0 +1,1 @@
+associate uav identifier, link each generated command to a specific uav using unique identifier, command dispatcher. each command contains uav identifier.

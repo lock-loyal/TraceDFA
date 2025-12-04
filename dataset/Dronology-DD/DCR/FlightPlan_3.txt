@@ -1,0 +1,1 @@
+flight plan monitoring, track flight progress by checking waypoint completion, system. monitor each waypoint reached status, update flight completion status when all waypoints reached.

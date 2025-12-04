@@ -1,0 +1,1 @@
+cancel active mission, enables cancellation of currently executing mission plan, user. trigger cancellation command, stop all missionrelated operations.

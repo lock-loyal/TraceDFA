@@ -1,0 +1,1 @@
+assign routes to uav, allows user to assign and reorder multiple routes for selected uav through draganddrop interface, user. select uav, choose routes from available list, drag to assign, reorder assigned routes as needed. routes must contain at least one waypoint.

@@ -1,0 +1,1 @@
+waypoint synchronization, enforce uavs reach specific waypoints before proceeding, mission planner. uavs reach intermediate waypoints and wait for synchronization confirmation.

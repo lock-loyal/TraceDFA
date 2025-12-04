@@ -1,0 +1,1 @@
+manage unsupported tasks, reject task creation requests with unrecognized task types, mission planner. reject task creation for unsupported task types.

@@ -1,0 +1,1 @@
+artifact identification for monitoring, specify artifact identifier to determine monitoring scope, monitoring tester. artifact identifier defines scope of monitored components.

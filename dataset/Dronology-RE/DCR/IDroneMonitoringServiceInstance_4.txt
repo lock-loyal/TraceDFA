@@ -1,0 +1,1 @@
+multihandler coordination, support multiple handlers receiving monitoring messages for the same artifact, monitoring system. multiple handlers subscribed to same artifact identifier receive concurrent monitoring updates.

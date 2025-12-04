@@ -1,0 +1,1 @@
+handle mission execution errors, log errors when mission execution encounters failures, system. detect execution exception, log error details.

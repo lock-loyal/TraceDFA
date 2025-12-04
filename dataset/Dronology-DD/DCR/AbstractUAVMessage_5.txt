@@ -1,0 +1,1 @@
+serialize messages to json, convert uav messages to json format for transmission, system. use gson library for json serialization.

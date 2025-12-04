@@ -1,0 +1,1 @@
+clear flight plans, remove all flight plans from a specific uav's list, flight plan manager. all entries in uav's flight plan list are cleared.

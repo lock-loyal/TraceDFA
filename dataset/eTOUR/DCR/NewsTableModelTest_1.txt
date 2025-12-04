@@ -1,0 +1,1 @@
+manage news, allow agency operator to manage news entries, agency operator. activate news management feature, display news list, select news entry, perform insert, update or delete operation, confirm action, system updates news data. system validates input data and prevents invalid operations.

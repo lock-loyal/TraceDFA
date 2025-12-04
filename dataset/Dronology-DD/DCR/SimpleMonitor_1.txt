@@ -1,0 +1,1 @@
+display realtime mission waypoint updates, allows monitoring system to show current mission waypoint changes in realtime, system. monitor mission waypoint updates, display changes in realtime on monitoring dialog.

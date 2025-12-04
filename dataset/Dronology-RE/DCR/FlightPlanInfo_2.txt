@@ -1,0 +1,1 @@
+assign flight plan to uav, associate flight plan with specific uav using unique identifier, flight manager. flight plan is linked to uav via drone id.

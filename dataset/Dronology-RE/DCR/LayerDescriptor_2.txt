@@ -1,0 +1,1 @@
+display overlay layers, distinguish overlay layers from base map layers using overlay flag, map visualization ui. overlay layers rendered on top of base map layers.

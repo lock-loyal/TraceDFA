@@ -1,0 +1,1 @@
+initiate takeoff, enable takeoff command execution after specifying target altitude, flight control ui. user clicks takeoff button, specifies altitude, system initiates takeoff.

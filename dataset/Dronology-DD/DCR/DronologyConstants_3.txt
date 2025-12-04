@@ -1,0 +1,1 @@
+simulation scenario file storage, store simulation scenario files with .sim extension in simscenario directory, system. simulation scenario files saved with .sim extension in simscenario folder.

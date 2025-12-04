@@ -1,0 +1,1 @@
+dispatcher shutdown, gracefully terminate command transmission using marker object, ground station connector. marker object signals shutdown, stops processing and closes connection.

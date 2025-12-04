@@ -1,0 +1,1 @@
+manage preferences, allow tourist to set and update generic preferences, tourist. activate preferences management feature, view current preferences, modify font, theme or font size, submit changes, system saves updated preferences, notify successful update. system validates input data to prevent invalid submissions.

@@ -1,0 +1,1 @@
+categorize simulator scenarios, organize scenarios into predefined categories such as default, system administrator. scenarios are grouped into categories for organizational purposes.

@@ -1,0 +1,1 @@
+manage outgoing command queue for uav communications, handles queuing and dispatching drone commands to connected uavs, system. queue outgoing commands, dispatch via communication channels to uavs.

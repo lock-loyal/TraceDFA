@@ -1,0 +1,1 @@
+modify cultural asset visit, allow tourist to update recorded visit details, tourist. access visit modification feature, system retrieves existing visit data, edit visit information and submit, validate changes, update visit record. modification denied if visit does not exist.

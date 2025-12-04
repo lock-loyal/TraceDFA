@@ -1,0 +1,1 @@
+log completed flight plans, generate message upon flight plan completion, system. flight plan completed, create notification with start and end times.

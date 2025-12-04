@@ -1,0 +1,1 @@
+view record of cultural asset, view details of selected cultural asset, agency operator. view cultural assets from search results, select and activate view record function, system loads data for selected cultural asset, system displays details of selected cultural asset.

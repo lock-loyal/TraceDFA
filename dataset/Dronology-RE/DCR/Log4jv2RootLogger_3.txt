@@ -1,0 +1,1 @@
+manage appender lifecycle, allow removal of existing logging appenders during runtime, logging system. remove existing logging appenders.

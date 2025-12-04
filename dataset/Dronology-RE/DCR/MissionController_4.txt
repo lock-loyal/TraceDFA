@@ -1,0 +1,1 @@
+mission cancellation, terminate active mission and reset altitude synchronization states, mission operator. mission operator cancels active mission and resets synchronization.

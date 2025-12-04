@@ -1,0 +1,1 @@
+travel distance consistency, validate travel distance calculation matches direct distance measurement, system. compare travel distance with direct distance for identical coordinates to ensure consistency.

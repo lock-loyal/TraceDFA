@@ -1,0 +1,1 @@
+uav state monitoring, update realtime uav state information including location speed and battery level, monitoring system. uav sends state messages, system updates current state.

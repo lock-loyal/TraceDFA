@@ -1,0 +1,1 @@
+register monitoring message handlers, allows registration of message handlers for specific artifact identifiers, system. attach handler to artifact identifier, add to handler tree.

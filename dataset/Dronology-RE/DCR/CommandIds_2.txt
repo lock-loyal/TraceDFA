@@ -1,0 +1,1 @@
+flight mode adjustment, enable changing uav flight mode through set mode commands, uav operator. user issues set mode command to switch uav flight mode.

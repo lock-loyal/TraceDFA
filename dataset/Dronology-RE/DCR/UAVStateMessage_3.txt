@@ -1,0 +1,1 @@
+check operational status, determine uav's operational status like active or emergency, monitoring service. operational statuses include active, emergency.

@@ -1,0 +1,1 @@
+update family head, permit employee to designate new head of household for existing family unit, employee. employee selects target family unit, system displays current head information, employee inputs new head credentials, system updates leadership data, target citizen must belong to same family unit.

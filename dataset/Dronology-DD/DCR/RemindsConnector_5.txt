@@ -1,0 +1,1 @@
+handle waypoint reached notifications, process waypoint reached events from uavs and transmit as reminds events, system. detect waypoint reached messages, transform into waypointreached events, forward to reminds.

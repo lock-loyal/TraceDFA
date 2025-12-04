@@ -1,0 +1,1 @@
+execute predefined mission, allows user to upload and execute a predefined mission file through the ui, user. select mission file via upload component, execute mission upon successful upload.

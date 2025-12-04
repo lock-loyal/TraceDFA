@@ -1,0 +1,1 @@
+remove favorite rest point, allow tourist to delete rest point from favorites, tourist. select favorite rest point to remove, confirm action, system deletes from favorites, notify successful removal. rest point must exist in favorites list.

@@ -1,0 +1,1 @@
+control uav velocity vectors, sets uav's threedimensional movement velocity, system. issue set_velocity command with velocity components.

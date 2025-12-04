@@ -1,0 +1,1 @@
+track plan changes, monitor changes in uav flight plans including start and end times, flight monitoring system. flight monitoring system tracks plan changes for uavs, capturing start and end times.

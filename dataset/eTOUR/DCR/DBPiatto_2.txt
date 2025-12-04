@@ -1,0 +1,1 @@
+modify dish, allow restaurant operator to update existing dish details, restaurant operator. select dish for editing, display current data in form, modify fields, submit changes, validate updates, update database record, confirm successful modification. system prevents updates with invalid data.

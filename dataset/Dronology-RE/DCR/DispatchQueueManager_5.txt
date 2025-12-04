@@ -1,0 +1,1 @@
+monitoring message handling, process monitoring messages through dedicated monitoring queue, monitoring system. monitoring messages are queued for processing via monitoring thread.

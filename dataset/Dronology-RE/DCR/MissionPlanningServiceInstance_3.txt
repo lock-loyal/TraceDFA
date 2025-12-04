@@ -1,0 +1,1 @@
+synchronize uav removal, remove specific uav from active mission while maintaining synchronization of remaining fleet, mission coordinator. remove specific uav from active mission while maintaining fleet synchronization.

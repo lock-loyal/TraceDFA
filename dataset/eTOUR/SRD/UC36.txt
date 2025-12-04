@@ -1,0 +1,1 @@
+login incorrect, data supplied for login is incorrect, actor. notice invalid data, system asks confirmation of reading, confirm notification, recover previous state, system returns control to user interaction.

@@ -1,0 +1,1 @@
+modify banner, allow agency operator to update advertisement banner image or data, agency operator. select banner to modify, upload new image or update data, submit changes, validate input, update banner in system, notify successful modification. banner must exist in system.

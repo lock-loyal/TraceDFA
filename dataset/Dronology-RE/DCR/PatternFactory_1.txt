@@ -1,0 +1,1 @@
+flight pattern creation, generate predefined flight patterns for coordinated takeoff and landing operations, mission planner. mission planner selects pattern type and factory generates corresponding flight pattern.

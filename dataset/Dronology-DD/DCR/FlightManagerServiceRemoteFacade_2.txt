@@ -1,0 +1,1 @@
+execute remote takeoff commands, allows remote clients to send takeoff commands to uavs with specified altitude, remote client. select uav, set altitude, initiate takeoff.

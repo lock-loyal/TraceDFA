@@ -1,0 +1,1 @@
+update citizen profile, allow citizen to modify personal information, citizen. citizen accesses profile management, system displays editable fields (email, communication preferences), citizen updates data and confirms, system saves changes, citizen must be authenticated, exit conditions include profile updated or service unavailable error.

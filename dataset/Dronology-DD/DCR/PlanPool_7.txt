@@ -1,0 +1,1 @@
+enforce pending plan availability for transition, require at least one pending plan to transition from current, system. pending plans must exist to set next current plan.

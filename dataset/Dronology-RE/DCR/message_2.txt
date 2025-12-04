@@ -1,0 +1,1 @@
+state reporting, transmit realtime drone state including location attitude velocity and battery status, drone operator. drone sends periodic state updates with current location attitude velocity and battery status.

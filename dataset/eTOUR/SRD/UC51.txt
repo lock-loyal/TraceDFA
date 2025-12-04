@@ -1,0 +1,1 @@
+insert site in favorites, allow tourist to add selected site to favorites, tourist. activate insert feature for selected site from bookmarks, system prompts confirmation, user confirms operation, system adds selected site to favorites, notify successful addition. server connection interruption

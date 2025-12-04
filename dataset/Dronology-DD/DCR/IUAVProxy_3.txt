@@ -1,0 +1,1 @@
+display uav battery level, enables viewing current battery level of uav, user. request battery level information from uav proxy.

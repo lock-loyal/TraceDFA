@@ -1,0 +1,1 @@
+toggle hover behavior, allow enabling or disabling hover command after completing assigned routes, uav operator. toggle switch to activate or deactivate hover upon route completion.

@@ -1,0 +1,1 @@
+modify family member count, allow employee to adjust registered family size, employee. employee enters new component number for specific family unit, system validates number consistency with actual members, updates database, exit when count matches registered members or triggers inconsistency error.

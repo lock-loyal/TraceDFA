@@ -1,0 +1,1 @@
+geofence compliance monitoring, monitor uav location for compliance with predefined geofence boundaries during flight, system. check uav location against geofence during flight, trigger emergency stop upon breach.

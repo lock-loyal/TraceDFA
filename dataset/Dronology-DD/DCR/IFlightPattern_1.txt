@@ -1,0 +1,1 @@
+define flight patterns for mission planning, create reusable flight patterns for mission planning, mission planner. define flight patterns as sequences of tasks for uav missions.

@@ -1,0 +1,1 @@
+vehicle removal, allow removal of registered uavs including shutdown procedures, control station. remove registered uavs and ensure proper shutdown.

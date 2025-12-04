@@ -1,0 +1,1 @@
+register tourist, allow agency operator to register new tourist account, agency operator. activate registration feature, display registration form, fill form with tourist details, submit data, create new tourist record, notify successful registration. system validates data integrity constraints.

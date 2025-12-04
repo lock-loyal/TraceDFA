@@ -1,0 +1,1 @@
+delete menu, allow restaurant point operator to delete daily menu, restaurant point operator. enable delete menu functionality, display form with days of week, select day and submit, system prompts for confirmation, user confirms operation, system deletes selected daily menu, notify successful deletion.

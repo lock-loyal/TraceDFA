@@ -1,0 +1,1 @@
+mission execution, allows operator to initiate a mission after ensuring no other mission is active, operator. initiate mission when no other mission is active, execute predefined tasks in sequence. only one mission can be active at a time.

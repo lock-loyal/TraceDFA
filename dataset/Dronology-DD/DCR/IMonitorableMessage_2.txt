@@ -1,0 +1,1 @@
+standardize message format for monitoring, enforce consistent structure for all monitoringrelated messages across system, system. messages must include uav id, timestamp, data payload, and message type.

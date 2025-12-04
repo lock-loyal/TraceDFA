@@ -1,0 +1,1 @@
+navigate uav to specified coordinates, directs uav to fly to designated geographic location, user. issue goto_location command with target coordinates.

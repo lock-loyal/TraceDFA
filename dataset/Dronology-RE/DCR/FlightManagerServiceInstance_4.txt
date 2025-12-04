@@ -1,0 +1,1 @@
+emergency termination, immediately stop uav flight operations for safety, flight supervisor. supervisor activates emergency stop to halt all uav movements.

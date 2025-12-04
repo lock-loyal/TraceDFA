@@ -1,0 +1,1 @@
+assign flight plans to uavs, allows users to assign flight plans containing waypoints to specific uavs, user. select uav, define flight plan with waypoints, assign to uav.

@@ -1,0 +1,1 @@
+manage feedback, allow agency operator to view and edit user comments, agency operator. open cultural asset tab, navigate to feedback section, system displays list of feedback entries, select comment and activate edit functionality, modify comment text and confirm changes, save updated comment. system enables edit button only when comment is selected.

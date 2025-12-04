@@ -1,0 +1,1 @@
+include flight parameters in commands, commands must contain altitude, speed, and mode attributes, system. altitude, speed, mode are required command parameters.

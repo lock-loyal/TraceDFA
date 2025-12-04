@@ -1,0 +1,1 @@
+manage flight plan list, maintain a list of flight plans for each uav ensuring nonnull returns, flight plan manager. each uav has a list of flight plans, accessing nonexisting entries returns empty list.

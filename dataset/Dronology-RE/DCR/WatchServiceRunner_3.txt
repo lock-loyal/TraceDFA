@@ -1,0 +1,1 @@
+recursive directory monitoring, monitor specified directory and all subdirectories for relevant file changes, system service. monitor directory and subdirectories for file changes, skip hidden directories.

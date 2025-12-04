@@ -1,0 +1,1 @@
+track uav artifacts, associate monitoring messages with specific uav artifacts using unique identifiers, monitoring system. each message is associated with a uav artifact via identifier.

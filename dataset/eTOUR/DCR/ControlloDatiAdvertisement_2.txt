@@ -1,0 +1,1 @@
+manage news, validate news publication and expiration dates, operator. submit news content, verify dates consistency, ensure text is not empty, validate priority value, display error if invalid data. system ensures valid news scheduling.

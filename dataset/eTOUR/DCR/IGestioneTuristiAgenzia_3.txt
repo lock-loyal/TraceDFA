@@ -1,0 +1,1 @@
+deactivate tourist account, allow agency operator to disable active tourist account, agency operator. select tourist account, confirm deactivation, system updates account status, notify successful deactivation. operation restricted to active accounts only

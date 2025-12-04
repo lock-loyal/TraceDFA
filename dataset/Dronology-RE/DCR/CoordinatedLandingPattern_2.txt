@@ -1,0 +1,1 @@
+synchronization point creation, establish three synchronization points during landing pattern, mission planner. create three synchronization points for coordinating landing steps.

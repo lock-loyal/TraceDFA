@@ -1,0 +1,1 @@
+general monitoring subscription, enable message handlers to subscribe to all monitoring messages without artifact filtering, monitoring subscriber. message handlers subscribe to receive all monitoring messages regardless of artifact.

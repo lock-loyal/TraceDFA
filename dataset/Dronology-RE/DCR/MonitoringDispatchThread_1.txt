@@ -1,0 +1,1 @@
+monitor uav properties, monitor uav properties in realtime by dispatching messages from queue to monitoring manager, monitoring system. messages from uavs are dispatched to monitoring manager for realtime tracking.

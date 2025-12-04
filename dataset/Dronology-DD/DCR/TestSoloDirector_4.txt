@@ -1,0 +1,1 @@
+validate return to home command with valid middle waypoint, ensures returntohome command succeeds when home is a middle waypoint in the flight plan, system. verify home coordinate matches existing waypoint, adjust flight plan.

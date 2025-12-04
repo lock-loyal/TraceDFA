@@ -1,0 +1,1 @@
+activate pending flight plan, transition pending flight plan to active status upon completion of current plan, system. check current plan completion, activate next pending plan.

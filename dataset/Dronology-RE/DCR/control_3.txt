@@ -1,0 +1,1 @@
+manage vehicle status, continuously monitor and forward uav state and handshake information to dronology, control station. forward uav status updates and handshake messages to dronology.

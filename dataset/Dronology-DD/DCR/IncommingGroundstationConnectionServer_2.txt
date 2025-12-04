@@ -1,0 +1,1 @@
+manage multiple simultaneous gcs connections, handle multiple concurrent connections from different ground control stations, system. accept incoming connections, create separate handler for each.

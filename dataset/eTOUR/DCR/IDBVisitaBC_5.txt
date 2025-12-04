@@ -1,0 +1,1 @@
+retrieve specific visit, allow tourist to view details of a specific visit to cultural asset, tourist. request visit details by cultural asset and tourist id, system validates ids, retrieve and display visit data. operation fails if cultural asset or tourist id is invalid.

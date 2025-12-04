@@ -1,0 +1,1 @@
+associate commands with specific uav, links each command to a specific uav using uav identifier, system. include uav identifier in command data structure.

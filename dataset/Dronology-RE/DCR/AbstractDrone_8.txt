@@ -1,0 +1,1 @@
+battery level monitoring, update battery level in status proxy for power management, telemetry service. battery level updated in status proxy for power tracking.

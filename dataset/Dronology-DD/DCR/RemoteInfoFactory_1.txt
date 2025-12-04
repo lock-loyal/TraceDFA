@@ -1,0 +1,1 @@
+flight status display, display current, pending, and completed flight plans with details such as waypoints and timestamps, user. request flight information, receive aggregated data including current, pending, and completed flights.

@@ -1,0 +1,1 @@
+delete rest point, allow agency operator to remove rest point from system, agency operator. select rest point entry, activate delete function, confirm deletion, remove rest point from database, notify successful deletion. system prevents deletion if rest point is linked to active records.

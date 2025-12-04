@@ -1,0 +1,1 @@
+associate messages with ground stations, link each message to originating ground station through identifier, system. include groundstation_id in message structure.

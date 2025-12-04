@@ -1,0 +1,1 @@
+delete search preference, allow user to remove a specific search preference, user. select preference to delete, confirm deletion, system removes preference from database, notify successful deletion, handle deletion failure due to missing preference or database error. system must prevent deletion of nonexistent preferences.

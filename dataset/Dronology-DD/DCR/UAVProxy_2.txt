@@ -1,0 +1,1 @@
+maintain uav location data, manage and provide access to uav's current geographical coordinates, system. track latitude, longitude, altitude, update when coordinates change.

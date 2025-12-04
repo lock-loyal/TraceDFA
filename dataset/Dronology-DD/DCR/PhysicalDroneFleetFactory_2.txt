@@ -1,0 +1,1 @@
+monitor physical drone activation, track activation of physical drones and publish status updates, system. upon drone initialization, publish physical_uav_activated message with coordinates.

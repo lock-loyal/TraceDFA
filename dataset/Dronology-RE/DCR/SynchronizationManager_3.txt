@@ -1,0 +1,1 @@
+uav registration for synchronization, register uavs to specific synchronization points to enforce coordinated waiting, mission planner. uavs added to synchronization point must wait until all registered arrive.

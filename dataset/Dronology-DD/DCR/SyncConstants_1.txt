@@ -1,0 +1,1 @@
+define synchronization points for takeoff phases, establish predefined synchronization checkpoints during takeoff operations, system. during takeoff, reach ascent target, then latitude/longitude position, then first waypoint.

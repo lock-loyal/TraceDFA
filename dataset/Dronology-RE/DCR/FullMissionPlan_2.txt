@@ -1,0 +1,1 @@
+establish synchronization points, create synchronization checkpoints for coordinating multiuav task execution, mission planner. create synchronization checkpoints to coordinate task execution across uavs.

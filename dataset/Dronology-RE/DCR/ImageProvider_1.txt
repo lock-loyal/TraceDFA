@@ -1,0 +1,1 @@
+uav status visualization, display uav statuses using distinct icons for default, focused, and selected states, real time monitoring ui. uav status changes, ui updates corresponding icon.

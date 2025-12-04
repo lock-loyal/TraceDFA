@@ -1,0 +1,1 @@
+retrieve command handler, retrieve registered command handler by identifier for drone command execution, integration manager. integration manager retrieves command handler by identifier to execute drone commands.

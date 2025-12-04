@@ -1,0 +1,1 @@
+reject invalid altitude values, prevents creation of coordinates with nonnumeric altitude values through type enforcement, system. enforce altitude parameter as doubleprecision floating point number.

@@ -1,0 +1,1 @@
+delete flight route with confirmation, require user confirmation before permanently deleting a flight route, user. select delete option, confirm deletion through dialog.

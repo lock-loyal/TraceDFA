@@ -1,0 +1,1 @@
+assign safe takeoff altitudes, incrementally assign safe altitudes to prevent collisions during takeoff, system. calculate next safe altitude, increment until maximum limit.

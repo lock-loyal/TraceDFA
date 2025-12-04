@@ -1,0 +1,1 @@
+battery voltage simulation, simulate battery voltage depletion during flight based on elapsed time, drone simulator. battery voltage decreases by 0.25 volts per minute of flight, voltage updated at checkpoints.

@@ -1,0 +1,1 @@
+establish uav connection, establish initial connection between uav and ground station via handshake message, uav operator. uav initiates connection, ground station receives handshake with uav id and ground station id.

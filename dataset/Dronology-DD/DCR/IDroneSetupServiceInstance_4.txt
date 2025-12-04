@@ -1,0 +1,1 @@
+retrieve active uav list, provides list of all currently active uavs, system. maintain and return collection of active uavs.

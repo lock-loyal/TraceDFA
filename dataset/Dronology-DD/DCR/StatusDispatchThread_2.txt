@@ -1,0 +1,1 @@
+handle uav mode changes, update uav flight mode and remove from mission plan when entering usercontrolled mode, system. detect mode change to user_controlled, remove uav from active mission plan.

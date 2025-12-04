@@ -1,0 +1,1 @@
+synchronize waypoint table with map markers, maintains consistency between tabular waypoint data and visual map elements, system. update table rows when markers are added, removed, or reordered.

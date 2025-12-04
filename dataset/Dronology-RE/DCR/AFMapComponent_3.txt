@@ -1,0 +1,1 @@
+waypoint details popup, display latitude longitude altitude and transit speed when hovering over waypoint markers, flight monitoring operator. hover over waypoint marker triggers information popup.

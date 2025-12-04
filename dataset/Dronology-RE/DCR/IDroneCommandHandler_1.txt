@@ -1,0 +1,1 @@
+command transmission, transmit commands to uavs for execution, command handler. command handler sends commands to uavs for execution, invalid commands result in exceptions.

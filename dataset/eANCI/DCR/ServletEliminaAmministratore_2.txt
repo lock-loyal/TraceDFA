@@ -1,0 +1,1 @@
+system constraints, prevent deletion of last administrator to maintain system operability, administrator. system checks current administrator count during deletion attempt, detects single remaining administrator, blocks deletion process, displays error message, exit when deletion is aborted, extends delete administrator use case to enforce minimum administrator requirement.

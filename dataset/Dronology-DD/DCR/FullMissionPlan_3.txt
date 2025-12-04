@@ -1,0 +1,1 @@
+validate uav starting position, check uav proximity to first waypoint before mission start, system. measure distance between uav and first waypoint, enforce maximum safety threshold.

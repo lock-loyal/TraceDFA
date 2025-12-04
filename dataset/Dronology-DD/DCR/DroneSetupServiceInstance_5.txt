@@ -1,0 +1,1 @@
+active uav verification for commands, ensure commands are only sent to active uavs, system. verify uav is active before sending commands.

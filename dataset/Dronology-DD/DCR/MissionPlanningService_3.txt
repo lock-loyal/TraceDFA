@@ -1,0 +1,1 @@
+remove uav from active mission, allows dynamic removal of specific uav from ongoing mission, operator. select uav to remove, system updates mission configuration excluding selected uav. must handle uav state changes during removal.

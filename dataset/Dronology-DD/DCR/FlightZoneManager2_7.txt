@@ -1,0 +1,1 @@
+assign flight plans to designated uavs, system assigns flight plans to specified uavs when available, system. check uav availability, assign designated flight plan when uav becomes available.

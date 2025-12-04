@@ -1,0 +1,1 @@
+timestamp state changes, assign precise timestamps to each uav state transition event, monitoring system. each state change is recorded with the exact time of occurrence.

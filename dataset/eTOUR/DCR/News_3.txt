@@ -1,0 +1,1 @@
+delete news, allow agency operator to remove selected news, agency operator. select news entry, activate delete function, confirm action, remove news from system, notify successful deletion. system prevents recovery of deleted data.

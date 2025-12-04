@@ -1,0 +1,1 @@
+add visit, allow tourist to record a visit to a rest point, tourist. activate visit logging feature, system validates visit data, store visit details, notify successful visit registration. duplicate visit not allowed within same day.

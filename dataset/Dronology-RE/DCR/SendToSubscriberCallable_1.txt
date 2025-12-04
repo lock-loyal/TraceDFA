@@ -1,0 +1,1 @@
+monitoring data distribution, notify registered subscribers about monitoring messages, monitoring subscribers. monitoring subscribers receive realtime updates on drone status and metrics, remote communication failure causes automatic unsubscription.

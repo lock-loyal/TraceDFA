@@ -1,0 +1,1 @@
+verify destination reached status, check if uav achieved target coordinates during simulation, system. compare current position with target coordinates, confirm destination attainment.

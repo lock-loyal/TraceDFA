@@ -1,0 +1,1 @@
+view cultural asset tags, allow user to retrieve tags associated with a cultural asset, user. select cultural asset, system fetches and displays list of tags linked to selected cultural asset. system must return data within 5 seconds.

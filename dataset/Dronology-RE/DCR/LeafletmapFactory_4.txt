@@ -1,0 +1,1 @@
+base layer management, maintain multiple base map options that users can switch between, flight visualization ui. system provides multiple base map options for geographical reference.

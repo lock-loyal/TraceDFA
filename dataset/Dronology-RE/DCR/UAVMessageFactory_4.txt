@@ -1,0 +1,1 @@
+manage connection requests, handle incoming connection requests from uavs for establishing communication channels, ground station connector. handle connection requests from uavs.

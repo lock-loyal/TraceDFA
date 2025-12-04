@@ -1,0 +1,1 @@
+drone takeoff and landing, allow drone operator to initiate takeoff to specified altitude and command landing, drone operator. operator initiates takeoff with altitude parameter, drone ascends; operator commands landing, drone descends safely. altitude must be specified for takeoff.

@@ -1,0 +1,1 @@
+access uav operational details, allows retrieval of detailed information about specific active uav, user. select uav by id, view operational status and parameters.

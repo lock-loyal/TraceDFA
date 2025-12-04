@@ -1,0 +1,1 @@
+flight suspension, temporarily pause ongoing uav flight operations, flight operator. operator pauses active flight of selected uav.

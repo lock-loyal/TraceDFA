@@ -1,0 +1,1 @@
+modify advertisement, allow agency operator to edit existing advertisement, agency operator. select advertisement for editing, modify form fields, submit changes, validate updated data, update advertisement information, notify successful modification. system ensures advertisement is active before allowing edit.

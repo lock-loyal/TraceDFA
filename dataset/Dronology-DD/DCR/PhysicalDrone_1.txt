@@ -1,0 +1,1 @@
+send movement commands to uav, allows system to send movement commands including fly to waypoint, set speed, and set velocity, system. send fly to waypoint command with coordinates and speed, set speed or velocity as specified.

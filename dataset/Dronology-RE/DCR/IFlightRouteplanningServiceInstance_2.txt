@@ -1,0 +1,1 @@
+fetch flight route by identifier, retrieve specific flight route details using unique identifier, flight route manager. flight route manager returns route details when valid identifier is provided.

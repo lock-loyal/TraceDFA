@@ -1,0 +1,1 @@
+view cultural asset details, allow user to retrieve full information about a specific cultural asset, user. select cultural asset from list, system displays detailed information including name, description, location, tags, and distance. data is retrieved from database and presented in readable format.

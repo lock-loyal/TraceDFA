@@ -1,0 +1,1 @@
+hover mode toggle, enable switching between hoverinplace and continue mission behaviors, flight mode ui. toggle switch controls hover mode activation.

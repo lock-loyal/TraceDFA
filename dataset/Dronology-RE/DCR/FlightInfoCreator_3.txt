@@ -1,0 +1,1 @@
+list pending plans, list pending flight plans awaiting execution for a specific uav, flight monitoring system. list pending flight plans for specific uav.

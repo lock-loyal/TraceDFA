@@ -1,0 +1,1 @@
+mission metadata, assign descriptive metadata including name and description to mission plans for identification, mission planner. assign name and description to mission plans.

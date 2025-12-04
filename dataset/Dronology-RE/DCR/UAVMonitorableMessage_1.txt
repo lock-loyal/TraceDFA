@@ -1,0 +1,1 @@
+collision detection, detect and record collision events during flight operations, monitoring system. collision occurs during flight, system detects and records event with timestamp and uav identifier.

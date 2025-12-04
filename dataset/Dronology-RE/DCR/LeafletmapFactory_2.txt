@@ -1,0 +1,1 @@
+default map configuration, set initial map view to predefined coordinates and zoom level for consistent user experience, flight route planner. map initializes to specified center coordinates and zoom level.

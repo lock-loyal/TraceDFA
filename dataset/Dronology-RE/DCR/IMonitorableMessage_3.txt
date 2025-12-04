@@ -1,0 +1,1 @@
+categorize monitoring data, classify monitoring messages by type to differentiate between status updates and alerts, monitoring system. messages are categorized by type such as status or alert.

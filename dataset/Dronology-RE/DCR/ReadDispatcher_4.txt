@@ -1,0 +1,1 @@
+manage socket connection, maintain active socket connection for continuous message reception from uavs, ground station manager. continuously read messages while connection is active, close on termination signal.

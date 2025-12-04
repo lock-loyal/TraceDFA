@@ -1,0 +1,1 @@
+monitor drone status, track realtime location and battery level of drone, monitoring system. system retrieves latitude, longitude, altitude, and battery status periodically.

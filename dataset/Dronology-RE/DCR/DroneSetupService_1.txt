@@ -1,0 +1,1 @@
+initialize uavs, initialize uavs in either virtual or physical mode with specified start coordinates, uav setup manager. initialize uavs with mode selection and start coordinate assignment.

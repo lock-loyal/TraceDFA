@@ -1,0 +1,1 @@
+create flight plan for uav, allows creation of flight plans with uav id, name, and waypoints, system. create flight plan by specifying uav id, plan name, and waypoints.

@@ -1,0 +1,1 @@
+define flight route structure, specify flight routes as ordered sequences of waypoints with coordinate attributes, flight route manager. flight routes composed as ordered waypoint sequences containing coordinate data.

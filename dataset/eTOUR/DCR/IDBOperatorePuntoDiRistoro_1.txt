@@ -1,0 +1,1 @@
+manage rest point operator, allow agency operator to perform crud operations on rest point operators, agency operator. access operator management feature, select operation (add, modify, delete, view), input required data, submit request, system processes operation, notify success or failure. system validates data integrity on modifications.

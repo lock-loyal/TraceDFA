@@ -1,0 +1,1 @@
+manage drone fleet registration, register initialized drones with fleet management system, system. add initialized drone to drone fleet manager for tracking.

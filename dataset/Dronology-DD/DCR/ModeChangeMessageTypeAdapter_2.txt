@@ -1,0 +1,1 @@
+handle unsupported mode changes, log fatal error upon receiving unsupported mode change command, system. unsupported mode received, log fatal error, reject command.

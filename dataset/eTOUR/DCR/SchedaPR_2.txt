@@ -1,0 +1,1 @@
+modify rest point data, allow agency operator to edit existing rest point information, agency operator. access rest point modification feature, system displays current data in form, edit fields and submit changes, validate updated data, confirm changes, save modifications, notify successful update. system retains original data if validation fails.

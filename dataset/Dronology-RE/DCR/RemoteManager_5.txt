@@ -1,0 +1,1 @@
+remote registration, handle registration and unregistration of remote client instances, remote client. remote clients register their presence with the system.

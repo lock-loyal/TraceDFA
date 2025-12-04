@@ -1,0 +1,1 @@
+view refreshment point details, allow user to view information about a specific rest point, user. select rest point from list, system retrieves and displays detailed information including tags, comments and statistics. system displays data within 5 seconds.

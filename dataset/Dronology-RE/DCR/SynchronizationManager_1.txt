@@ -1,0 +1,1 @@
+coordinated takeoff altitude assignment, assign incremental altitudes to uavs during takeoff to prevent collisions, mission planner. when a uav initiates takeoff, assign next available altitude incrementally. max altitude constraint enforced.

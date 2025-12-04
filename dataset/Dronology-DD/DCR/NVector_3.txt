@@ -1,0 +1,1 @@
+calculate straightline distance between points, determine laserbased distance between two nvector positions, system. compute linear distance between nvector coordinates.

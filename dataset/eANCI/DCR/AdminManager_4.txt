@@ -1,0 +1,1 @@
+delete administrator, allow administrator to remove administrator, administrator. administrator selects administrator to delete and confirms, system removes administrator record, exit conditions include successful deletion or error if last administrator, system must retain at least one administrator.

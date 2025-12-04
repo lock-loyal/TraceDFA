@@ -1,0 +1,1 @@
+manage search preferences, allow user to define or modify search preferences, user. access preferences management, view current preferences, edit or create new preferences, submit changes, system saves updated preferences, user cancels operation. system validates input data for correctness.

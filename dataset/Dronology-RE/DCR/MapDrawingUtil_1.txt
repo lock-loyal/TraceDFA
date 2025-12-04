@@ -1,0 +1,1 @@
+display flight routes, display active flight routes on the map with colorcoded lines based on user selection, real time flight ui. focused uav route appears orange, checked uav routes appear black.

@@ -1,0 +1,1 @@
+create flight route with waypoints, allows defining flight routes by specifying a sequence of waypoints, route planner. specify waypoints in sequence to define flight route, must include at least two waypoints.

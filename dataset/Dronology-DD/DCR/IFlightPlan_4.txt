@@ -1,0 +1,1 @@
+validate flight plan execution, ensure flight plan can only start with an assigned drone, system. flight plan requires assigned drone before status changes to flying.

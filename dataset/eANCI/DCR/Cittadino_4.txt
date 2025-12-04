@@ -1,0 +1,1 @@
+communication preference management, allow citizen to set advertisement subscription, citizen. citizen accesses settings, system displays subscription toggle, citizen enables/disables preference, system updates subscription status, exit conditions include preference saved or service error.

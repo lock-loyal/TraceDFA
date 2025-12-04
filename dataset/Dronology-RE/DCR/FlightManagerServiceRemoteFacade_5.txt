@@ -1,0 +1,1 @@
+execute takeoff, initiate uav takeoff procedure with specified altitude, launch coordinator. coordinator triggers takeoff with target altitude parameter.

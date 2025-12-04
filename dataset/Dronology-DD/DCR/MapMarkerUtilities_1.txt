@@ -1,0 +1,1 @@
+display colorcoded waypoints on map, differentiates first, intermediate, and last waypoints with green, blue, and red icons, user. add waypoints to flight route, display with colorcoded markers.

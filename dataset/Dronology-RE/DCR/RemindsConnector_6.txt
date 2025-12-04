@@ -1,0 +1,1 @@
+map message types, associate raw message types with business domains like flight control, monitoring system. messages mapped to domains like uavcontrol or routeplanning.

@@ -1,0 +1,1 @@
+thread management, create dispatch threads for individual uav message processing, system. dedicated dispatch threads handle status updates for each registered uav.

@@ -1,0 +1,1 @@
+track flight status, track current active flight plan and pending/completed flight plans for a uav, flight monitoring system. maintain current active flight plan, list of pending flight plans and list of completed flight plans.

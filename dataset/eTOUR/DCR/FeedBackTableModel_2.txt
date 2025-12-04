@@ -1,0 +1,1 @@
+modify feedback comment, allow agency operator to edit existing feedback comments, agency operator. select feedback entry, activate edit function, update comment field, confirm changes, system updates displayed comment, notify successful modification. system validates input to prevent empty submissions.

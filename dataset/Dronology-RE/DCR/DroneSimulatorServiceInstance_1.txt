@@ -1,0 +1,1 @@
+create simulator scenario, create and save new simulator scenarios with assigned drones and flight paths, drone simulator manager. create new simulator scenarios with assigned drones and flight paths, save to file system. scenario must have unique name.

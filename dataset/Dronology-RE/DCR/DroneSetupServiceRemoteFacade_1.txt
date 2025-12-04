@@ -1,0 +1,1 @@
+initialize uav, initialize uavs with specified mode name and initial coordinates, drone setup manager. initialize uavs with mode (virtual or physical), name, and initial coordinates.

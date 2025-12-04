@@ -1,0 +1,1 @@
+category assignment, assign text to predefined category based on fuzzy logic analysis, system. activate fuzzy categorization process, analyze text content, calculate term frequency and distance, determine similarity and membership values, identify category with highest membership, return assigned category. system must complete categorization within 3 seconds.

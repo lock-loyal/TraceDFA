@@ -1,0 +1,1 @@
+enforce landing sequence constraints, require landing_granted trigger before entering landing mode, system. drone must receive landing clearance before transitioning to landing state.

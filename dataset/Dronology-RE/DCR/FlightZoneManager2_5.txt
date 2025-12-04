@@ -1,0 +1,1 @@
+emergency stop, immediately halt all uav movements and operations via direct command, flight operator. uav stops all movements instantly when emergency stop triggered.

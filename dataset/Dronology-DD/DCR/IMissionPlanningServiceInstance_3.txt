@@ -1,0 +1,1 @@
+remove uav from active mission, allows removing a specific uav from the current mission using its identifier, user. select uav by id, initiate removal from mission.

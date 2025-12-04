@@ -1,0 +1,1 @@
+view administrator by name, allow administrator to search administrators by name and surname, administrator. administrator enters name and surname in search form, system returns matching administrator records, exit when results display or no matches found, name and surname must be nonempty and exist in system records.

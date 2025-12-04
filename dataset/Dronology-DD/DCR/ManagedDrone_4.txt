@@ -1,0 +1,1 @@
+handle emergency stop commands, process emergency stop commands to immediately halt drone operations, system. receive emergency stop command, halt drone operations.

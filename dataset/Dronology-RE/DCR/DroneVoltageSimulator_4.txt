@@ -1,0 +1,1 @@
+voltage checkpoints, update battery voltage at defined intervals during depletion, drone simulator. voltage recalculates after 5second intervals during depletion.

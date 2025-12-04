@@ -1,0 +1,1 @@
+manage flight route categories, organize flight routes into predefined categories for structured access, system. group flight routes into categories such as default for organized management.

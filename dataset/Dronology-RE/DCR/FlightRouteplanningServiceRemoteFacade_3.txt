@@ -1,0 +1,1 @@
+flight route retrieval, provide remote clients with list of available flight routes, remote client. remote clients retrieve list of available flight routes.

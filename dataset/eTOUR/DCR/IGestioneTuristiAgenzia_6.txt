@@ -1,0 +1,1 @@
+view cultural asset feedback, allow agency operator to retrieve feedback given by tourist for cultural assets, agency operator. select tourist, request cultural asset feedback, system fetches and displays feedback list. system returns data within set time

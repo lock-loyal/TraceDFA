@@ -1,0 +1,1 @@
+view visit history, allow tourist to view list of recorded visits, tourist. activate visit history feature, system retrieves and displays all visits made by tourist, user selects visit for details. system displays visit data including date, comment and rating.

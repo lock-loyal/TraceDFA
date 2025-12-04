@@ -1,0 +1,1 @@
+plan flight route, allow users to define flight routes by specifying a sequence of waypoints for uavs, flight manager. users define flight routes by specifying ordered waypoints including coordinates.

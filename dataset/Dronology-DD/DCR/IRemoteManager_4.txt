@@ -1,0 +1,1 @@
+contribute custom services, enable registration of custom services into the remote manager, system. provide interface to register custom services for remote access.

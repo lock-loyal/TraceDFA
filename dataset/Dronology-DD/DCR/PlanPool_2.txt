@@ -1,0 +1,1 @@
+transition to next flight plan, set next pending plan as current when current completes, system. current plan completes, check pending list, set next plan as current.

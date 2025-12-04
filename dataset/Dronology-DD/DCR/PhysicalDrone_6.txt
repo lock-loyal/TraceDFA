@@ -1,0 +1,1 @@
+adjust uav ground speed, allows user to adjust uav's ground speed during flight, user. send set ground speed command with desired speed value.

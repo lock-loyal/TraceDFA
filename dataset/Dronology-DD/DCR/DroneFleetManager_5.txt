@@ -1,0 +1,1 @@
+drone removal and notification, remove drone from registry and notify monitoring system, system. remove drone, send deactivation notification, update available pool.

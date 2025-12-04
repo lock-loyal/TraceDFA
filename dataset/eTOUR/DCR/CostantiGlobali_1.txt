@@ -1,0 +1,1 @@
+manage news display, allow operator to configure news presentation parameters, operator. set news priority within range 15, limit active news to maximum 10 items, system validates input against defined constraints. invalid entries trigger error notification.

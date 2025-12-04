@@ -1,0 +1,1 @@
+enforce flight route file extension, restricts imported flight route files to specific extension (.flightroute), system. validate file extension during import, reject noncompliant files.

@@ -1,0 +1,1 @@
+view advertisement list, allow agency operator to retrieve and view all active advertisements, agency operator. request advertisement list, system fetches active advertisements, display list to user. system ensures uptodate data is shown.

@@ -1,0 +1,1 @@
+enforce maximum altitude restriction, ensure takeoff altitude does not exceed predefined maximum limit, system. if altitude exceeds maximum, override to maximum and log warning.

@@ -1,0 +1,1 @@
+display flight route metadata, show route name, description, number of waypoints, creation and modification dates, user. select a flight route, display metadata including name, description, waypoints count, dates.

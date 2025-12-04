@@ -1,0 +1,1 @@
+universal service notifications, allow subscribing to status changes across all services, system monitor. subscribe to status change notifications for all services.

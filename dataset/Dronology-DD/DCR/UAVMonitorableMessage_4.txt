@@ -1,0 +1,1 @@
+activate mission plans, enable initiation of predefined mission plans for uav operations, user. send command to activate mission plan, system processes and confirms activation.

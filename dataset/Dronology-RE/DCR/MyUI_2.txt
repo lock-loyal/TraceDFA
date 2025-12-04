@@ -1,0 +1,1 @@
+focus on specific drone, track selected drone's location continuously until manually changed, operator. operator selects drone to focus on, map continuously follows selected drone's location.

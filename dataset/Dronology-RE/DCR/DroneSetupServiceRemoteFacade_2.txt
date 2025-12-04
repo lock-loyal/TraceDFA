@@ -1,0 +1,1 @@
+track active uavs, track active uavs via proxy objects representing physical or virtual drones, drone setup manager. retrieve active uavs through proxy objects.

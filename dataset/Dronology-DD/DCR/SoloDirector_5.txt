@@ -1,0 +1,1 @@
+takeoff/landing readiness check, verifies presence of waypoints before takeoff and landing, system. check remaining waypoints before allowing takeoff or landing.

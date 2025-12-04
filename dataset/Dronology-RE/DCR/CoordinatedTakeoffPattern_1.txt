@@ -1,0 +1,1 @@
+coordinated takeoff, execute takeoff sequence for multiple uavs with synchronized altitude and waypoints, mission planner. uavs ascend to coordination altitude, synchronize, move to target latitude/longitude at coordination altitude, synchronize, then descend to target altitude.

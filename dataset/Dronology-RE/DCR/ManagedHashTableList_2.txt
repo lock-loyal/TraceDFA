@@ -1,0 +1,1 @@
+add flight plan, append new flight plan to uav's existing list of plans, flight plan manager. new flight plan added to uav's list, list created if nonexistent.

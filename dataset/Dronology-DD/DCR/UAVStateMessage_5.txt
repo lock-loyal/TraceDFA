@@ -1,0 +1,1 @@
+track velocity metrics, maintain speed and movement direction information from uav telemetry, system. update velocity vector data through incoming state messages.

@@ -1,0 +1,1 @@
+subscribe to monitoring messages, allows system components to subscribe to uav status and monitoring messages, system. components subscribe via monitoring api to receive realtime uav status updates.

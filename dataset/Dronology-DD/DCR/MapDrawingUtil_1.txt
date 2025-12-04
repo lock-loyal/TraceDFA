@@ -1,0 +1,1 @@
+display realtime uav positions on map, visualize current uav positions with icons indicating focused, selected, or default state, user. select uav to focus or check, update icon color and position dynamically.

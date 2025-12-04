@@ -1,0 +1,1 @@
+graceful shutdown of writer thread, safely terminate command dispatch thread, system. trigger shutdown, flush remaining commands, close socket connection.

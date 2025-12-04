@@ -1,0 +1,1 @@
+categorize monitoring messages by type, classify monitoring messages into distinct types for processing and filtering, system. define message categories (e.g., status, alert) and enforce type specification.

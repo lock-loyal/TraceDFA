@@ -1,0 +1,1 @@
+handle multiple message types, process uav state, monitoring, and custom messages through unified interface, system. accept uavstate, monitoring, and monitorable messages, dispatch accordingly.

@@ -1,0 +1,1 @@
+retrieve tags, allow user to obtain list of available tags, user. request tags list, system fetches and displays all active tags. system updates list in realtime as tags change.

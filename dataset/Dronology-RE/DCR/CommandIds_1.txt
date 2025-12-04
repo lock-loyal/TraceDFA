@@ -1,0 +1,1 @@
+takeoff command initiation, allow users to send takeoff commands to uavs specifying target altitude, uav operator. user sends takeoff command with target altitude to uav, uav must be in state allowing takeoff.

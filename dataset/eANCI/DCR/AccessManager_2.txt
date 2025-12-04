@@ -1,0 +1,1 @@
+modify user access, allow administrator to update user credentials, administrator. administrator selects user from list, modifies login/password/type fields, system validates new data and updates access record, exit conditions include access modified or invalid format error, new login must follow [azaz09._] format.

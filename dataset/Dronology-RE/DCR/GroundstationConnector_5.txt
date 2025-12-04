@@ -1,0 +1,1 @@
+manage connection lifecycle, handle connection termination and resource cleanup, system administrator. administrator terminates connection, system stops communication threads and releases resources.

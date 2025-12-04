@@ -1,0 +1,1 @@
+external service contribution, allow external systems to contribute additional remote services, system integrator. external systems contribute services via service registration.

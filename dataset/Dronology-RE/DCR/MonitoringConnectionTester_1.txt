@@ -1,0 +1,1 @@
+monitoring message handler registration, enable registration of message handlers for receiving monitoring messages, monitoring tester. register message handler to receive monitoring messages. handler not registered results in no message reception.

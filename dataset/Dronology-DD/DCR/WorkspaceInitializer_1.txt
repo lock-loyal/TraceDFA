@@ -1,0 +1,1 @@
+server workspace setup, initializes server workspace with predefined folder structure during system startup, system. create root workspace directory, setup subdirectories for flight routes and specifications.

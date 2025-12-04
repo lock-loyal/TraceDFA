@@ -1,0 +1,1 @@
+simulate uav flight movement, calculates uav movement between waypoints using nvector coordinate system, system. calculate movement between current and target positions using nvector interpolation, update uav coordinates.

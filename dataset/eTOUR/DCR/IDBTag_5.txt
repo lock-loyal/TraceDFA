@@ -1,0 +1,1 @@
+remove tag from cultural asset, allow operator to delete tag associations from cultural assets, operator. select cultural asset, view assigned tags, choose tags to remove, confirm deletion, update associations, notify successful removal. system preserves unmodified tags.

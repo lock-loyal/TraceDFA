@@ -1,0 +1,1 @@
+coordinate conversion, convert latitudelongitudealtitude coordinates to nvector representation for calculations, navigation system. convert lla coordinates to nvector for movement computations.

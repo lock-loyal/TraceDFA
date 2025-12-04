@@ -1,0 +1,1 @@
+handle edge cases in coordinate conversion, verify conversion accuracy at geographical extremes, system. test conversions at poles, international date line, and altitude variations.

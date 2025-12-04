@@ -1,0 +1,1 @@
+map layer selection, provide users with options to select different map layers for flight visualization, drone operator. users can select from available map layers such as satellite imagery or cartographic maps.

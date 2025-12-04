@@ -1,0 +1,1 @@
+display rating, show average rating of a site using stars, system. retrieve rating data, determine rating value, display corresponding star icon, update interface with visual representation. invalid data triggers exception handling.

@@ -1,0 +1,1 @@
+structured artifact identifiers, generate hierarchical identifiers for monitored artifacts, system. create identifiers with id parts, form composite structure.

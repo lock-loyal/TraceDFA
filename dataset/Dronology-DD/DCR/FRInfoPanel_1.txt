@@ -1,0 +1,1 @@
+display list of existing flight routes, show all stored flight routes in a scrollable panel upon ui load, user. ui requests route data from dronology, displays routes with creation dates and lengths.

@@ -1,0 +1,1 @@
+monitor and manage landing readiness, system monitors uavs for landing readiness and initiates landing procedures, system. check uav landing readiness, initiate landing when conditions met.

@@ -1,0 +1,1 @@
+schedule flight with waypoints, allows user to schedule a flight by specifying a plan name and list of waypoints, user. define plan name, specify waypoints, submit flight plan.

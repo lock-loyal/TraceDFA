@@ -1,0 +1,1 @@
+view rest point statistics, allow user to view rating statistics for a rest point, user. select rest point, system fetches 30day rating data, display statistics as counters for each rating level. data must be retrieved within 4 seconds.

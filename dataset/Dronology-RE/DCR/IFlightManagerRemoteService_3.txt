@@ -1,0 +1,1 @@
+return home command, command uav to return to home location during active flight, flight operator. operator triggers return to home procedure during flight.

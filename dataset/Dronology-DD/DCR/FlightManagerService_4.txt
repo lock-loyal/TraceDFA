@@ -1,0 +1,1 @@
+pause active flight, allows temporary suspension of uav's current flight operations, user. trigger pause command during uav flight.

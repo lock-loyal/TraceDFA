@@ -1,0 +1,1 @@
+monitor uav status updates, process periodic monitoring messages containing operational metrics, system. receive monitoring message, extract telemetry data, update monitoring dashboard.

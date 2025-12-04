@@ -1,0 +1,1 @@
+view favorite cultural assets, allow tourist to access saved favorites, tourist. navigate to favorites section, display list of favorite cultural assets, view asset details. system retrieves and displays favorites.

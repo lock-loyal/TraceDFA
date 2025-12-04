@@ -1,0 +1,1 @@
+adjust gimbal orientation, enable adjusting the gimbal's rotational orientation during flight, drone operator. operator adjusts gimbal orientation to specific coordinates during flight.

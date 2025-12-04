@@ -1,0 +1,1 @@
+monitor uav status via messages, track uav status through structured messages containing timestamps and identifiers, system. messages include send/receive timestamps, uav_id, groundstation_id for status tracking.

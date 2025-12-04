@@ -1,0 +1,1 @@
+retrieve rest point details, allow user to view full information of a rest point, system. fetch rest point data from database, display detailed information including name, location, contact and schedule. invalid id returns null object.

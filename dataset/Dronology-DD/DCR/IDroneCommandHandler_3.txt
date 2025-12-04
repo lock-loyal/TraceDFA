@@ -1,0 +1,1 @@
+manage command handler identifiers, ensures each command handler has a unique identifier for system tracking, system. assign unique ids to handlers to facilitate management.

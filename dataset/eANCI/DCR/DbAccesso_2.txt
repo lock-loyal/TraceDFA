@@ -1,0 +1,1 @@
+delete access, allow administrator to remove user system access, administrator. administrator selects target user login, system confirms deletion request, administrator confirms action, system removes access credentials, exit conditions include access removed or service error, administrator must have valid permissions.

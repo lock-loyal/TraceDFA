@@ -1,0 +1,1 @@
+service lifecycle management, manage starting and stopping of service instances, service administrator. start or stop services through administrator actions.

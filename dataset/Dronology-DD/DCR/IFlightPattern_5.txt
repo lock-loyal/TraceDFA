@@ -1,0 +1,1 @@
+manage task lists for flight patterns, maintain ordered lists of tasks associated with flight patterns, system. each pattern contains a predefined sequence of tasks.

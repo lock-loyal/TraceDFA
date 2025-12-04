@@ -1,0 +1,1 @@
+exception propagation tracking, forward logged exceptions to designated handlers after logging, system. log exception details, forward to exception handling component.

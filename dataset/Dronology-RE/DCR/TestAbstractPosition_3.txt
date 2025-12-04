@@ -1,0 +1,1 @@
+verify rotation matrix, ensure correct rotation matrix generation from lla coordinates for drone orientation adjustments, flight route manager. generate rotation matrix from lla coordinates to validate orientation transformations.

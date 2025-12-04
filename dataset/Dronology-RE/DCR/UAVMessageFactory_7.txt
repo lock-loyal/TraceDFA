@@ -1,0 +1,1 @@
+json serialization, convert uav message objects into json format for transmission, ground station connector. convert message objects into json format.

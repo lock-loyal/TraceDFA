@@ -1,0 +1,1 @@
+track message timestamps, record precise send and receive timestamps for each uav message, system. capture send timestamp at creation, receive timestamp upon arrival.

@@ -1,0 +1,1 @@
+view menu dishes, allow user to view list of available dishes in a menu, user. request menu display, system retrieves dish records, present list of dishes with names and prices. system displays empty list if no dishes are available.

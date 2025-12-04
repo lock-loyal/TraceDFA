@@ -1,0 +1,1 @@
+forward log messages, forward log messages to root logger and another logger instance, logging system. logging system forwards messages to root logger and another logger.

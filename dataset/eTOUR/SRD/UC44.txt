@@ -1,0 +1,1 @@
+request convention, allow rest point operator to request a convention with the agency, rest point operator. activate convention request feature, display input form, fill form with agreement details, validate data, confirm submission, send convention request, notify successful submission.

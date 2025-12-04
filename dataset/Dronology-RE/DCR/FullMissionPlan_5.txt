@@ -1,0 +1,1 @@
+terminate active mission, immediately stop all uavs and cancel ongoing tasks upon mission cancellation, mission operator. mission cancellation triggers immediate stop of all uavs and task termination.

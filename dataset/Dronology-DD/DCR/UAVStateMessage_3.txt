@@ -1,0 +1,1 @@
+report battery status, collect and display battery voltage/current/level metrics from uav telemetry, system. include battery status in regular state updates transmitted to ground station.

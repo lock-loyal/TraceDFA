@@ -1,0 +1,1 @@
+drone status monitoring, provides realtime status updates including coordinates and battery level, system. continuously monitor and update drone's latitude, longitude, altitude, and battery status.

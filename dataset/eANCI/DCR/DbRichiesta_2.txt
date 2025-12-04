@@ -1,0 +1,1 @@
+view citizen requests, allow citizen to view their submitted requests, citizen. citizen accesses request list, system retrieves and displays all requests sorted by submission date, citizen selects request to view details, system shows request status and related document, exit when citizen exits view, citizen must be authenticated and have existing requests.

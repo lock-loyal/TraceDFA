@@ -1,0 +1,1 @@
+pause flight, temporarily halt uav movement during active flight, real time flight operator. operator sends pause command to active uav.

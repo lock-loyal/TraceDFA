@@ -1,0 +1,1 @@
+manage advertisement, allow agency operator to manage advertisements for rest points, agency operator. activate advertisement management feature, select rest point, view existing advertisements, add new advertisement, remove existing advertisement, confirm changes, save updated advertisement list. system validates advertisement data before saving.

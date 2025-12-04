@@ -1,0 +1,1 @@
+delete cultural asset, allow agency operator to remove cultural asset from system, agency operator. select cultural asset, activate delete function, confirm deletion, remove record from database, notify successful deletion, handle errors during deletion. system must confirm deletion before proceeding.

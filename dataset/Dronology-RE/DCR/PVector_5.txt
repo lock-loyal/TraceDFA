@@ -1,0 +1,1 @@
+geographic position derivation, derive geographic positions from earthcentered coordinates, flight navigation system. geographic positions derived for navigation purposes.

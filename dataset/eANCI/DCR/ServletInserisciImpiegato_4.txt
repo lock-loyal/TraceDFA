@@ -1,0 +1,1 @@
+incorrect data, handle invalid input during employee registration by redisplaying form, administrator. system validates input fields, detects invalid format or missing data, shows error messages, administrator corrects data and resubmits, exit when valid submission occurs, extends insert employee use case to enforce data integrity rules.

@@ -1,0 +1,1 @@
+retrieve rest point preferences, allow tourist to view saved rest points, tourist. activate favorites feature, request preference list, fetch and display rest point records. system returns complete list of saved items.

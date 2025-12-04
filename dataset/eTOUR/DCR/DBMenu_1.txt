@@ -1,0 +1,1 @@
+manage menu, allow restaurant operator to add, modify or delete menu entries, restaurant operator. access menu management feature, select action (add, modify, delete), input required data, submit request, system processes action, confirm successful operation. database updates must be completed within 5 seconds.

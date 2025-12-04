@@ -1,0 +1,1 @@
+rotation matrix verification, confirm correct rotation matrix generation from lla coordinates, system. generate rotation matrix from lla, compare with expected values using epsilon tolerance.

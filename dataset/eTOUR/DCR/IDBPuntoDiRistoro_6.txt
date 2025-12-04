@@ -1,0 +1,1 @@
+view rest point details, allow user to retrieve full information about specific rest point, user. select rest point from search results, request detailed view, system fetches and displays full data including location and tags. system responds within 5 seconds.

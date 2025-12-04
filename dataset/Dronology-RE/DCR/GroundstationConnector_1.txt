@@ -1,0 +1,1 @@
+establish gcs connection, handle incoming ground station connections and validate requests, ground station manager. ground station initiates connection, system validates and establishes communication channels.

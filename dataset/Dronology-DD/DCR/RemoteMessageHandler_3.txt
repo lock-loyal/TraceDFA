@@ -1,0 +1,1 @@
+maintain active connection for monitoring, ensure continuous connection by sending periodic keepalive signals, system. run background thread to maintain active monitoring connection.

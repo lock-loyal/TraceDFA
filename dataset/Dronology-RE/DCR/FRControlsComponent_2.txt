@@ -1,0 +1,1 @@
+combine map and grid, display flight route visualization and data table simultaneously in main interface area, flight route operator. main interface combines geographical map with data grid for route inspection.

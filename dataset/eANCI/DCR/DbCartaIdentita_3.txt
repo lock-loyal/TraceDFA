@@ -1,0 +1,1 @@
+delete identity card, allow employee to remove invalid or expired identity cards, employee. employee enters card number for deletion, system verifies card existence and checks for active linkages, system proceeds with deletion if no dependencies found, employee must confirm deletion action.

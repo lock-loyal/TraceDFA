@@ -1,0 +1,1 @@
+set flight path, establish flight path between current and target positions for virtual drone, simulation engine. flight path set between current and target positions.

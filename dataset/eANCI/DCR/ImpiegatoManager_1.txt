@@ -1,0 +1,1 @@
+modify employee data, allow administrator to update employee information, administrator. administrator selects employee by employee id, system displays current data, administrator edits data fields and confirms changes, system updates employee record, employee id must exist in system.

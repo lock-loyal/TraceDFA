@@ -1,0 +1,1 @@
+insert administrator, allow administrator to add new administrator, administrator. administrator accesses insertion form, system displays data entry fields, administrator enters required data and submits, system saves new administrator, exit conditions include successful insertion or error if data invalid, new administrator must have unique matricola and login.

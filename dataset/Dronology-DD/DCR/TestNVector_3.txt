@@ -1,0 +1,1 @@
+verify distance calculation between coordinates, checks horizontal and vertical distance calculations between nvector points, system. calculate distance between two points, compare with expected value within tolerance.

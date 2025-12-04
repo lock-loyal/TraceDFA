@@ -1,0 +1,1 @@
+cancel ongoing mission, enables cancellation of currently active mission via mission controller, user. initiate cancellation command, mission controller terminates mission execution.

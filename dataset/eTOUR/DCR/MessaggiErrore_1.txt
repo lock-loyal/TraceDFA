@@ -1,0 +1,1 @@
+display error message, show system error notification to user, system. detect error condition, retrieve error code, map to descriptive message, present alert to user. error messages must be clear and actionable.

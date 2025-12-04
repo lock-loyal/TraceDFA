@@ -1,0 +1,1 @@
+create virtual drone instances, initialize virtual drones with specified coordinates and add to fleet management, system. provide drone id, type, and coordinates, initialize virtual drone instance, register with fleet manager.

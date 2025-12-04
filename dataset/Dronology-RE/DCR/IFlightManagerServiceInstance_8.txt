@@ -1,0 +1,1 @@
+multiuav coordination, manage concurrent flight operations for multiple unmanned vehicles, mission controller. controller oversees simultaneous flights across uav fleet.

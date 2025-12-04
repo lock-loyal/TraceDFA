@@ -1,0 +1,1 @@
+manage multiuav mission plans, manage mission plans composed of tasks for multiple uavs, system. assign tasks to uavs, coordinate execution through synchronization points.

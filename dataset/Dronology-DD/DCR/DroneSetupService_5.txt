@@ -1,0 +1,1 @@
+notify uav status changes, alert system components about uav state modifications, system. register listeners, propagate status change events when uav states update.

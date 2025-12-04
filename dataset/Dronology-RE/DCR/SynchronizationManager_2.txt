@@ -1,0 +1,1 @@
+synchronization point creation, create named synchronization points for uavs to gather at specific mission phases, mission planner. create synchronization points with unique names for uav coordination.

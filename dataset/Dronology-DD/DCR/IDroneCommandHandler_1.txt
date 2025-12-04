@@ -1,0 +1,1 @@
+transmit drone commands, allows sending operational commands to control drone actions, system. send commands such as takeoff, landing, or movement to drones.

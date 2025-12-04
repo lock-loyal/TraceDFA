@@ -1,0 +1,1 @@
+visualize completed route segments, display flown path segments as dashed green lines while active segments remain solid, flight route monitor. completed flight path segments appear dashed green, pending segments maintain standard styling.

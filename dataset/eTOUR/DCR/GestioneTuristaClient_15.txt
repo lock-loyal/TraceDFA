@@ -1,0 +1,1 @@
+view favorite rest points, allow tourist to access saved favorites, tourist. navigate to favorites section, display list of favorite rest points, view point details. system retrieves and displays favorites.

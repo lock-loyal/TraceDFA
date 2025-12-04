@@ -1,0 +1,1 @@
+dynamic message properties, enable adding and retrieving custom properties to messages, monitoring system. custom properties added and retrieved from messages.

@@ -1,0 +1,1 @@
+remove tag from cultural asset, allow agency operator to detach tag from cultural asset, agency operator. select cultural asset and tag, confirm removal, system unlinks tag from cultural asset, notify successful tag removal. system blocks removal if tag is not assigned.

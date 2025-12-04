@@ -1,0 +1,1 @@
+flight route metadata, provide descriptive information and configuration settings for flight routes, flight route editor. configure description and operational parameters for flight routes.

@@ -1,0 +1,1 @@
+assign drone to plan, link managed drone to flight plan during planning phase, flight plan manager. drone linked when flight plan created.

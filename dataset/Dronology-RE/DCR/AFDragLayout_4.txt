@@ -1,0 +1,1 @@
+remove assigned routes, remove flight routes from uav by dragging out of layout, route assignment ui. drag flight route info boxes out of layout to remove assignment.

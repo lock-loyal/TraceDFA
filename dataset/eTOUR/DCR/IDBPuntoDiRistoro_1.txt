@@ -1,0 +1,1 @@
+add rest point, allow agency operator to add new rest point to system, agency operator. activate add functionality, display empty form, fill form fields and submit, validate data, save new rest point to database, notify successful addition. system prevents duplicate entries.

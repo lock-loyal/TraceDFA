@@ -1,0 +1,1 @@
+execute takeoff command, allows user to command uav to take off to specified altitude, user. send takeoff command with altitude parameter, execute takeoff.

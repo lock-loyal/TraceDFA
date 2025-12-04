@@ -1,0 +1,1 @@
+enforce flight mode rules, prevent invalid mode transitions based on current drone state, flight mode manager. invalid flight mode transitions prevented based on current state.

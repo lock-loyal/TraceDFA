@@ -1,0 +1,1 @@
+flight plan activation, generate notification when a flight plan becomes active for a uav, monitoring system. flight plan activated for uav, system generates notification.

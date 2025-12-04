@@ -1,0 +1,1 @@
+monitor flight mode changes, track transitions between uav operational modes like guided/rtl/land, system. detect mode changes through state messages and update system records.

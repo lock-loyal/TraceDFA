@@ -1,0 +1,1 @@
+categorize monitoring messages by type, classify internal monitoring messages as plan_change type for filtering, system. set message type to plan_change for relevant events.

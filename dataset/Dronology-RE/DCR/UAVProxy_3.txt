@@ -1,0 +1,1 @@
+manage uav status, set and retrieve current operational status of uav such as flying or idle, uav control interface. set and retrieve uav's operational status.

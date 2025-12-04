@@ -1,0 +1,1 @@
+establish gcs connections, allows ground control stations to connect to the system via a predefined port, gcs. initiate connection to predefined port, system accepts and manages connection.

@@ -1,0 +1,1 @@
+deactivate uav instances, remove uav from active operations, system. select active uav, trigger deactivation process.

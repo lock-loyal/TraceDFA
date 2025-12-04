@@ -1,0 +1,1 @@
+manage monitoring subscriptions, handle registration and management of monitoring message subscriptions, system. maintain list of subscribed handlers, manage message distribution.

@@ -1,0 +1,1 @@
+view tourist details, allow operator to retrieve and display tourist information by username or id, operator. activate tourist lookup feature, enter username or id, submit request, system retrieves data, display tourist details. system returns error if username or id not found.

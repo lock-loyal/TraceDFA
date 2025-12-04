@@ -1,0 +1,1 @@
+modify banner, allow rest point operator to update banner image, rest point operator. select banner editing function, view associated banners, select banner, display image selection form, choose image, validate image characteristics, confirm change, bookmark new image, notify successful modification. system handles invalid images and connection interruptions.

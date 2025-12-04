@@ -1,0 +1,1 @@
+initialize drone system services, starts all required services for drone system operations during startup, system. start remote service, supervisor, flight route planning, flight manager, drone setup, specification, simulator, mission planning, and drone connector services.

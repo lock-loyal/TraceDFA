@@ -1,0 +1,1 @@
+list all rest points, allow operator to view complete list of registered rest points, system fetch all rest point records, display list in tabular format. operation must complete within 10 seconds.

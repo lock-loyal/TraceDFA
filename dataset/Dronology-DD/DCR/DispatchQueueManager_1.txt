@@ -1,0 +1,1 @@
+validate uav safety case before registration, ensures uavs provide valid safety case during handshake before registration, system. uav sends handshake message with safety case, validate safety case, register uav upon success.

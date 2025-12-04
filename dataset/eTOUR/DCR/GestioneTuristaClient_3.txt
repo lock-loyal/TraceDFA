@@ -1,0 +1,1 @@
+manage generic preferences, allow tourist to set general preferences, tourist. access preferences section, configure settings, save preferences, validate input, store preferences data, notify successful save. system validates preferences before storage.

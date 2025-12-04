@@ -1,0 +1,1 @@
+artifact association management, attach and detach monitoringrelated items to specific artifact identifiers, monitoring handler. attach or detach items to artifact identifiers.

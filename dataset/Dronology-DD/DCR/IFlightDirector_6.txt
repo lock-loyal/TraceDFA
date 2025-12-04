@@ -1,0 +1,1 @@
+validate landing readiness, confirms uav readiness for landing procedure, system. perform checks via readytoland method prior to landing.

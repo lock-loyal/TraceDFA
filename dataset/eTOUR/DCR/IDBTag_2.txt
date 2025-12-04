@@ -1,0 +1,1 @@
+assign tag to cultural asset, allow operator to link tags to cultural assets, operator. select cultural asset, choose tag assignment, browse available tags, select tags and confirm, save associations, notify successful assignment. system ensures tags are active before assignment.

@@ -1,0 +1,1 @@
+retrieve current flight status, retrieve current flight status including active pending and completed flight plans for a specific uav, flight monitoring system. retrieve current active pending and completed flight plans for specific uav.

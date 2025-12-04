@@ -1,0 +1,1 @@
+register appenders for log message handling, allows system to register appenders for processing log messages, system. register appenders to process log messages.

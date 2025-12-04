@@ -1,0 +1,1 @@
+synchronize uav operations, allows creating synchronization tasks to coordinate multiple uavs during mission execution, mission planner. create sync task to synchronize uav operations at specified mission stage.

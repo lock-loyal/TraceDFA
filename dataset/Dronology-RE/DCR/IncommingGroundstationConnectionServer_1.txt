@@ -1,0 +1,1 @@
+establish gcs connection, listen on predefined port for incoming ground control station connections, ground station connector. server listens on port, accepts socket connection, creates handler for gcs communication.

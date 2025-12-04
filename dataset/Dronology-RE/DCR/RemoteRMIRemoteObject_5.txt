@@ -1,0 +1,1 @@
+service unregistration, remove registered services from the system, ui middleware. unregister services to make them unavailable.

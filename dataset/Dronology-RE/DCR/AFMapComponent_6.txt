@@ -1,0 +1,1 @@
+flight route visualization, render assigned flight routes as connected sequences of waypoints, flight monitoring operator. active flight plans displayed as lines between consecutive waypoints.

@@ -1,0 +1,1 @@
+drone state tracking, track drones as available or busy during missions, system. assign drone to mission mark as busy, return to available pool after mission completion.

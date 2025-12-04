@@ -1,0 +1,1 @@
+coordinated landing, create flight pattern that synchronizes landing procedures across multiple uavs, mission planner. flight pattern ensures uavs land in coordinated manner.

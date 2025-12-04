@@ -1,0 +1,1 @@
+highlight active flight routes, display flight routes with color coding based on user selection, user. focus on specific uav to show orange route, check uavs to display black routes.

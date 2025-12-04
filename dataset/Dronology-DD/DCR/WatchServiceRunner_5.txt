@@ -1,0 +1,1 @@
+handle service shutdown gracefully, properly close file watcher during system termination, system. terminate directory monitoring threads, release resources upon service stop request.

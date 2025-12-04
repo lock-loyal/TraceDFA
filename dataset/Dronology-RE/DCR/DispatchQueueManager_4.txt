@@ -1,0 +1,1 @@
+uav registration, register new uavs upon successful handshake and safety validation, system. valid handshake messages trigger drone initialization in the system.

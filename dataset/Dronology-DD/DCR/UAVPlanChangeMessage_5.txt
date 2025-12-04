@@ -1,0 +1,1 @@
+track flight plan scheduling details, record scheduled start and end times for modified flight plans, system. include starttime and endtime fields in change messages.

@@ -1,0 +1,1 @@
+plan flight with waypoints, allows user to create flight plans by specifying waypoints for a uav, user. select uav, define waypoints, create flight plan.

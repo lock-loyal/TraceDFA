@@ -1,0 +1,1 @@
+artifact identifier hierarchy management, manage parentchild relationships in identifier structure, system. each identifier may have child identifiers.

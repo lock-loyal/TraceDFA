@@ -1,0 +1,1 @@
+initialize drone, activate drone in physical or virtual mode based on initialization info, drone setup operator. drone setup operator activates drone in physical or virtual mode, initialization info specifies mode type.

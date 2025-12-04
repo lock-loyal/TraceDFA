@@ -1,0 +1,1 @@
+validate uav assignment, ensure flight plans are assigned to existing uavs, system. reject plans with invalid uav identifiers during assignment.

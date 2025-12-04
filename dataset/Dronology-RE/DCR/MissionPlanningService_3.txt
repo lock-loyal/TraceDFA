@@ -1,0 +1,1 @@
+remove uav from mission, dynamically remove specific uav from ongoing mission while allowing others to continue, mission adjuster. remove specific uav from active mission while other uavs continue operations.

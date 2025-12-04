@@ -1,0 +1,1 @@
+notify state changes to monitoring system, publish flight mode changes to dronology monitoring manager, system. flight mode change triggers notification to monitoring system and registered listeners.

@@ -1,0 +1,1 @@
+deactivate uavs and cancel associated plans, deactivate selected uavs and cancel their pending or current flight plans, user. select uav, deactivate, cancel plans.

@@ -1,0 +1,1 @@
+service information aggregation, collect and provide details of all registered services, system monitor. collect details of all registered services and provide summary.

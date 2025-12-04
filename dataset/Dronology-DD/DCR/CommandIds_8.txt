@@ -1,0 +1,1 @@
+adjust state reporting rate, modifies frequency of uav state transmissions to ground station, system. issue set_state_frequency command with new reporting rate.

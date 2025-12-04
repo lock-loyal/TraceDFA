@@ -1,0 +1,1 @@
+assign routes to uav via ui button, allow users to assign routes to uavs using a dedicated button with route icon, user. click assign route button to initiate route assignment.

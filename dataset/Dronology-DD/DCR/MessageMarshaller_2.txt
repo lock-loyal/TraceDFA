@@ -1,0 +1,1 @@
+notify flight plan activation, generate message when flight plan becomes active, system. flight plan activated, create notification with plan details.

@@ -1,0 +1,1 @@
+describe flight routes, allow adding descriptive text to document purpose or characteristics of flight routes, operator. operator provides textual description when creating or editing flight route.

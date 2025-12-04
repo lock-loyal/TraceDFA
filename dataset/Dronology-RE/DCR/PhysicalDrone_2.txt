@@ -1,0 +1,1 @@
+command retry, resend previous command if transmission failure detected, physical drone operator. previous command resent upon transmission failure.

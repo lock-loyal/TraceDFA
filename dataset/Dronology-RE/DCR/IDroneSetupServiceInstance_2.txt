@@ -1,0 +1,1 @@
+monitor active drones, retrieve list of currently active drones with status information, drone status monitor. list active drones with status.

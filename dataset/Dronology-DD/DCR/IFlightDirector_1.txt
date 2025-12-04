@@ -1,0 +1,1 @@
+manage flight path waypoints, allows system to handle waypoints for uav flight path, system. add, clear, and check waypoints during flight.

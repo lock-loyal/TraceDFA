@@ -1,0 +1,1 @@
+collision detection between uavs, monitors uav positions and triggers alerts when distance falls below minimum threshold, system. continuously check uav positions, calculate pairwise distances, trigger alert if below threshold. uav positions must be within 500ms timestamp difference to be considered concurrent.

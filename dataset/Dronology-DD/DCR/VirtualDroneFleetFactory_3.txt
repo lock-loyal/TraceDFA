@@ -1,0 +1,1 @@
+set initial drone position, assign initial latitude, longitude, and altitude during virtual drone creation, system. configure base coordinates during initialization.

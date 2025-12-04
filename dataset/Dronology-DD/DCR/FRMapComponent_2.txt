@@ -1,0 +1,1 @@
+edit waypoints with altitude and speed validation, enables users to modify waypoint parameters with enforced value constraints during route editing, user. edit waypoint, validate altitude and speed inputs, apply changes if valid.

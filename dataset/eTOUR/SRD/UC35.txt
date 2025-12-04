@@ -1,0 +1,1 @@
+login, allow registered user to access system with entitled privileges, registered user. activate login feature, display login form, fill form with credentials and submit, validate data, trigger login errato use case if invalid, display registered work area. registered user cancels. server connection interruption.

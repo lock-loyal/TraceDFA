@@ -1,0 +1,1 @@
+pause active flights via remote command, provides remote clients ability to pause ongoing uav flights, remote client. select uav, send pause flight request.

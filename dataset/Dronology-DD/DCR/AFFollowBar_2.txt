@@ -1,0 +1,1 @@
+exit follow mode, enables users to stop following selected uavs and reset map view, user. click stop following button, exit follow mode, reset map to default view.

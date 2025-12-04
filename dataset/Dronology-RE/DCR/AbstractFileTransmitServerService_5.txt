@@ -1,0 +1,1 @@
+retrieve item list, provide capability to retrieve list of all managed items, service manager. retrieve complete list of items managed by the service.

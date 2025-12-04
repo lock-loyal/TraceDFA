@@ -1,0 +1,1 @@
+monitor uav battery levels, track and update battery level information for uavs, system. provide current battery level, update when changes occur.

@@ -1,0 +1,1 @@
+delete confirmation, require confirmation before removing waypoint from flight route, flight route manager. deletion requires confirmation.

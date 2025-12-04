@@ -1,0 +1,1 @@
+execute mission plan, enable remote execution of mission plans by sending mission data as json string, mission planner. send mission plan as json string to dronology for execution.

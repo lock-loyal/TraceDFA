@@ -1,0 +1,1 @@
+configure runtime environment, sets runtime environment to physical mode for real drone operations, system. set runtime environment to physical mode.

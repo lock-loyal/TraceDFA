@@ -1,0 +1,1 @@
+view daily menu, allow user to retrieve daily menu of selected rest point, user. select rest point and day, submit request, system fetches and displays menu for that day. system returns error if no menu exists for selected day.

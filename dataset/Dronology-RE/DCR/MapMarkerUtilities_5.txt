@@ -1,0 +1,1 @@
+toggle route editing mode, enable/disable map interactions for modifying flight routes through edit mode switch, flight route planner. edit mode enables map clicks for waypoint addition and marker dragging capabilities.

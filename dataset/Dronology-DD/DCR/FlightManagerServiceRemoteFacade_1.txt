@@ -1,0 +1,1 @@
+assign flight plans to uavs remotely, allows remote clients to assign flight plans to specific uavs, remote client. specify uav id and flight plan details, send assignment request.

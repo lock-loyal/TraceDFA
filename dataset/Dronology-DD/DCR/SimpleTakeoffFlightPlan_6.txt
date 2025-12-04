@@ -1,0 +1,1 @@
+assign drone to flight plan, link managed drone to flight plan during creation, system. flight plan is associated with specific uav during initialization.

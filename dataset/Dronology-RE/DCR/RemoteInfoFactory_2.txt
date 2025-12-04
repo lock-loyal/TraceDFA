@@ -1,0 +1,1 @@
+flight plan details, provide detailed flight plan information including assigned uav waypoints and timestamps, flight monitoring ui. display detailed flight plan information with assigned uav waypoints and timestamps.

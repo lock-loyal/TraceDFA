@@ -1,0 +1,1 @@
+remove rest point preference, allow tourist to delete preferred rest point, tourist. view favorites list, select item to remove, confirm deletion, update preference list, notify successful removal. system ensures data consistency.

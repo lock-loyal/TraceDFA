@@ -1,0 +1,1 @@
+mission logging, capture missionspecific information and error messages during operations, mission logger. log missionrelated information and errors as they occur during mission execution.

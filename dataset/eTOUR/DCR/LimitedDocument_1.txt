@@ -1,0 +1,1 @@
+input validation, enforce maximum character limit on text fields, system. user enters text into field, system checks input length against limit, truncate excess characters, accept valid input, display error if limit exceeded. field cannot exceed predefined maximum length.

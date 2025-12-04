@@ -1,0 +1,1 @@
+stop following uavs, revert map to default view when stopping tracking of selected uavs, active flights ui. user clicks stop following button, map centers to default view and stops tracking.

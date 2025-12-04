@@ -1,0 +1,1 @@
+navigate between active flights and flight routes sections, allows users to switch between active flights and flight routes sections via navigation bar, user. select active flights or flight routes from navigation bar, display corresponding section.

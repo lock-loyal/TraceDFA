@@ -1,0 +1,1 @@
+plan override, replace current and pending plans with new priority plan, emergency operator. new plan immediately replaces active and queued plans.

@@ -1,0 +1,1 @@
+view uav status via map markers, displays detailed uav status through interactive map markers, user. hover over uav marker, show popup with status info and control options.

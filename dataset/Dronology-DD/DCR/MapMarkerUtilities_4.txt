@@ -1,0 +1,1 @@
+provide visual feedback for completed route segments, changes polyline color to green when associated waypoints are reached, system. mark waypoints as reached, update connected polyline segments to green.

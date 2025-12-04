@@ -1,0 +1,1 @@
+adjust monitoring data frequency, allows setting the frequency of monitoring data updates for specific uavs, operator. specify uav id and desired frequency, system updates monitoring interval.

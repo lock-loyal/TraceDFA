@@ -1,0 +1,1 @@
+track uav location, provides realtime tracking of uav's geographical position, system. monitor latitude, longitude, and altitude coordinates.

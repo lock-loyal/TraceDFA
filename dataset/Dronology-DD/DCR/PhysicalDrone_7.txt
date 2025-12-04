@@ -1,0 +1,1 @@
+set uav flight velocity, enables setting 3d velocity for uav movement, user. send velocity command with x, y, z parameters.

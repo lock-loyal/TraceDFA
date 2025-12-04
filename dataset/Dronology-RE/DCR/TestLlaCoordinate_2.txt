@@ -1,0 +1,1 @@
+enforce coordinate uniqueness, prevent duplicate coordinate entries in collections through hashcode and equality checks, system. coordinates with identical latitude longitude and altitude values are considered duplicates.

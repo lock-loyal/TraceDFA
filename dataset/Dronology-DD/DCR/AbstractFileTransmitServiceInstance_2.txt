@@ -1,0 +1,1 @@
+transmit files between client and server, allow clients to upload and download files via service, user. upload file through client, store in server; download file by requesting byte array from server.

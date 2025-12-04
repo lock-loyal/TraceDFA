@@ -1,0 +1,1 @@
+flight plan identification, generate unique flight id combining sequence number and plan name, flight plan manager. generate unique flight id as combination of sequence number and userdefined plan name.

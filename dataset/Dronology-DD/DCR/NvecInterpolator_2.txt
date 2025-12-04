@@ -1,0 +1,1 @@
+enforce nonnegative travel distance, prevent negative travel distance values during position calculation, system. check for negative distance input, throw exception if detected.

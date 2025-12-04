@@ -1,0 +1,1 @@
+map dronology internal messages to reminds events, transform internal messages like routeplanning or state changes into remindscompatible event structures, system. convert message types to standardized event names, ensure proper scope assignment.

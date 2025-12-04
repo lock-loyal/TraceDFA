@@ -1,0 +1,1 @@
+view cultural asset tags, allow user to retrieve tags associated with a cultural asset, user. select cultural asset, request tags, system retrieves and displays list of tags. system displays error if asset does not exist.

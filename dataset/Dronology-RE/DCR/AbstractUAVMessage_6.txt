@@ -1,0 +1,1 @@
+serialize messages, convert messages to json format for transmission or logging, monitoring system. messages converted to json format.

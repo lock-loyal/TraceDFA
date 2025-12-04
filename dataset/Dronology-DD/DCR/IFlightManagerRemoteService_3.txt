@@ -1,0 +1,1 @@
+command uav to return home, triggers uav to return to its home location, user. select uav, activate returntohome command.

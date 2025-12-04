@@ -1,0 +1,1 @@
+handle invalid administrator matricola, manage cases where provided matricola does not exist, administrator. administrator enters invalid matricola in search form, system displays error message, system redirects to failure page, extends administrator modification process to validate credential changes.

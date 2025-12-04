@@ -1,0 +1,1 @@
+activate flight plan, transition a pending flight plan to active status upon execution, flight plan executor. pending flight plan is activated and moved to current status.

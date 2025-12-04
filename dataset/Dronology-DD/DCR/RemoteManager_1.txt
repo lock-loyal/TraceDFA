@@ -1,0 +1,1 @@
+remote service access management, manage access to remote services for clients, system. clients request specific remote services, system returns corresponding service instance if available.

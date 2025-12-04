@@ -1,0 +1,1 @@
+activate waypoint, send uav to specified single waypoint coordinate, mission planner. uav flies to specified waypoint coordinate.

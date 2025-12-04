@@ -1,0 +1,1 @@
+invalid home coordinate, prevent return home execution with nonexistent home coordinates, flight manager. return home execution prevented if home coordinates not in flight plan.

@@ -1,0 +1,1 @@
+track flight status, monitor flight plan status transitions from planned to flying to completed, flight monitoring system. status transitions occur as flight progresses.

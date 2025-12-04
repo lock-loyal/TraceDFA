@@ -1,0 +1,1 @@
+flight duration tracking, record start and end timestamps when flight transitions to flying and completed, flight monitoring system. record timestamps when flight starts and completes for duration calculation.

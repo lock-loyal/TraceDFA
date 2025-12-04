@@ -1,0 +1,1 @@
+handle uav handshake messages, process incoming handshake messages from uavs to establish communication, system. receive handshake message, post to queue manager for processing.

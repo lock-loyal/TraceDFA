@@ -1,0 +1,1 @@
+mode transition, switch drone flight modes including guided land and stabilize, drone operator. transition to loiter mode hands control to rc stabilize triggers guided mode.

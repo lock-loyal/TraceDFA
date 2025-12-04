@@ -1,0 +1,1 @@
+return home initiation, initiate return to home by clearing existing waypoints except home waypoint, flight director. return home initiated, flight director clears existing waypoints except home.

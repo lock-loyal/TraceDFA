@@ -1,0 +1,1 @@
+validate starting position, enforce maximum allowed distance between uav and first waypoint for safety, safety manager. uav starting position exceeds maximum safety distance from first waypoint, mission execution is blocked.

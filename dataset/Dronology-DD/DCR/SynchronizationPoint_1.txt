@@ -1,0 +1,1 @@
+synchronization point for mission coordination, coordinate multiple uavs to reach a synchronization point before proceeding with mission, system. register uavs to synchronization point, activate synchronization, wait for all uavs to reach point, proceed once all arrived.

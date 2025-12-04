@@ -1,0 +1,1 @@
+display focused uav with highlighted icon, highlight uav icon when selected or in focus, ui. change uav icon to focused image upon selection.

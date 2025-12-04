@@ -1,0 +1,1 @@
+confirm unsaved changes, prompt confirmation when switching routes with unsaved edits, flight route manager. unsaved changes trigger confirmation dialog before route switch.

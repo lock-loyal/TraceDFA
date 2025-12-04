@@ -1,0 +1,1 @@
+deactivate active uavs, allows deactivating currently active uavs, user. select active uav, trigger deactivation.

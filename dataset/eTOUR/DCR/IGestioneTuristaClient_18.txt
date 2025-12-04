@@ -1,0 +1,1 @@
+retrieve favorite rest points, allow tourist to view saved favorite rest points, tourist. request favorites display, system fetches favorites list, display all favorite rest points. results must include only authenticated tourist favorites.

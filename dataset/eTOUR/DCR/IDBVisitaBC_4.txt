@@ -1,0 +1,1 @@
+view tourist visits, allow tourist to retrieve list of their recorded visits, tourist. request personal visit list, system validates tourist id, fetch and display visit records. operation fails if tourist id is invalid.

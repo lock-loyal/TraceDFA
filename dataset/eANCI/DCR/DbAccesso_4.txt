@@ -1,0 +1,1 @@
+check login existence, validate login uniqueness during registration, citizen/employee/administrator. user enters desired login, system verifies database for existing matches, returns availability status, exit conditions include unique login confirmation or duplicate error.

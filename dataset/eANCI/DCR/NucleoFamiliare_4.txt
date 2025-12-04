@@ -1,0 +1,1 @@
+update family member count, allow employee to adjust registered family members quantity, employee. employee accesses family unit management, selects target family, modifies member count field, system validates and updates total, member count must be positive integer matching actual registered members.

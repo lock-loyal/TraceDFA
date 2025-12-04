@@ -1,0 +1,1 @@
+waypoint editing, enable adding modifying and deleting waypoints through map interactions, flight route editor. add modify or delete waypoints through map clicks.

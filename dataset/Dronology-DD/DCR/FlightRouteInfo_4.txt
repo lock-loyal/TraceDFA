@@ -1,0 +1,1 @@
+calculate route length, compute total distance of flight route based on waypoints, system. automatically calculate route length when waypoints are added or modified.

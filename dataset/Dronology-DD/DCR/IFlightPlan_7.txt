@@ -1,0 +1,1 @@
+specify takeoff parameters, define the altitude at which the drone should take off, system. flight plan includes takeoff altitude setting.

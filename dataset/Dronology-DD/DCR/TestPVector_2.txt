@@ -1,0 +1,1 @@
+validate coordinate equality and hashcode, ensure pvector instances with same coordinates are considered equal, system. check equality and hashcode consistency for identical coordinates.

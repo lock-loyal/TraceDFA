@@ -1,0 +1,1 @@
+connect to remote drone management services, establishes connection to backend services for drone control and route planning, system. lookup remote services via rmi protocol, connect to drone setup and flight manager services.

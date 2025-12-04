@@ -1,0 +1,1 @@
+external service contribution, permits external providers to contribute new services to the system, external provider. contribute service via interface, system integrates service.

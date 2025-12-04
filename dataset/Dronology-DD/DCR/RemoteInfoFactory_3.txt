@@ -1,0 +1,1 @@
+categorize flight plans by status, organize flight plans into current, awaiting takeoff, completed, and pending categories, system. group flight plans based on their operational status.

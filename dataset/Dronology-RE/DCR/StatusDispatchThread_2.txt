@@ -1,0 +1,1 @@
+mode transition handling, remove uav from mission plan when mode changes to usercontrolled, mission planner. uav mode changes to usercontrolled, system removes from active mission.

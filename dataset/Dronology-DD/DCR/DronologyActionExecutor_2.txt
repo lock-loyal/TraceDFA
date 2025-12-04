@@ -1,0 +1,1 @@
+return to home command, enables user to send uav back to home location after confirmation, user. initiate return to home, confirm action, execute if uav is not on ground.

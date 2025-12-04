@@ -1,0 +1,1 @@
+automatic map reconnection handling, maintains map functionality during service interruptions, system. detect service disconnection, attempt automatic reconnection while notifying user.

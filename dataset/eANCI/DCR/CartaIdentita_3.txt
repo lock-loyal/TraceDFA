@@ -1,0 +1,1 @@
+view identity card, allow citizen to view their identity card details, citizen. citizen accesses personal profile, system retrieves and displays identity card information (expiry date, distinctive marks), citizen reviews data, exit when citizen closes the view, citizen must be authenticated and have a valid identity card record.

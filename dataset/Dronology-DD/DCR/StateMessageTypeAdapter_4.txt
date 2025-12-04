@@ -1,0 +1,1 @@
+validate message format for armed status, checks armed and armable boolean values in state messages, system. verify armed and armable fields contain valid boolean values.

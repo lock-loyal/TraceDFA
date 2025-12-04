@@ -1,0 +1,1 @@
+activate uavs with initialization parameters, allows activating uavs with specified mode and initial coordinates, user. provide mode (virtual/physical) and initial coordinates, activate uavs.

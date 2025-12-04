@@ -1,0 +1,1 @@
+subscribe to monitoring messages, allow message handlers to subscribe to drone monitoring messages for specific artifacts, monitoring subscriber. message handlers subscribe to receive monitoring messages for specified artifacts.

@@ -1,0 +1,1 @@
+contextsensitive help, provide contextual help information to users, system. user hovers mouse over component, system displays relevant help message, user moves mouse away, system restores previous message. help content is retrieved from external file.

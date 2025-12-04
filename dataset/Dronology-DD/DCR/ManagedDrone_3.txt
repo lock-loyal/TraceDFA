@@ -1,0 +1,1 @@
+monitor and update drone status, continuously update drone status including coordinates and flight state, system. monitor drone coordinates and state, update status information.

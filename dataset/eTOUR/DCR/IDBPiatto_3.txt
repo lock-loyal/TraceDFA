@@ -1,0 +1,1 @@
+remove dish, allow restaurant operator to delete dish from menu, restaurant operator. select dish for deletion, confirm removal action, delete dish from database, update menu display, notify successful deletion. system prevents deletion if dish is part of active orders.

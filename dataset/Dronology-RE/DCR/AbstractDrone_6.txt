@@ -1,0 +1,1 @@
+home location update, update home location coordinates and propagate changes to status tracking, drone operator. home location coordinates updated and propagated to status tracking.

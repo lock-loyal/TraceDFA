@@ -1,0 +1,1 @@
+persist ui configuration changes, save modified configuration parameters to json file for persistence, system. update configuration values, automatically save to json configuration file.

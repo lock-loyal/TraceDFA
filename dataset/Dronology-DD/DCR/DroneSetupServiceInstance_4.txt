@@ -1,0 +1,1 @@
+uav mode initialization constraint, uavs must be initialized as either physical or virtual, system. initialization requires mode selection.

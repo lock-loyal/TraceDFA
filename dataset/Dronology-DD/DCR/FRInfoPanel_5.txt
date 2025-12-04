@@ -1,0 +1,1 @@
+enforce edit mode restrictions, prevent route modifications while another route is being edited, system. detect active edit session, prompt user to resolve conflicts before switching.

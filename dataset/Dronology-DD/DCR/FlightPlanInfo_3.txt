@@ -1,0 +1,1 @@
+update flight plan details, allows modifying waypoints, start location, start time, and end time of existing flight plans, user. select flight plan, modify waypoints or schedule parameters.

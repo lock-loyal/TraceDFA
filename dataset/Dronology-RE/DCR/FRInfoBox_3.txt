@@ -1,0 +1,1 @@
+enable route editing, switch to edit mode when user selects edit option, flight route editor. user clicks edit button, system activates route editing interface.

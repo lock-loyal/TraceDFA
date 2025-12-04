@@ -1,0 +1,1 @@
+synchronize map markers with table data, updates map marker positions when waypoint coordinates are modified, system. coordinate changes in table automatically reflect on map visualization.

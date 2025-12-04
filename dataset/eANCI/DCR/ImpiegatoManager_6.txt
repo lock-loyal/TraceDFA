@@ -1,0 +1,1 @@
+list employees, allow administrator to view all registered employees, administrator. administrator accesses employee directory, system displays complete employee list sorted alphabetically.

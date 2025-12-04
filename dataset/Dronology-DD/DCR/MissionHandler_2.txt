@@ -1,0 +1,1 @@
+execute uploaded mission plan, triggers mission execution upon successful file upload, system. file upload completes, read content, send to remote service for execution.

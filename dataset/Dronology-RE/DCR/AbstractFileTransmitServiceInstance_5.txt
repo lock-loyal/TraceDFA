@@ -1,0 +1,1 @@
+synchronize file items, maintain synchronization between server file items and clientside representations, file manager. server file items synchronized with clientside representations.

@@ -1,0 +1,1 @@
+establish drone connectivity, activate drone connector service for communication with physical drones, network operator. drone connector service enables communication with physical drones.

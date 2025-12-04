@@ -1,0 +1,1 @@
+forward uav status updates to monitoring system, allows status messages from uavs to be forwarded to monitoring components, system. receive status updates from uavs, forward to monitoring queue for processing.

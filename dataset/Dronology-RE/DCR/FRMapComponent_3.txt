@@ -1,0 +1,1 @@
+route metadata display, show route name description and waypoint count in information panel, flight route viewer. display route name description and number of waypoints.

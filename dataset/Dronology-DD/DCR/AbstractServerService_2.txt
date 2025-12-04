@@ -1,0 +1,1 @@
+universal service listeners, allow adding listeners to all services for status change notifications, system. add listener to all services, receive notifications on status changes.

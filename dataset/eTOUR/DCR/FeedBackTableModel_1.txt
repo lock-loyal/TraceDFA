@@ -1,0 +1,1 @@
+view feedback, allow agency operator to view feedback details for cultural assets or rest points, agency operator. activate view functionality, system displays feedback table with rating, comment, date, and issuer, operator selects entry, system shows detailed information. feedback data must be retrieved within 10 seconds.

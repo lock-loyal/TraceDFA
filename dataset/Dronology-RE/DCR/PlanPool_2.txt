@@ -1,0 +1,1 @@
+sequential plan execution, process flight plans in firstinfirstout order, flight plan manager. current plan completes, next pending plan becomes active.

@@ -1,0 +1,1 @@
+test coordinate string representation, confirms correct string formatting for nvector coordinates, system. generate string from nvector, match expected format.

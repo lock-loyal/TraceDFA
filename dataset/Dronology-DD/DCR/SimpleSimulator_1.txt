@@ -1,0 +1,1 @@
+simulate battery consumption during flight, simulate battery drain while the drone is in flight, system. activate battery drain simulation when flight starts, update voltage levels during flight.

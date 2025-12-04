@@ -1,0 +1,1 @@
+provide accurate coordinate string representation, ensures lla coordinate objects return precise string format for debugging and logging, system. format coordinates as 'llacoordinate(lat, lon, alt)' with six decimal places.

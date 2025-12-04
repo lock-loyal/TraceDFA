@@ -1,0 +1,1 @@
+confirm uav return to home, requires user confirmation before sending selected uavs to home location, user. select uavs, trigger returntohome, confirm action via dialog.

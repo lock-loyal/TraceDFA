@@ -1,0 +1,1 @@
+expand flight patterns into mission tasks, convert flight patterns into executable mission tasks during planning, system. generate tasks based on current and target locations, add to mission plan.

@@ -1,0 +1,1 @@
+register employee access, allow administrator to create employee system access, administrator. administrator accesses employee registration interface, enters employee login, password, and sets type 'impiegato', system validates and stores credentials, administrator must have valid privileges, login must follow [azaz09._] format under 30 characters.

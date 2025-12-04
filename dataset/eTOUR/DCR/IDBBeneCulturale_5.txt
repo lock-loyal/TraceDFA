@@ -1,0 +1,1 @@
+advanced search cultural asset, allow registered user to perform personalized search of cultural assets based on preferences, user. activate advanced search, input keyword, select tags, set location and radius, system applies user preferences to refine results, display personalized cultural asset list. results adapt to user's historical preferences.

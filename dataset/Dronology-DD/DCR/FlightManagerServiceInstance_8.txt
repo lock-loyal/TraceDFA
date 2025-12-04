@@ -1,0 +1,1 @@
+monitor active flights, view list of currently executing flight operations, user. access current flights overview.

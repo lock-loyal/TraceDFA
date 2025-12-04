@@ -1,0 +1,1 @@
+detail visibility, expand collapse detailed uav information through toggle button, flight monitoring operator. toggle between condensed and expanded views of uav data.

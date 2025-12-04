@@ -1,0 +1,1 @@
+manage rest point, allow agency operator to perform rest point operations, agency operator. create, modify or delete rest point entries, system validates data, persists changes to database, notify operation result. invalid data triggers error message.

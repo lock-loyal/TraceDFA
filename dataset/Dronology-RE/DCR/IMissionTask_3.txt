@@ -1,0 +1,1 @@
+waypoint binding, link mission tasks to geographic coordinates through predefined waypoints, flight path generator. mission tasks reference predefined waypoints containing geographic coordinates.

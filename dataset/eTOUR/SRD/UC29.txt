@@ -1,0 +1,1 @@
+error tag exists, error occurs when user attempts to enter a search tag already in the system, user. notice error message, confirm notification reading, system restores previous state, return control to user.

@@ -1,0 +1,1 @@
+incorrect data, handle incorrect input exceptions by redisplaying form, citizen. system displays error message indicating invalid data entry, citizen reviews error, system redisplays certificate request form, exit when form is redisplayed, extends certificate generation to handle input validation failures.

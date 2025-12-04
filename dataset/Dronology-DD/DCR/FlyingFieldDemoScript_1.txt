@@ -1,0 +1,1 @@
+initialize virtual drones for simulation, allows system to initialize drones in virtual mode with specified coordinates, system. create drone initialization info with virtual mode and coordinates, send to setup service.

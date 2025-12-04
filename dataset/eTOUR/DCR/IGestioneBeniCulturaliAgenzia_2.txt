@@ -1,0 +1,1 @@
+delete cultural asset, allow agency operator to remove existing cultural asset, agency operator. select cultural asset for deletion, confirm deletion, system removes cultural asset from database, notify successful deletion. system blocks deletion if cultural asset is linked to active visits.

@@ -1,0 +1,1 @@
+altitude restriction, restrict waypoint altitude values between 0 and 100 meters, flight route manager. altitude values must be 0100 meters.

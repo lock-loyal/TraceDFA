@@ -1,0 +1,1 @@
+flight route visualization, display flight routes on a map with highlighted waypoints and paths, flight route manager. user clicks on a route, system highlights the selected route and displays it on the map.

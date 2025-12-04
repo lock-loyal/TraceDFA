@@ -1,0 +1,1 @@
+locate uav home, fetch home base coordinates for specified uav, mission planner. system provides home location coordinates registered for uav.

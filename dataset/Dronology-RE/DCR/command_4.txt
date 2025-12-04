@@ -1,0 +1,1 @@
+define flight mode, switch drone operation mode via command, flight operator. operator selects mode from available options and sends to drone.

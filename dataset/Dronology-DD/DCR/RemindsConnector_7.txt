@@ -1,0 +1,1 @@
+transmit flight plan status updates, send flight plan activation and completion events to reminds system, system. detect plan_activated/complete messages, convert to flightplanactivated/complete events, distribute through probes.

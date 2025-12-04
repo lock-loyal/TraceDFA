@@ -1,0 +1,1 @@
+delete item with existence validation, prevent deletion of nonexistent items by checking file presence, system. validate item existence before deletion, throw error if missing.

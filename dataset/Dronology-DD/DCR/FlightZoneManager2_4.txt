@@ -1,0 +1,1 @@
+process return to home requests, system processes return to home requests by creating and assigning new flight plans, system. receive return to home request, create flight plan to base coordinate, assign to uav.

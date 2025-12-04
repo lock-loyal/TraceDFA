@@ -1,0 +1,1 @@
+delete existing flight routes, permits removal of obsolete or unused flight routes, user. select route, confirm deletion, remove from system.

@@ -1,0 +1,1 @@
+adjust takeoff altitude, set altitude parameter for takeoff phase in flight route configuration, operator. specify takeoff altitude when creating or modifying flight route.

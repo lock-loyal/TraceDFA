@@ -1,0 +1,1 @@
+cancel active mission, allows cancellation of the currently active mission, user. trigger cancellation command, stop all missionrelated drone operations.

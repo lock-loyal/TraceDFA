@@ -1,0 +1,1 @@
+mode status updates, provide updates when uav operational mode changes, monitoring system. monitoring system receives notifications when uav mode changes.

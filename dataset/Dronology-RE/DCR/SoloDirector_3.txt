@@ -1,0 +1,1 @@
+waypoint clearance, remove completed waypoints from flight plan once uav reaches them, flight director. uav reaches waypoint, flight director removes it from flight plan.

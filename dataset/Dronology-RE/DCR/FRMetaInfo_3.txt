@@ -1,0 +1,1 @@
+toggle route table view, toggle visibility of tabular waypoint data using checkbox, flight route ui. check or uncheck table view checkbox to show/hide table.

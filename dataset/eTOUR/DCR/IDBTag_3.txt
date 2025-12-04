@@ -1,0 +1,1 @@
+assign tag to rest point, allow operator to associate tags with rest points, operator. select rest point, initiate tag assignment, choose tags from list, confirm selection, store tag relationships, notify completion. system validates rest point existence before tagging.

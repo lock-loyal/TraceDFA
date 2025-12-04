@@ -1,0 +1,1 @@
+system event logging, record system events at various severity levels for monitoring, system. log events using debug, info, warn, error, fatal methods based on event severity.

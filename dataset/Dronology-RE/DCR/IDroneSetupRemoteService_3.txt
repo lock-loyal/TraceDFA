@@ -1,0 +1,1 @@
+status change subscription, subscribe or unsubscribe to uav status change notifications, monitoring system. subscribe or unsubscribe to receive uav status change notifications.

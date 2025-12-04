@@ -1,0 +1,1 @@
+delete news, allow agency operator to remove news item, agency operator. select news for deletion, confirm deletion action, system removes news from database, notify successful deletion. system verifies news existence before deletion.

@@ -1,0 +1,1 @@
+transmit monitoring data from ground station to uav, sends monitoring data from ground station to specified uav, system. ground station generates monitoring data, transmits to target uav.

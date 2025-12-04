@@ -1,0 +1,1 @@
+retrieve flight plans, obtain current flight plans for a uav returning empty list when none exist, flight plan manager. flight plans retrieved as list, empty list returned for no entries.

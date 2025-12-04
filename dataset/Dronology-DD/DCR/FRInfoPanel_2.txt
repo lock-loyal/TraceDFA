@@ -1,0 +1,1 @@
+create new flight route, allows user to initiate new route creation via dedicated button, user. click add route button, open route creation window, enforce unsaved changes check.

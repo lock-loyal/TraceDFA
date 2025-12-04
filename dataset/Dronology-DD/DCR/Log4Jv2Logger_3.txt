@@ -1,0 +1,1 @@
+error handling with severitybased logging, log errors and exceptions with different severity levels, system. log errors and exceptions, categorize by severity (debug, info, warn, error, fatal).

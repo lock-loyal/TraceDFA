@@ -1,0 +1,1 @@
+synchronize tasks across uavs, ensure tasks across uavs are synchronized using designated synchronization points, system. define synchronization points, coordinate task execution timing.

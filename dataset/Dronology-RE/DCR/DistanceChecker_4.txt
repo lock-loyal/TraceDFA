@@ -1,0 +1,1 @@
+collision alerting, publish collision event with involved uavs and distance when threshold breached, monitoring system. publish collision message including uav ids and distance when minimum threshold is breached.

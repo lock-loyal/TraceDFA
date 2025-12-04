@@ -1,0 +1,1 @@
+confirm unsaved changes before route deletion, prompt user to confirm deletion if unsaved edits exist, system. attempt to delete route with pending changes, show confirmation dialog.

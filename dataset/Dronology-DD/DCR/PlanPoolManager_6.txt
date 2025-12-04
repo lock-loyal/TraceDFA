@@ -1,0 +1,1 @@
+override current flight plan, replace current active plan with emergency returntohome plan, operator. initiate emergency override, replace current plan with rth plan.

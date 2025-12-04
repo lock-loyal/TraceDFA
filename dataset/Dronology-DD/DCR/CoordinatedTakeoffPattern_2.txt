@@ -1,0 +1,1 @@
+enforce altitude synchronization, ensures all uavs reach specified altitude before horizontal movement, system. uavs must reach coordination altitude and trigger sync point before lateral motion.

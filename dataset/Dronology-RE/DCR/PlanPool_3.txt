@@ -1,0 +1,1 @@
+plan completion handling, move completed flight plans from active to completed list, flight plan manager. active plan finishes execution, system archives to completed.

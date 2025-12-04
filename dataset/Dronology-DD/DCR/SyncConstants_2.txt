@@ -1,0 +1,1 @@
+define synchronization points for landing phases, establish predefined synchronization checkpoints during landing operations, system. during landing, reach ascent target, then longitude/latitude position, then home location.

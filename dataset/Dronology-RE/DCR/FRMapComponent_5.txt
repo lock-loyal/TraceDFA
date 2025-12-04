@@ -1,0 +1,1 @@
+coordinate table synchronization, maintain synchronized display between map waypoints and data table, flight route editor. data table updates automatically when waypoints change on map.

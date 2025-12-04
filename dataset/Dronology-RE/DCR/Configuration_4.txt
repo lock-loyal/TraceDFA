@@ -1,0 +1,1 @@
+handle configuration persistence, automatically create default configuration file when missing during system startup, system installer. missing configuration file triggers creation with default values.

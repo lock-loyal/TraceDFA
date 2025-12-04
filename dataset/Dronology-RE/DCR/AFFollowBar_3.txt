@@ -1,0 +1,1 @@
+update tracked uav list, dynamically update displayed list of tracked uavs when selection changes, active flights ui. selected uavs change, ui updates displayed uav names.

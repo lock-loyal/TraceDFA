@@ -1,0 +1,1 @@
+record rest point visit, allow tourist to log rest point visit, tourist. activate visit registration, input visit details and submit, validate data, save visit record, notify successful registration. visit must be associated with valid rest point and tourist.

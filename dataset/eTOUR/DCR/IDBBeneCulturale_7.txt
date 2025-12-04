@@ -1,0 +1,1 @@
+retrieve cultural asset list, allow system to load complete list of available cultural assets, system. request full cultural asset list, database returns all records, system processes and prepares data for display or further filtering. operation is used for administrative or statistical purposes.

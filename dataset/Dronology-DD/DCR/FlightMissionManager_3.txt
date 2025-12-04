@@ -1,0 +1,1 @@
+handle route assignment failures during mission execution, log errors when route assignment fails during mission execution, system. catch exceptions during route assignment, log error details.

@@ -1,0 +1,1 @@
+handle coordinate equality in hash collections, ensure hashbased collections correctly identify and manage coordinate equality, system. add coordinates to hash collection, verify size after removals.

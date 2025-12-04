@@ -1,0 +1,1 @@
+modify employee access, allow employee to change login credentials, employee. employee accesses modification form, system displays current login and password fields, employee enters new data and submits, system verifies and updates credentials, employee must have active session, exit conditions include success or invalid data error if password mismatch or invalid format.

@@ -1,0 +1,1 @@
+multiparent handler propagation, retrieve message handlers from all parent nodes in artifact identifier hierarchy, monitoring system. retrieve message handlers from parent nodes when processing monitoring messages.

@@ -1,0 +1,1 @@
+altitude specification, set takeoff altitude as part of flight route configuration, flight route planner. define required takeoff altitude when creating flight routes.

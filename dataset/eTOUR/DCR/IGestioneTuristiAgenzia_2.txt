@@ -1,0 +1,1 @@
+activate tourist account, allow agency operator to enable inactive tourist account, agency operator. select tourist account, trigger activation, system updates account status, notify successful activation. operation restricted to inactive accounts only

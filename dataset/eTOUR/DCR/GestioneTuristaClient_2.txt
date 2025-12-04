@@ -1,0 +1,1 @@
+register new tourist, allow guest user to create account, guest user. activate registration process, fill registration form with required details, submit form, validate input data, create new profile, notify successful registration. system prevents duplicate usernames.

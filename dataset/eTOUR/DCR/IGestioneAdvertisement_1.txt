@@ -1,0 +1,1 @@
+insert banner, allow agency operator to add new advertisement banner for rest point, agency operator. activate banner creation feature, upload banner image, submit form, validate data, store banner in system, notify successful insertion. image format must be valid.

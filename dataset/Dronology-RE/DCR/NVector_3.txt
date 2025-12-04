@@ -1,0 +1,1 @@
+distance calculation, compute straightline laser distance between two nvector positions, route planner. calculate direct distance using earthcentered coordinates.

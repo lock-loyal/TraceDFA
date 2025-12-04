@@ -1,0 +1,1 @@
+view cultural asset visits, allow user to see visit records for cultural assets, user. activate visit history feature, system retrieves and displays list of visits with details like date, rating and comments. system displays visits in chronological order.

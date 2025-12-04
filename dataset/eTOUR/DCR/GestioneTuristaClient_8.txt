@@ -1,0 +1,1 @@
+track visited cultural assets, allow system to record cultural asset visits, system. log visit when user accesses asset, store visit data, associate with tourist profile, maintain visit history. system automatically tracks visits.

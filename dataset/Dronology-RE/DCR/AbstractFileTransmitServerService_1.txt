@@ -1,0 +1,1 @@
+file transmission, manage file transfer operations between server and client, service manager. handle transmitting files from client to server and requesting files from server.

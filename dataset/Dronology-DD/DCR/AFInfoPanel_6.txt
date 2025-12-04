@@ -1,0 +1,1 @@
+uav status synchronization, maintains consistent status display between ui and backend systems, system. update uav info panels with latest status from server.

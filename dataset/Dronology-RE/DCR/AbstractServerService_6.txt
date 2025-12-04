@@ -1,0 +1,1 @@
+core service differentiation, distinguish core services from filebased services in reporting, system monitor. differentiate core services from filebased services when reporting.

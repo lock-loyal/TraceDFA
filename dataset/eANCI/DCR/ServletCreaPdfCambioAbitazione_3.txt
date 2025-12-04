@@ -1,0 +1,1 @@
+remove citizen record, handle citizen relocation outside municipality, employee. system detects residence change to external municipality, employee verifies relocation authenticity, system deletes citizen access and family unit records, exit when citizen data removed from database, requires municipal police confirmation of address validity.

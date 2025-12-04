@@ -1,0 +1,1 @@
+manage uav activation events in reminds, capture physical uav activation messages and route as uavactivation events, system. detect activation messages, convert to standardized format, transmit via probes.

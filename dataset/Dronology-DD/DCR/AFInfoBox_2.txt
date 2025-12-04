@@ -1,0 +1,1 @@
+display realtime uav status information, shows current uav status including battery level and flight mode in active flights panel, system. continuously update status info during flight operations.

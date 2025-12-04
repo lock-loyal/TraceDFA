@@ -1,0 +1,1 @@
+cancel active mission, terminate currently executing mission plan and halt all associated uav operations, mission supervisor. terminate executing mission plan and halt associated uav operations.

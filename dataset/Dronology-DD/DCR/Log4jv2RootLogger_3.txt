@@ -1,0 +1,1 @@
+distribute warning messages to appenders, routes warninglevel log messages to all registered appenders, system. log warning message, send to all appenders.

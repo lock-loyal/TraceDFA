@@ -1,0 +1,1 @@
+advanced rest point search, allow registered user to perform locationbased rest point search with filters, registered user. enter keywords, select tags, set max distance, submit search, system returns matching rest points sorted by preferences, display paginated results. system limits tag count to five for performance.

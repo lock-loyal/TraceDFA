@@ -1,0 +1,1 @@
+enforce single runtime configuration, maintain consistent runtime mode across all drone operations, system. runtime mode remains unchanged once set, applies to all operations.

@@ -1,0 +1,1 @@
+register status listeners, allow components to register for realtime uav status updates, monitoring system. component registers listener, system forwards status updates to registered components.

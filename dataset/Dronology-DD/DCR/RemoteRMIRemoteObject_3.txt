@@ -1,0 +1,1 @@
+service availability monitoring, allows clients to subscribe to service availability changes, client. client subscribes as listener, receives notifications on service changes.

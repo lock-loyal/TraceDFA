@@ -1,0 +1,1 @@
+retrieve flight information, access detailed status and parameters of active flight, user. request flight info for specific uav.

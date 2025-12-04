@@ -1,0 +1,1 @@
+coordinated takeoff, create flight pattern that synchronizes takeoff procedures across multiple uavs, mission planner. flight pattern ensures uavs take off in coordinated manner.

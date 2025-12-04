@@ -1,0 +1,1 @@
+highlight active section in navigation bar, visually indicate the currently selected section in the navigation bar, system. when user selects a section, highlight the corresponding menu item.

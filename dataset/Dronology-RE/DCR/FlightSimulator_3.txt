@@ -1,0 +1,1 @@
+destination check, verify if virtual drone has reached target position within defined proximity threshold, simulation engine. target position reached when within proximity threshold.

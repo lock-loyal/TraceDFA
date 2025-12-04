@@ -1,0 +1,1 @@
+drone status popup, show current status and enable flight control actions via hover interaction, flight monitoring operator. hover over drone marker displays status and control options.

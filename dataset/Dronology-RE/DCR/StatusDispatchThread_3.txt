@@ -1,0 +1,1 @@
+unhandled message logging, log errors when encountering unsupported message types, system admin. unhandled message types trigger error logging.

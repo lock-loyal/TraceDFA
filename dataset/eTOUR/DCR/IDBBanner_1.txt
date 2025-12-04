@@ -1,0 +1,1 @@
+manage advertisement, allow operator to perform advertisement management operations, operator. activate advertisement management feature, select operation type (add, modify, delete), input advertisement details, confirm action, process request, return operation result. system validates data integrity before processing.

@@ -1,0 +1,1 @@
+execute return to home, provide capability to command uavs to return to their home location during flight, flight operator. trigger uav to navigate back to home coordinates.

@@ -1,0 +1,1 @@
+control temporary flight halts, allow temporary halts in drone flight with automatic resumption, system. initiate halt, resume flight after specified duration.

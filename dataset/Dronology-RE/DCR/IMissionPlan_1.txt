@@ -1,0 +1,1 @@
+define mission plan, create mission plans composed of multiple route sets for coordinated drone operations, mission planner. mission plans created by adding route sets and specifying name and description.

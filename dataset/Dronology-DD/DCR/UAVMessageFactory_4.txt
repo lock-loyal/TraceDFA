@@ -1,0 +1,1 @@
+manage uav mode changes, process mode transition requests from uavs or operators, system. receive mode change message, verify permissions, execute mode transition. invalid modes rejected.

@@ -1,0 +1,1 @@
+cancel mission, terminate currently active drone mission, mission planner. user cancels active mission.

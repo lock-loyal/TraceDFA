@@ -1,0 +1,1 @@
+structure uav monitoring messages, define message format with type, data map, and uav/ground station identifiers, system. messages contain type, keyvalue data, uav_id, groundstation_id fields.

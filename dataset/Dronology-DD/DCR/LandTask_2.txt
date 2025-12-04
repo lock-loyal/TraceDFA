@@ -1,0 +1,1 @@
+assign landing task to uav, associate the landing task with a specific uav identified by uav_id, system. select uav by uav_id, assign landing task with coordinates.

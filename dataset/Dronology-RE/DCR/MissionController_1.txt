@@ -1,0 +1,1 @@
+mission execution, execute a mission by building the mission plan and activating tasks on demand, mission controller. mission controller builds mission plan and activates tasks when conditions met.

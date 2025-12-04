@@ -1,0 +1,1 @@
+establish gcs connections, allows dronology to establish and manage connections with multiple ground control stations, system. receive connection requests from gcs, validate requests, set up communication channels.

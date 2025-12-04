@@ -1,0 +1,1 @@
+forward monitoring messages to connector, route different types of uav monitoring messages to appropriate processing components, system. check message type, send to reminds connector based on message category.

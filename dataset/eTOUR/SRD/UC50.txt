@@ -1,0 +1,1 @@
+view visited sites, allow tourist to view list of visited sites, tourist. select feature to display visited sites, system displays list of sites for which tourist provided feedback, notify successful retrieval. system handles server connection interruption.

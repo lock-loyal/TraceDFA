@@ -1,0 +1,1 @@
+remove tag, allow agency operator to delete tag association from rest point, agency operator. select rest point, choose assigned tag, confirm removal, system unlinks tag from rest point. system ensures rest point retains remaining tags.

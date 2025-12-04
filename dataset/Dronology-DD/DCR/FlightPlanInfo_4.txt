@@ -1,0 +1,1 @@
+view flight plan parameters, displays waypoints, start location, and schedule details for created flight plans, user. access flight plan info to view assigned drone, route coordinates, and time parameters.

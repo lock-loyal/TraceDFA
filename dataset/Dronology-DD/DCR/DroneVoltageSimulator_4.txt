@@ -1,0 +1,1 @@
+calculate voltage drain over time, compute voltage reduction based on time spent in depleting state, system. voltage drain calculated using elapsed time since last checkpoint.

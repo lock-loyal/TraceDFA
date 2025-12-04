@@ -1,0 +1,1 @@
+status monitoring, update drone coordinates velocity and battery level from incoming data streams, system. coordinates velocity and battery level updated via data streams.

@@ -1,0 +1,1 @@
+account activation, allow system to set tourist account status, system administrator. activate account status update functionality, retrieve account data, toggle activation status, confirm update, save changes, notify successful status modification. account deactivation restricts user access to services.

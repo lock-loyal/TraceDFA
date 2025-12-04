@@ -1,0 +1,1 @@
+define mission task waypoints, specify waypoints for mission tasks including landing coordinates, mission planner. define waypoints as lla coordinates for task execution.

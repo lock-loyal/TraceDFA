@@ -1,0 +1,1 @@
+scrollable table display, enable operator to navigate through paginated table content, operator. load table data, display initial page, scroll vertically or horizontally, calculate scroll increment, update visible portion of table, maintain grid alignment and spacing. table must respond to scroll events within 0.5 seconds.

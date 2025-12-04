@@ -1,0 +1,1 @@
+execute predefined mission plans, allows executing predefined mission plans identified by their names, user. select predefined mission plan by name, trigger execution.

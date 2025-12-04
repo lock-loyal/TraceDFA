@@ -1,0 +1,1 @@
+register monitoring handlers for mission and collision events, allows system to register message handlers for mission waypoints and collision monitoring, system. register handlers for mission_waypoint and collision artifact identifiers.

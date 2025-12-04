@@ -1,0 +1,1 @@
+retrieve subscribed monitoring handlers, enables fetching all subscribed message handlers for a specific artifact identifier, system. use artifact identifier to fetch associated monitoring handlers.

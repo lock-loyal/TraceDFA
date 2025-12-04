@@ -1,0 +1,1 @@
+navigate to waypoint, command drone to move to specified geographic coordinates, flight operator. operator defines target location with longitude latitude altitude.

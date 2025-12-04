@@ -1,0 +1,1 @@
+status updates, automatically update uav status information at regular intervals, flight monitoring operator. system periodically refreshes uav status without user interaction.

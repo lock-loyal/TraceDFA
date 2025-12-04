@@ -1,0 +1,1 @@
+manage advertisement, validate banner data consistency, operator. submit banner details, validate file path, check associated rest point, ensure valid identifier, display error if invalid data. system ensures data integrity before storage.

@@ -1,0 +1,1 @@
+view cultural assets list, allow agency operator to retrieve full list of available cultural assets, agency operator. activate listing functionality, system fetches cultural assets data, display list of cultural assets with key details. system completes loading within 10 seconds.

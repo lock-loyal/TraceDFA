@@ -1,0 +1,1 @@
+search rest point, allow user to search for rest points based on criteria, user. activate rest point search feature, display search form, fill form and submit, process request, return matching rest points list. system completes operation within 15 seconds maximum.

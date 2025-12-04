@@ -1,0 +1,1 @@
+view municipality details, allow employee to retrieve municipality information, employee. employee searches municipality by name, system displays name and associated address identifier, exit conditions include displaying details or error if municipality not found, municipality name must exist in system.

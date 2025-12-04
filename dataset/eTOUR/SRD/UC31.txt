@@ -1,0 +1,1 @@
+modify password, allow agency operator to change password associated with account, agency operator. choose to change password by pressing button, upload form to change password associated with work agency, enter new password and confirm, save changes, confirm successful operation.

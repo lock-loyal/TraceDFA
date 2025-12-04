@@ -1,0 +1,1 @@
+plan flight for uav, schedule a flight plan for a specific uav with predefined waypoints, user. select uav, specify plan name and waypoints, schedule flight.

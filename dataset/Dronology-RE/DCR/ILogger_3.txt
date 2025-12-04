@@ -1,0 +1,1 @@
+system event logging, provide different severity levels for system events including debug info warnings and errors, system logger. system events are logged with appropriate severity levels for monitoring and troubleshooting.

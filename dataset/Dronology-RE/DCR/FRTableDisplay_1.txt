@@ -1,0 +1,1 @@
+waypoint editing, enable editing of waypoint coordinates altitude and transit speed through table input fields, flight route manager. edit waypoint coordinates altitude and transit speed via table input fields.

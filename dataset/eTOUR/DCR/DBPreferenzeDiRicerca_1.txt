@@ -1,0 +1,1 @@
+manage search preferences, allow user to delete or associate search preferences with cultural assets, rest points, or tourists, user. access preference management, select preference to delete or associate, confirm action, system processes request, update preferences associations. system validates data integrity before execution.

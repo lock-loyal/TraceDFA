@@ -1,0 +1,1 @@
+compute movement steps, calculate incremental position updates for virtual drone during flight, simulation engine. drone position updated incrementally based on movement steps.

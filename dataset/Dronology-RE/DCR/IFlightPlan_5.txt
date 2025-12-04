@@ -1,0 +1,1 @@
+enforce flight timing, record scheduled start and end times for flight plan execution, mission scheduler. flight plan maintains scheduled start and end timestamps for operational timeline tracking.

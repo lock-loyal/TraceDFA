@@ -1,0 +1,1 @@
+drone specification management, maintain technical specifications detailing uav capabilities and constraints, specification manager. specification manager creates/updates drone model documentation.

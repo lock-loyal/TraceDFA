@@ -1,0 +1,1 @@
+coordinatebased navigation, navigate to target coordinates using predefined flight paths, flight simulator. navigate to target coordinates along predefined flight paths.

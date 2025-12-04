@@ -1,0 +1,1 @@
+view visited cultural assets, allow tourist to see list of visited cultural assets, tourist. request visited cultural assets display, system retrieves visit history, display list of visited cultural assets. data must reflect authenticated tourist visit history.

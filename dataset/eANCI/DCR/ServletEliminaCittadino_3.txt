@@ -1,0 +1,1 @@
+incorrect data, handle invalid identity card code during deletion, employee. system displays error if entered identity card code does not exist, employee reenters code or cancels operation, exit when error message displayed or valid code provided, extends delete citizen use case.

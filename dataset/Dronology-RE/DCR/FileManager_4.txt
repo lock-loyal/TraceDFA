@@ -1,0 +1,1 @@
+handle file requests, retrieve file contents as byte array and handle nonexistent files, file retrieval service. retrieve file contents as byte array, handle nonexistent files.

@@ -1,0 +1,1 @@
+add new flight plan to pending queue, schedule new flight plan for execution, system. add new plan to pending queue, log scheduled plan.

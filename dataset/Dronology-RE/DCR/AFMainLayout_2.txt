@@ -1,0 +1,1 @@
+follow mode activation, enable following selected uavs on the map with continuous tracking, active flights ui. user activates follow mode to track selected uavs' realtime positions.

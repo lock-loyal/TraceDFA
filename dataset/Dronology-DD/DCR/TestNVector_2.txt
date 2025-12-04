@@ -1,0 +1,1 @@
+ensure coordinate uniqueness in hashbased collections, guarantees unique coordinates are stored correctly in hashbased data structures, system. store nvector coordinates in hashset, verify uniqueness based on coordinate values.

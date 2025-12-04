@@ -1,0 +1,1 @@
+return home validation, validate home location exists in flight plan before initiating return, flight manager. flight manager validates home location exists in flight plan before initiating return.

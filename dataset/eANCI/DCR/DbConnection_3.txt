@@ -1,0 +1,1 @@
+close connection pool, allow system to terminate database connections, administrator. administrator initiates shutdown process, system closes all active database connections, releases pool resources, exit when pool is successfully closed or errors occur during shutdown, requires active connection pool.

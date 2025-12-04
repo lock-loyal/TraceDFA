@@ -1,0 +1,1 @@
+realtime drone status updates, automatically refresh drone information and map display at configured intervals, system. update drone statuses every second, refresh map with focused and checked drones.

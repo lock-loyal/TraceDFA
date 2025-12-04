@@ -1,0 +1,1 @@
+hardware status monitoring, log hardware events including info, trace, and fatal errors, system. capture hardware events, log under hw category with appropriate severity.

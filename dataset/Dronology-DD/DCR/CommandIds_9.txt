@@ -1,0 +1,1 @@
+establish connection handshake, confirms successful communication link between ground station and uav, system. exchange connection_response packets during initialization.

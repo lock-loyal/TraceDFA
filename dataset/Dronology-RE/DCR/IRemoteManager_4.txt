@@ -1,0 +1,1 @@
+remote command forwarding, act as middleware for forwarding client commands to appropriate backend services, ui middleware. remote manager forwards client requests to corresponding service instances.

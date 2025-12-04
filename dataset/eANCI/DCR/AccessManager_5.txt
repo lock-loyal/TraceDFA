@@ -1,0 +1,1 @@
+retrieve access details, allow administrator to view user access information, administrator. administrator searches user by login, system displays associated access type and credentials, exit condition is details shown or invalid login error.

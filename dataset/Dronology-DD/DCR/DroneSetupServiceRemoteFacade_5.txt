@@ -1,0 +1,1 @@
+manage drone initialization modes, restricts drone initialization to predefined modes (virtual/physical) specified in droneinitializationinfo, system. drone initialization requires selection of valid mode from predefined options.

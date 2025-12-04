@@ -1,0 +1,1 @@
+view cultural asset feedback, allow user to view feedback and usernames for a cultural asset, user. select cultural asset, request feedback, system retrieves and displays list of feedback entries with usernames. system displays error if asset does not exist.

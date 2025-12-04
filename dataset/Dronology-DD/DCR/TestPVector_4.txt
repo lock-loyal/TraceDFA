@@ -1,0 +1,1 @@
+enforce string representation consistency, maintain standardized string format for pvector coordinates, system. convert pvector to string in fixed decimal format.

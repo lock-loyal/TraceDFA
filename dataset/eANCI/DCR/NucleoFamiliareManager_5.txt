@@ -1,0 +1,1 @@
+view family composition details, allow employee to inspect complete household member information, employee. employee searches family unit via identifier, system retrieves stored data including head and members, displays structured household overview, access limited to authorized personnel with civil registry privileges.

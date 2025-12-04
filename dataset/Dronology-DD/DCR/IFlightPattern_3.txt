@@ -1,0 +1,1 @@
+coordinate uav movements during pattern execution, ensure synchronized flight paths for multiple uavs during pattern execution, system. verify uav positions are unique and nonoverlapping before execution.

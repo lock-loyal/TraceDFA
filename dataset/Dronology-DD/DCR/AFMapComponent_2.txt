@@ -1,0 +1,1 @@
+follow selected uavs on map, centers map view on selected uavs with automatic zoom adjustment, user. select uavs from list, map follows selected uavs' positions.

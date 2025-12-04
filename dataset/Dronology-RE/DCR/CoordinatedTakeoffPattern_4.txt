@@ -1,0 +1,1 @@
+mission task sequencing, define sequence of tasks including takeoff, waypoints, and synchronization points, mission planner. tasks added in sequence: takeoff to coordination altitude, synchronize, move to target latitude/longitude, synchronize, descend to target altitude.

@@ -1,0 +1,1 @@
+handle connection requests, process incoming connection initiation requests from uavs, system. receive connection request, validate credentials, establish secure channel. invalid credentials blocked.

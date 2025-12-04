@@ -1,0 +1,1 @@
+handle message interrupts, ensure monitoring dispatcher handles thread interruptions gracefully during shutdown, monitoring system. dispatcher logs shutdown and stops processing messages upon interruption.

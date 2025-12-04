@@ -1,0 +1,1 @@
+set drone initial positions, set initial positions for drones using latitude longitude and altitude, demo coordinator. demo coordinator sets initial positions using coordinates.

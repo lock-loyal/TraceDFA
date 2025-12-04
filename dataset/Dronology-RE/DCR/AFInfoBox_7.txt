@@ -1,0 +1,1 @@
+status visualization, display flight mode status through colorcoded icons, system health monitor. usercontrolled mode shows distinct icon, normal operations show default icon.

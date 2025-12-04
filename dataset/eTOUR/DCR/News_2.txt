@@ -1,0 +1,1 @@
+edit news, allow agency operator to modify existing news, agency operator. select news entry, activate edit function, display current data in form, modify text or settings, confirm changes, update news in system, notify successful modification. system preserves original data until confirmation.

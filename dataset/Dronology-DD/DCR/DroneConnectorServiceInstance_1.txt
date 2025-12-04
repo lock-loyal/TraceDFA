@@ -1,0 +1,1 @@
+ground station connection management, manage active connections to ground stations, system. track active ground station connections, enforce maximum connection limit.

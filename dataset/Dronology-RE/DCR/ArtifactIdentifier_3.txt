@@ -1,0 +1,1 @@
+unique identifier constraints, enforce uniqueness of artifact identifiers through equality checks based on id and hierarchy, system registry. enforce uniqueness through id and hierarchy checks.

@@ -1,0 +1,1 @@
+reconnect to dronology services on connection loss, attempt reconnection when remote service communication fails, system. catch remote exceptions, initialize service connections again.

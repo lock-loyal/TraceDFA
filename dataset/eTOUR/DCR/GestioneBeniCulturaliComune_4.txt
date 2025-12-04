@@ -1,0 +1,1 @@
+view cultural asset statistics, allow user to retrieve visit statistics for a cultural asset, user. select cultural asset, request statistics, system retrieves and displays vote distribution from the last 30 days. system displays error if asset does not exist.

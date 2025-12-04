@@ -1,0 +1,1 @@
+retrieve uav status, provide realtime access to uav status including battery level and velocity, monitoring system. monitoring system accesses uav status with battery level and velocity.

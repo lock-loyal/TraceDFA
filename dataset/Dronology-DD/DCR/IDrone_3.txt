@@ -1,0 +1,1 @@
+coordinatebased navigation, enables drones to fly to specified geographic coordinates at defined speeds, system. receive target coordinates and speed, execute flight path.

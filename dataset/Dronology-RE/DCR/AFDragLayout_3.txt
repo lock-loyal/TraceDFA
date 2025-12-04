@@ -1,0 +1,1 @@
+assign route via drag and drop, assign flight routes to uav by dragging route info boxes into the layout, route assignment ui. drag flight route info boxes into layout to assign to uav.

@@ -1,0 +1,1 @@
+manage uav state transitions, system manages uav state transitions between flying, awaiting takeoff, and landing states, system. update uav state based on flight plan progress and sensor data.

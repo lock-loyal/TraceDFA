@@ -1,0 +1,1 @@
+verify uav home location, confirms predefined home location coordinates for uav, system. check stored home location coordinates.

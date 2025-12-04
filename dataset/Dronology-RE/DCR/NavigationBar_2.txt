@@ -1,0 +1,1 @@
+navigation menu icons, display radar icon for active flights and route icon for flight routes in navigation bar, operator. navigation menu items include representative icons for quick visual identification.

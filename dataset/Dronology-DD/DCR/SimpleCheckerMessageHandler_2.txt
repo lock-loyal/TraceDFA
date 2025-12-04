@@ -1,0 +1,1 @@
+home location validation, validate home location coordinates during uav activation, system. check latitude, longitude, and altitude of home location during activation.

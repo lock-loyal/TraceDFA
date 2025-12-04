@@ -1,0 +1,1 @@
+simulate travel path between coordinates, generate interpolated movement path between nvector positions with configurable step size, system. create simulated travel path between coordinates using specified step distance.

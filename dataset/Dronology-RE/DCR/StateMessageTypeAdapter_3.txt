@@ -1,0 +1,1 @@
+detect operational mode, determine current operational mode of the drone from incoming state data, flight controller. determine if drone is in manual autonomous or other operational modes.

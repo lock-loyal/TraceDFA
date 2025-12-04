@@ -1,0 +1,1 @@
+validate message formats, ensure all incoming messages contain recognized message types, system. check message type field, reject messages with unrecognized types. type field mandatory.

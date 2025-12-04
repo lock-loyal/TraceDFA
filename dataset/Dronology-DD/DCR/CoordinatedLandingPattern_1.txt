@@ -1,0 +1,1 @@
+coordinated landing process, defines a predefined pattern for coordinated landing involving multiple waypoints and synchronization points, system. expand flight pattern with ascent to coordination altitude, move to target location at altitude, descend to land, synchronize steps across uavs.

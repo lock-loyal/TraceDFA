@@ -1,0 +1,1 @@
+create dedicated dispatch threads per uav, establishes separate message processing threads for each connected uav, system. create new dispatch thread when uav connects, assign dedicated message queue.

@@ -1,0 +1,1 @@
+track selected uavs, enable continuous map centering on selected uavs during active missions, flight monitoring operator. selected uavs remain centered on map during mission execution.

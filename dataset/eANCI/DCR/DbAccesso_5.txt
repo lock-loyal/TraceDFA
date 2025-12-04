@@ -1,0 +1,1 @@
+modify access credentials, allow users to update login/password, citizen/employee/administrator. user navigates to profile settings, edits login/password fields, system validates new credentials and updates database, exit conditions include updated credentials or invalid format error, new login must be unique if changed.

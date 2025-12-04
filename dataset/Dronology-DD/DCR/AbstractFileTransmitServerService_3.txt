@@ -1,0 +1,1 @@
+retrieve list of managed files, provides capability to fetch all files managed by the service, system. request file list, return collection of managed files.

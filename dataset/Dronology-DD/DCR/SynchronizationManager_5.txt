@@ -1,0 +1,1 @@
+manage synchronization points lifecycle, create and activate synchronization points for mission phases, system. create named points, activate when mission phase starts.

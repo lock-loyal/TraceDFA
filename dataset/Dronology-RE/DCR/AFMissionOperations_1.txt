@@ -1,0 +1,1 @@
+execute mission, upload mission file to execute drone missions, mission planner. user uploads mission file to initiate drone missions. mission file must be valid.

@@ -1,0 +1,1 @@
+ground station identification, associate each message with originating ground control station, monitoring system. message includes ground station identifier.

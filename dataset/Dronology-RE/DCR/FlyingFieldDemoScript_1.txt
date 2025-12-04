@@ -1,0 +1,1 @@
+initialize virtual drones, initialize drones in virtual mode with specified coordinates, system operator. system operator initializes drones in virtual mode, each with specified coordinates. drones must be in virtual mode for simulation.

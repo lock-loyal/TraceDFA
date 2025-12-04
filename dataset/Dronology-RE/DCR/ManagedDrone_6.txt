@@ -1,0 +1,1 @@
+waypoint navigation, navigate uav through assigned waypoints with progress monitoring, flight director. navigate uav through assigned waypoints, monitor progress and report reached waypoints.

@@ -1,0 +1,1 @@
+categorize simulation assets, store simulation scenario files in simscenario directory, simulator manager. simulation scenario files stored in simscenario directory.

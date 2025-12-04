@@ -1,0 +1,1 @@
+modify employee information, allow administrator to update employee data, administrator. administrator selects target employee, edits fields (matricola, email, login), system validates changes and updates records, exit when changes saved or error occurs for invalid formats.

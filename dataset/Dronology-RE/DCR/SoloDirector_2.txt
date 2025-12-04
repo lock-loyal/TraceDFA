@@ -1,0 +1,1 @@
+safety diversion management, manage safety diversions by redirecting uav along roundabout path when collision detected, flight director. safety diversion detected, flight director redirects uav along roundabout path.

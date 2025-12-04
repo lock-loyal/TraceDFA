@@ -1,0 +1,1 @@
+create new simulator scenario, allows creation of new simulator scenarios with default settings, user. create new scenario, assign default name, save to storage.

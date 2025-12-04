@@ -1,0 +1,1 @@
+pause active flight, allow temporary suspension of ongoing uav flights for operational adjustments, flight supervisor. pause flight execution while maintaining current position.

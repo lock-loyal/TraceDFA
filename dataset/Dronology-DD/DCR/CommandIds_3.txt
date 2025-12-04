@@ -1,0 +1,1 @@
+initiate uav takeoff, triggers automated takeoff sequence for uav, user. send takeoff command to launch uav.

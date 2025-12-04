@@ -1,0 +1,1 @@
+task list generation, retrieve list of mission tasks derived from flight pattern, mission execution engine. retrieve list of mission tasks associated with flight pattern.

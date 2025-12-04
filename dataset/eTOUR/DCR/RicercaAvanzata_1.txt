@@ -1,0 +1,1 @@
+advanced search, allow agency operator to search cultural assets or rest points using advanced criteria, agency operator. activate advanced search feature, display search form with extended options, fill and submit form, process request, return matching list of cultural assets or rest points. system must display results within 15 seconds.

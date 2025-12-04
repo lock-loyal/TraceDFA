@@ -1,0 +1,1 @@
+geographic position definition, define terrestrial positions using latitude longitude and altitude values, flight route manager. positions specified with angular degrees and elevation in meters.

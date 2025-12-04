@@ -1,0 +1,1 @@
+delete banner, allow agency operator to remove existing advertisement banner, agency operator. select banner to delete, confirm deletion, system removes banner from database, notify successful deletion. banner must exist in system.

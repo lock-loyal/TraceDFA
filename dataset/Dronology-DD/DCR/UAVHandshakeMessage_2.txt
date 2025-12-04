@@ -1,0 +1,1 @@
+validate safety case during handshake, ensure uav provides valid safety case identifier during connection establishment, system. verify safety case identifier exists and is approved.

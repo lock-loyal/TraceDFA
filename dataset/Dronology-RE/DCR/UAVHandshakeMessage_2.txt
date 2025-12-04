@@ -1,0 +1,1 @@
+exchange home location, transmit uav home location as lla coordinates during handshake, uav operator. handshake message includes uav home location as lla coordinates.

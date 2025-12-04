@@ -1,0 +1,1 @@
+filter monitoring messages by uav, provides capability to filter monitoring messages by specific uav identifier, user. specify uav identifier, receive messages only for selected uav.

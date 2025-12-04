@@ -1,0 +1,1 @@
+support multiple log levels, handle log messages categorized as info, warn, error, or trace, logging system. handle messages categorized into log levels.

@@ -1,0 +1,1 @@
+validate coordinate equality, ensure coordinates with identical latitude longitude and altitude are considered equal, system validator. coordinates with identical latitude longitude and altitude values are treated as equal.

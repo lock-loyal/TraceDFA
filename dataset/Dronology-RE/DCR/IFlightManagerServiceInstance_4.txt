@@ -1,0 +1,1 @@
+flight cancellation, remove pending flight plans from uav queue, flight scheduler. scheduler cancels queued flights for specified uav.

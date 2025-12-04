@@ -1,0 +1,1 @@
+initiate landing procedure, allows user to command uav to land, user. send land command to uav, execute landing procedure.

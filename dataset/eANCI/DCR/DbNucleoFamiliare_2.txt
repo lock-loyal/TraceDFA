@@ -1,0 +1,1 @@
+delete family unit, allow employee to remove family unit records, employee. employee selects target family unit id, system verifies existence, employee confirms deletion, system removes family unit data, exit when deletion completes or invalid id invokes error case, family unit must exist and have no active linked services.

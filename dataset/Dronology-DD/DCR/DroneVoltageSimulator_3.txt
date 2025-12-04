@@ -1,0 +1,1 @@
+track battery depletion state, monitor battery state as charging, depleting, or stable, system. battery state transitions between charging, depleting, and stable.

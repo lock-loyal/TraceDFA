@@ -1,0 +1,1 @@
+localization, return tourist's current position, system, gps. system requests position data, gps calculates tourist position, system waits for data, notify successful position retrieval or undetectable position. gps must respond within 5 seconds.

@@ -1,0 +1,1 @@
+insert employee, allow administrator to register new employee into system, administrator. administrator navigates to employee creation form, enters employee details (name, surname, id), submits data, system stores new employee record, employee id must be unique.

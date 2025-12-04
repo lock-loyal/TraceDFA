@@ -1,0 +1,1 @@
+mission completion, record completion events for uav flight plans, mission controller. uav completes assigned mission plan, system generates completion notification.

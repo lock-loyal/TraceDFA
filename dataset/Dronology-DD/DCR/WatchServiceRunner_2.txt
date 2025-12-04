@@ -1,0 +1,1 @@
+filter file change events by extension, process only files with specified extensions when detecting directory changes, system. ignore nonrelevant files based on extension filters during directory monitoring.

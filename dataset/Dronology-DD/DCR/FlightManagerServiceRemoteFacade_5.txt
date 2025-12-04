@@ -1,0 +1,1 @@
+cancel pending flight plans remotely, allows remote clients to cancel queued flight plans for uavs, remote client. select uav, cancel pending flight assignments.

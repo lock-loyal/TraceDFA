@@ -1,0 +1,1 @@
+altitude compliance check, ensure uav altitude remains within safe operational limits, flight safety system. altitude must not exceed takeoff threshold during activation.

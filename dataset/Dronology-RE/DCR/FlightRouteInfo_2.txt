@@ -1,0 +1,1 @@
+categorize flight routes, organize flight routes into predefined categories for structured management, flight route manager. assign flight routes to specific categories during creation or modification.

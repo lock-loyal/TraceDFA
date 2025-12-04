@@ -1,0 +1,1 @@
+subscribe monitoring messages, allow external systems to subscribe to monitoring messages for all drones, monitoring system. external systems subscribe to receive monitoring messages for all drones.

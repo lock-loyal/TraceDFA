@@ -1,0 +1,1 @@
+singleton access control, ensure single controller instance manages all mission executions, system. system restricts mission control to singleton controller instance.

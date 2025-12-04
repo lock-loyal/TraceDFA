@@ -1,0 +1,1 @@
+register monitoring data handlers, enable registration of handlers to process queued monitoring messages, system. register handler to consume messages from monitoring queue.

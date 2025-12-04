@@ -1,0 +1,1 @@
+monitor task completion status, track progress of active tasks across uavs, system. check task completion state, trigger subsequent tasks when prerequisites met.

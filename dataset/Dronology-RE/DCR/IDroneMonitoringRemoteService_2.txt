@@ -1,0 +1,1 @@
+dynamic monitoring frequency adjustment, allow configuring the frequency of monitoring data updates per uav, monitoring operator. monitoring operator sets the update frequency for individual uavs.

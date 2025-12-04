@@ -1,0 +1,1 @@
+modify tourist data, allow agency operator to edit and save changes to tourist profile, agency operator. activate edit mode, modify form fields, confirm changes via dialog, system updates data and displays success notification, handle unsaved changes on window close. confirmation dialog prevents accidental data loss.

@@ -1,0 +1,1 @@
+rotation matrix creation, generate rotation matrices for coordinate system transformations, system core. create matrices to rotate displacement vectors into local ned frames.

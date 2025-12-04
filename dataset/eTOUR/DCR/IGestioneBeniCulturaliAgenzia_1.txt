@@ -1,0 +1,1 @@
+insert cultural asset, allow agency operator to add new cultural asset to system, agency operator. activate insertion feature, view and fill cultural asset form, submit data, validate data, store new cultural asset, notify successful insertion. invalid data prevents submission.

@@ -1,0 +1,1 @@
+monitor battery level, track and update remaining battery capacity of uav, power management system. track and update uav's remaining battery capacity.

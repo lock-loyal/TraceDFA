@@ -1,0 +1,1 @@
+display route assignment count, show current number of assigned routes in panel caption, uav operator. panel caption updates dynamically when routes are added or removed.

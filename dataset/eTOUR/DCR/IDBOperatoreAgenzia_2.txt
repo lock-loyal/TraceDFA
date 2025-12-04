@@ -1,0 +1,1 @@
+modify agency operator password, allow agency operator to update own password, agency operator. activate password change feature, enter new password, confirm change, validate current session, update password in database, notify successful change. system verifies operator identity before update.

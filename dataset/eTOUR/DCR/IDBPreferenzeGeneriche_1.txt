@@ -1,0 +1,1 @@
+manage generic preferences, allow tourist to add, edit, delete and retrieve their generic preferences, tourist. activate preferences management feature, select action (add/edit/delete/retrieve), input required data, submit request, system processes action, display confirmation or error message. system validates data integrity and handles database errors.

@@ -1,0 +1,1 @@
+initiate uav takeoff, allows user to command a uav to takeoff to a specified altitude, user. select uav, set altitude, trigger takeoff.

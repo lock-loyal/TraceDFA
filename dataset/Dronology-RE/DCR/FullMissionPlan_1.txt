@@ -1,0 +1,1 @@
+add uav to mission, enable adding multiple uavs to a mission plan with individual task assignments, mission planner. add multiple uavs to mission plan and assign individual tasks.

@@ -1,0 +1,1 @@
+view cultural asset visits, allow operator to retrieve list of visits for a cultural asset, operator. request visits list for cultural asset, system validates cultural asset id, fetch and display visit records. operation fails if cultural asset id is invalid.

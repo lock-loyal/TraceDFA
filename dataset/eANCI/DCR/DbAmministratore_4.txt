@@ -1,0 +1,1 @@
+view administrator by matriculation, allow administrator to retrieve administrator details using matricola, administrator. administrator inputs matricola, system displays full administrator profile, exit when profile displays or invalid matricola error occurs, matricola must exist in the system and follow format rules.

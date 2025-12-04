@@ -1,0 +1,1 @@
+battery drain simulation, simulate continuous battery voltage reduction during active flight operations, simulator manager. battery drain simulation runs during active flight operations.

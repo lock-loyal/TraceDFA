@@ -1,0 +1,1 @@
+manage task execution order, ensure tasks execute in predefined sequence according to mission plan, system. execute tasks in order: takeoff, route navigation, synchronization, landing.

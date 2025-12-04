@@ -1,0 +1,1 @@
+reorder pending flight plans via drag and drop, allows users to adjust the order of pending flight plans for a uav by dragging and dropping route boxes, user. drag route box, drop at desired position in pending plans list.

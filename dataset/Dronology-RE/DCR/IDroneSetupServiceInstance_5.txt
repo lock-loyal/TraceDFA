@@ -1,0 +1,1 @@
+status notifications, notify listeners about drone status changes (active/inactive/error), drone monitoring system. listeners receive status change notifications.

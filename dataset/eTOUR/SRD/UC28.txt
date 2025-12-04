@@ -1,0 +1,1 @@
+delete search tag, allow agency operator to delete selected search tags, agency operator. access delete functionality, search existing tags and display in form, select one or more tags, send deletion request, delete selected tags, notify successful deletion. server connection interruption handled.

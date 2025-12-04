@@ -1,0 +1,1 @@
+approach speed configuration, specify approach speed for each waypoint during route editing, flight route editor. set transit speed value for individual waypoints.

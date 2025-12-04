@@ -1,0 +1,1 @@
+uav identification, include uav identifier in every command for target drone recognition, command processing. commands contain uav identifier for target recognition.

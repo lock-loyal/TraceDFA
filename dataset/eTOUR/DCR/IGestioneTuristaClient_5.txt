@@ -1,0 +1,1 @@
+delete general preferences, allow tourist to remove general preferences, tourist. request preferences deletion, confirm action, system removes preferences data, notify successful deletion. deletion is irreversible.

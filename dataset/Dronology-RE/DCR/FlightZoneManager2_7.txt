@@ -1,0 +1,1 @@
+active uav limit, enforce maximum number of uavs allowed in air simultaneously via capacity checks, flight zone manager. flight zone manager restricts active uav count to predefined maximum during plan assignments.

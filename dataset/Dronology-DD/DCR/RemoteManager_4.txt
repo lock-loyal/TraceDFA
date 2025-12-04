@@ -1,0 +1,1 @@
+core service enumeration, provide clients with list of available core services, system. clients request service list, system returns predefined core service information.

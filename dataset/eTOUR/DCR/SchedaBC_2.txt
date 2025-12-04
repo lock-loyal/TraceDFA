@@ -1,0 +1,1 @@
+modify cultural asset data, allow agency operator to edit cultural asset details, agency operator. access modification functionality, system displays current data in form, edit fields and submit changes, validate updated data, confirm changes, save modifications, notify successful update. system retains original data if modification cancelled.

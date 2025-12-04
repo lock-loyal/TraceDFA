@@ -1,0 +1,1 @@
+register new tourist, allow guest user to create new tourist account, guest user. activate registration feature, display registration form, fill form and submit, validate data, confirm submission, create new tourist account, notify successful registration. invalid data must be corrected before submission.

@@ -1,0 +1,1 @@
+modify dish details, allow restaurant operator to edit existing dish information, restaurant operator. select dish for editing, system displays current data in editable form, update required fields and submit, validate modified data, update database record, notify successful modification. system ensures dish name uniqueness within same menu.

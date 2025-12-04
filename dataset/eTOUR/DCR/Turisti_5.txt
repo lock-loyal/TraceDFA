@@ -1,0 +1,1 @@
+view tourist profile, allow agency operator to display detailed tourist information, agency operator. select a tourist from the list, click view profile button, system displays full details including personal data and registration info. system presents data in a readonly format unless edit is initiated.

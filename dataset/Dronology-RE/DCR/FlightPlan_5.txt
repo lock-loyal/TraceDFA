@@ -1,0 +1,1 @@
+drone assignment, assign managed drone to flight plan when transitioning to flying status, flight plan manager. assign drone to flight plan when status changes to flying, business constraint: drone required for flying status transition.

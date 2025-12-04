@@ -1,0 +1,1 @@
+retrieve route endpoints, obtain first and last waypoint coordinates of named flight route, mission analytics. system returns coordinates for route's start and end points, route must be predefined.

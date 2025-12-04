@@ -1,0 +1,1 @@
+manage tags, allow agency operator to add or remove tags for rest point, agency operator. select rest point, choose add/remove tag action, select tag, submit change, system validates tag existence, system updates tag association, notify successful tag update. duplicate tags are not allowed.

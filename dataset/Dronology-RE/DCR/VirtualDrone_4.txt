@@ -1,0 +1,1 @@
+flight status synchronization, synchronize flight status including coordinates and battery level, flight simulator. flight status synchronized with current coordinates and battery level.

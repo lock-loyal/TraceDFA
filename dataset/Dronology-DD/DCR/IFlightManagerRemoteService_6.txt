@@ -1,0 +1,1 @@
+retrieve flight status, provides detailed flight information for a specified uav, user. select uav, request current flight status.

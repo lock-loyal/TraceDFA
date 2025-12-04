@@ -1,0 +1,1 @@
+realtime drone monitoring, periodically refresh and display drone status and position information on map, operator. timer triggers periodic refresh of drone status and position information displayed on map.

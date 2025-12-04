@@ -1,0 +1,1 @@
+route meta display, display flight route metadata including name description and waypoint count, flight route ui. selected route displays name, description, and number of waypoints.

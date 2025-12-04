@@ -1,0 +1,1 @@
+delete tourist account, allow agency operator to delete selected tourist account, agency operator. view tourists from search results, select and activate delete feature, system asks confirmation, user confirms operation, system deletes selected account, notify successful elimination. interruption of server connection etour.

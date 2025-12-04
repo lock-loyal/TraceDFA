@@ -1,0 +1,1 @@
+set takeoff altitude, enforce positive altitude values when configuring takeoff parameters, flight route manager. takeoff altitude configuration requires positive numerical values.

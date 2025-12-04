@@ -1,0 +1,1 @@
+serialize command data, convert uav command objects into jsonformatted strings for transmission, communication handler. command objects converted into json strings.

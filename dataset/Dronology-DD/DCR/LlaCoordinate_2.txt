@@ -1,0 +1,1 @@
+validate latitude longitude ranges, ensure latitude and longitude values adhere to geographic standards during coordinate creation, system. latitude must be within 90 to 90 degrees, longitude within 180 to 180 degrees.

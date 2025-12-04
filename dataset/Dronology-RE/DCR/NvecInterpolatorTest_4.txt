@@ -1,0 +1,1 @@
+incremental movement, accumulate small distance increments to approach target location accurately, simulation engine. multiple small distance movements progressively approach target location.

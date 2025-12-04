@@ -1,0 +1,1 @@
+waypoint achievement tracking, capture waypoint reached events to track uav navigation progress, monitoring system. uav reaches predefined waypoint, system records event with coordinates and timestamp.

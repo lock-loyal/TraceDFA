@@ -1,0 +1,1 @@
+display flight route waypoint details, shows waypoint parameters when hovering over route markers, user. hover over waypoint marker, display coordinates/altitude/speed info.

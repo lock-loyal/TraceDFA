@@ -1,0 +1,1 @@
+view tourist feedback, allow agency operator to view feedback provided by tourists, agency operator. select tourist profile, request feedback for cultural assets or rest points, system retrieves and displays feedback details. system displays feedback only for valid tourist accounts.

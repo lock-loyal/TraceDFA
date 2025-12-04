@@ -1,0 +1,1 @@
+battery voltage modeling, model battery voltage drain during flight operations and checkpoint tracking, simulation engine. model voltage drain during flight and track consumption at checkpoints.

@@ -1,0 +1,1 @@
+enable edit mode for route modifications, allows users to add, drag, or remove waypoints when edit mode is active, user. activate edit mode, modify waypoints via map interactions.

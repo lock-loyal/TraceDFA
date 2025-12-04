@@ -1,0 +1,1 @@
+disable controls during usercontrolled mode, grays out interaction buttons when uav enters usercontrolled flight mode, system. detect usercontrolled status, disable route/takeoff commands.

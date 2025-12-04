@@ -1,0 +1,1 @@
+service listener management, allow clients to register listeners for service status changes, monitoring component. clients register listeners to receive service status notifications.

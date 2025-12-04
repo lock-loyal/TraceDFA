@@ -1,0 +1,1 @@
+retrieve request details, allow employee to access full request information, employee. employee searches request by id, system displays complete record including requester data and attached documents, employee reviews information for processing, exit when employee closes detail view, request id must exist in system database.

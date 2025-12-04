@@ -1,0 +1,1 @@
+manage dish, allow restaurant operator to add new dish to menu, restaurant operator. activate dish management, display menu form, select add option, fill dish details, submit form, validate data, insert into database, confirm successful addition. invalid data entry triggers error notification.

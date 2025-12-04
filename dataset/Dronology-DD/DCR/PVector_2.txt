@@ -1,0 +1,1 @@
+earthcentered coordinate representation, represent positions using earthcentered earthfixed reference frame, system. xaxis points to prime meridian equator intersection, yaxis to longitude 90 equator, zaxis to north pole.

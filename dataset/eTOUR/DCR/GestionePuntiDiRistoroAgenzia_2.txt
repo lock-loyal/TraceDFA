@@ -1,0 +1,1 @@
+activate convention, allow agency operator to activate discount convention for rest point, agency operator. select rest point, choose activate convention option, input convention details, submit request, system checks existing conventions, system updates convention status, notify successful activation. rest point must not already have active convention.

@@ -1,0 +1,1 @@
+manual override, allow switching to user controlled mode from any flight state, flight state manager. user triggers manual takeover, drone transitions to user controlled mode.

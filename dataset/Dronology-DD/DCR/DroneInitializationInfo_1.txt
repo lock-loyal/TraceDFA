@@ -1,0 +1,1 @@
+initialize drones with virtual or physical mode, allows specifying a drone's mode (virtual/physical) during initialization, operator. select drone mode, set initial location, provide type during initialization.

@@ -1,0 +1,1 @@
+waypoint reordering, enable draganddrop reordering of waypoints on the map during editing, flight route editor. drag waypoints to adjust their order in the route sequence.

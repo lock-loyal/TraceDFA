@@ -1,0 +1,1 @@
+track selected uavs, display selected uavs being tracked in real time on the map with their names, active flights ui. user selects uavs to track, active flights ui displays their names and updates positions in real time.

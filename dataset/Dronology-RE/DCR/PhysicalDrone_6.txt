@@ -1,0 +1,1 @@
+ground speed adjustment, set ground speed during flight operations via dedicated command, physical drone operator. ground speed adjusted by sending speed command.

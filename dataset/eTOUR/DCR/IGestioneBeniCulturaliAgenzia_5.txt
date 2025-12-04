@@ -1,0 +1,1 @@
+add tag to cultural asset, allow agency operator to assign tag to cultural asset, agency operator. select cultural asset and tag, confirm assignment, system links tag to cultural asset, notify successful tag addition. system prevents duplicate tag assignment.

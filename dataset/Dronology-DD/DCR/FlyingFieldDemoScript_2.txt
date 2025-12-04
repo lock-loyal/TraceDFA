@@ -1,0 +1,1 @@
+assign flight routes to drones during demo setup, enables system to assign predefined or random flight routes to initialized drones, system. retrieve available flight routes, select route, assign to drone via flight manager.

@@ -1,0 +1,1 @@
+retrieve uav status, allows system to access current status of uav, system. access uav status including battery level, velocity, and coordinates.

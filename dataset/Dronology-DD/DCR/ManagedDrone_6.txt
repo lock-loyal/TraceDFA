@@ -1,0 +1,1 @@
+execute waypoint navigation, navigate drone through assigned flight plan waypoints, system. move drone to next waypoint, notify upon reaching waypoint.

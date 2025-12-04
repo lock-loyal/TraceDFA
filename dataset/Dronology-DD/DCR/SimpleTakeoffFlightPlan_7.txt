@@ -1,0 +1,1 @@
+check flight plan completion status, determine if flight plan is completed based on waypoint reached or status, system. completion is true if status is completed or waypoint is reached.

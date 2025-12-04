@@ -1,0 +1,1 @@
+command retransmission, enable resending commands through dedicated resend icon, flight command interface. user clicks resend icon, system resends last command.

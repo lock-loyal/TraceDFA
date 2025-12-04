@@ -1,0 +1,1 @@
+filter monitoring messages by artifact, allows clients to receive monitoring messages only for specified drone components, operator. register handler with artifact identifier, receive filtered messages.

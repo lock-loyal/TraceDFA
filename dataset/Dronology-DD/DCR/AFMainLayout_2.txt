@@ -1,0 +1,1 @@
+manage active flight tracking interface, provides a user interface for tracking active flights including map and control components, user. display map component alongside flight control panels.

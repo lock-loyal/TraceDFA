@@ -1,0 +1,1 @@
+search cultural asset, allow user to search cultural assets by keyword, tags, and location radius, user. activate search functionality, enter keyword, select tags, set location and radius, submit criteria, system returns matching cultural assets sorted by relevance. results are displayed in paginated format.

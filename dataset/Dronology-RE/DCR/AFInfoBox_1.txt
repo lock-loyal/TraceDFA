@@ -1,0 +1,1 @@
+display uav status, present realtime status information including battery life and location coordinates, flight monitoring ui. present battery life percentage, latitude, longitude, and altitude.

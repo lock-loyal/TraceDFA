@@ -1,0 +1,1 @@
+verify plan completion, check flight plan completion based on waypoint reached or status, flight monitoring system. plan marked completed when waypoint reached or status set.

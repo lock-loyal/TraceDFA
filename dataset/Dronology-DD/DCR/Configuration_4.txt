@@ -1,0 +1,1 @@
+load default map configuration on startup, initialize map view with predefined center coordinates and zoom level from configuration, system. read configuration file during startup, apply map center and zoom settings.

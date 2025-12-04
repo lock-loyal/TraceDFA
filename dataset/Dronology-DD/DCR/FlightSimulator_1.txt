@@ -1,0 +1,1 @@
+simulate stepbystep uav movement toward waypoints, calculates uav position incrementally based on current and target coordinates, system. compute movement steps using trigonometric functions, update current position after each step.

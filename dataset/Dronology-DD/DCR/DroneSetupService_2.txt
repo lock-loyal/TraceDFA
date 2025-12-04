@@ -1,0 +1,1 @@
+track active uavs, maintain and provide list of currently active uavs, system. update active uav list when initializing or deactivating, allow retrieval of active uav proxies.

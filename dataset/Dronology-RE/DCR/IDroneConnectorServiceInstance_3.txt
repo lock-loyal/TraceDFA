@@ -1,0 +1,1 @@
+process incoming connections, handle connection initiation requests from ground station interfaces, ground station connector manager. ground station initiates connection, system processes handshake and authentication.

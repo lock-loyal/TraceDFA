@@ -1,0 +1,1 @@
+monitor battery status notifications, track and manage batteryrelated notifications for drones, system. monitor battery status, generate notifications when thresholds are reached.

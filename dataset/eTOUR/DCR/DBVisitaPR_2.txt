@@ -1,0 +1,1 @@
+modify visit, allow tourist to edit recorded visit details, tourist. access visit modification feature, load existing visit data, edit comment or rating, submit changes, validate updates, update visit record and adjust rest point rating, notify successful modification. system ensures visit data belongs to user before allowing edit.

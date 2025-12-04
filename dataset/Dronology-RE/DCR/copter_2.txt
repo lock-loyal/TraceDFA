@@ -1,0 +1,1 @@
+command handling, process incoming drone commands such as set mode takeoff and goto location, drone operator. handle commands only when drone is connected and in responsive state.

@@ -1,0 +1,1 @@
+battery level monitoring, continuously monitor and report current battery level of uav, monitoring system. monitoring system receives battery level updates during flight.

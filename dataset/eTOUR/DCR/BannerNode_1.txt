@@ -1,0 +1,1 @@
+manage banner, allow operator to handle banner information within a tree structure, operator. create banner node with image and id, retrieve parent node, access banner image and id, update banner image with valid input, prevent invalid image assignment. system validates data integrity during operations.

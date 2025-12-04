@@ -1,0 +1,1 @@
+takeoff procedure, execute takeoff to specified altitude after arming and setting guided mode, drone operator. takeoff requires vehicle to be armable and in guided mode.

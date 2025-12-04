@@ -1,0 +1,1 @@
+geographic position equality check, ensure coordinate equality based on exact latitude/longitude/altitude matches, system. compare all three components for coordinate equality.

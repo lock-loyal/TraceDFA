@@ -1,0 +1,1 @@
+manage hierarchical artifact identifiers, organize artifact identifiers in a tree structure for monitoring, system. create tree structure with root node, add identifiers as nodes.

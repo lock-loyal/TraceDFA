@@ -1,0 +1,1 @@
+mission log categorization, categorize mission related logs using mission info and mission error levels, mission operator. mission related events logged with mission info or mission error levels.

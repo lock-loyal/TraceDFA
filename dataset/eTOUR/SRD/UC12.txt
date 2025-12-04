@@ -1,0 +1,1 @@
+view tourist record, view details of selected tourist account, agency operator. view tourists from search results list, select and activate display function, system loads data for selected tourist account, system displays selected tourist record

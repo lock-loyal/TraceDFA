@@ -1,0 +1,1 @@
+monitor drone status, notify listeners when drone status changes occur, drone monitoring system. notify registered listeners upon drone status changes.

@@ -1,0 +1,1 @@
+initialize physical drone, create and configure physical drone instances with specified id and coordinates, system. parse drone id into components, validate format, create physical drone with command handler, set initial coordinates. drone id must follow droneid:groundstationid format.

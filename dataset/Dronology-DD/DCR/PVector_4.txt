@@ -1,0 +1,1 @@
+geodetic position accuracy, ensure precise coordinate conversions through validated mathematical formulas, system. coordinate conversions use equations from published geodetic research papers.

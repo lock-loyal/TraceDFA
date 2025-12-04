@@ -1,0 +1,1 @@
+assign flight route, assign flight route to specific uav by associating plan with uav identifier, flight operator. associate flight plan with specific uav identifier.

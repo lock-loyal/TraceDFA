@@ -1,0 +1,1 @@
+define mission tasks with uav assignment, allows creating mission tasks assigned to specific uavs with unique names, system. create mission task with uav id and task name, assign to uav.

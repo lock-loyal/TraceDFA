@@ -1,0 +1,1 @@
+detect and display collision alerts, enables monitoring system to detect and show collision alerts when potential collisions occur, system. detect collision events, trigger alerts in monitoring dialog.

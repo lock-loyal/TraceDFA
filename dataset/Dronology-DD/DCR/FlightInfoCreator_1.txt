@@ -1,0 +1,1 @@
+retrieve flight information for a uav, allows users to view current, pending, and completed flight plans for a selected uav, user. select uav, retrieve and display current, pending, and completed flight plans.

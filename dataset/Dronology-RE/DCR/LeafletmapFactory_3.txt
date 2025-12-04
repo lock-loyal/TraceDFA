@@ -1,0 +1,1 @@
+overlay layer support, enable display of additional map layers as overlays on top of base maps, mission monitor. users can activate overlay layers that appear above base map layers.

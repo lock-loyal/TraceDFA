@@ -1,0 +1,1 @@
+display waypoint sequence numbers, shows waypoint order as sequential numbers starting from 1, system. automatically number waypoints based on position in route.

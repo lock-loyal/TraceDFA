@@ -1,0 +1,1 @@
+cancel pending flights, enable removal of scheduled flight plans from uav mission queues, flight supervisor. delete queued flight plans before execution.

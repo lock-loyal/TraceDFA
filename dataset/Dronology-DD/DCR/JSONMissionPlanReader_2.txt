@@ -1,0 +1,1 @@
+coordinate multiple uavs in mission plan, enables defining coordinated missions with multiple uavs through json configuration, mission planner. specify multiple uavs with associated tasks in json mission plan.

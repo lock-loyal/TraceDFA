@@ -1,0 +1,1 @@
+manage flight plan waypoints, define and retrieve the sequence of waypoints for the flight path, system. flight plan includes predefined waypoints for navigation.

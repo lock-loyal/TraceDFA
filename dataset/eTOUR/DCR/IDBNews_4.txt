@@ -1,0 +1,1 @@
+view active news, allow user to view list of currently active news items, user. activate news browsing feature, system retrieves active news from database, display news list to user. system ensures only active news are displayed.

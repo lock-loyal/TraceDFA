@@ -1,0 +1,1 @@
+view rest point tags, allow user to retrieve tags associated with a rest point, user. select rest point, system fetches associated tags, display tags as clickable keywords. tags must be retrieved within 3 seconds.

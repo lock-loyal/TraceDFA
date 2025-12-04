@@ -1,0 +1,1 @@
+assign flight plan to uav, associate a flight plan with a specific uav using its drone id, user. select uav by drone id, assign flight plan.

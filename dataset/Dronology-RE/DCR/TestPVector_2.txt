@@ -1,0 +1,1 @@
+verify coordinate equality, ensure coordinate objects with identical values are recognized as equal, simulator. coordinate objects with same latitude longitude altitude considered equal.

@@ -1,0 +1,1 @@
+flight state transitions, manage transitions between flight states including taking off flying landing and on ground, drone operator. manage transitions between flight states: taking off, flying, landing, on ground.

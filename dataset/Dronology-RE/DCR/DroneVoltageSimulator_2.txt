@@ -1,0 +1,1 @@
+battery recharge, reset battery voltage to full capacity when recharging, drone simulator. recharging resets battery voltage to 15.0 volts.

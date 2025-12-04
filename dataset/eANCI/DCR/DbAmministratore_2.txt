@@ -1,0 +1,1 @@
+remove administrator, allow administrator to delete administrator records, administrator. administrator selects administrator to delete, system verifies no active references, removes administrator from database, exit conditions include successful deletion or error if administrator has linked records, administrator must exist in the system and have no associated active data.

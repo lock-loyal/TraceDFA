@@ -1,0 +1,1 @@
+task sequence activation, activate next task in sequence after completing current task and synchronization checks, individual uav mission controller. activate next task after completing current task and synchronization checks.

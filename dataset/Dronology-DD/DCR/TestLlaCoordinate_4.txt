@@ -1,0 +1,1 @@
+validate coordinate conversions to nvector, ensures correct transformation between lla coordinates and nvector representations, system. convert lla coordinates to equivalent nvector values for internal calculations.

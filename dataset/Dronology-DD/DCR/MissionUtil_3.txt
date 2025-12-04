@@ -1,0 +1,1 @@
+retrieve final waypoint of mission route, obtain coordinates of last waypoint in specified route for mission planning, system. identify route's last waypoint, return coordinates. route must exist.

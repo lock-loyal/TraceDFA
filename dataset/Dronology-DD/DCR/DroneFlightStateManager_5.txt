@@ -1,0 +1,1 @@
+automatic transition after mission completion, set drone to in_air state when flight plan completes, system. flight plan completion triggers transition to in_air state.

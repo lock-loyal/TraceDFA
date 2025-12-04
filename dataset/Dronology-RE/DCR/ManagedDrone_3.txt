@@ -1,0 +1,1 @@
+flight plan assignment, assign flight plans to uavs and unassign upon completion or interruption, flight director. assign flight plans to uavs, unassign upon completion or interruption.

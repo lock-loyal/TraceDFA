@@ -1,0 +1,1 @@
+map synchronization, update map markers when modifying waypoint coordinates in table, flight route manager. coordinate changes update corresponding map markers.

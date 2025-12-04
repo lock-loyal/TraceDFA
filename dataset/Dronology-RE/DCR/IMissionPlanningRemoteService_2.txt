@@ -1,0 +1,1 @@
+cancel active mission, abort currently executing mission via remote command, mission planner. user cancels active mission.

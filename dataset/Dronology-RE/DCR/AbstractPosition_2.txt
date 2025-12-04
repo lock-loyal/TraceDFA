@@ -1,0 +1,1 @@
+distance calculation, compute direct and travel distances between two positions, system core. calculate straightline and realistic travel distances for accurate navigation planning.

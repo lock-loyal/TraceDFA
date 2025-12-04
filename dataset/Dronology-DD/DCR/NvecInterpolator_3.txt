@@ -1,0 +1,1 @@
+utilize bisection method for position approximation, apply bisection method to determine accurate intermediate uav positions along flight path, system. calculate midpoint between current and target, adjust bounds based on distance comparison.

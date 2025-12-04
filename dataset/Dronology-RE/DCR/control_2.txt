@@ -1,0 +1,1 @@
+process dronology commands, handle incoming dronology commands by dispatching them to appropriate uavs, control station. dispatch received commands to intended uavs based on target vehicle id.

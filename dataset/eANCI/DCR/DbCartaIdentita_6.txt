@@ -1,0 +1,1 @@
+validate identity card for expatriation, allow employee to toggle expatriation validity status, employee. employee selects card by number, system displays current expatriation status, employee updates validity flag, system records change for border control reference.

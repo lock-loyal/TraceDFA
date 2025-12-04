@@ -1,0 +1,1 @@
+dynamic update of followed uavs, update displayed uav list when followed uavs change during active flights, system. detect changes in followed uavs, refresh ui list.

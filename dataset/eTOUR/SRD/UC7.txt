@@ -1,0 +1,1 @@
+activate convention, allow rest point to activate convention, agency operator. enable activation function, system loads convention data request from rest point and displays form, user checks agreement data and decides activation, system asks confirmation, user confirms operation, process request, notify successful activation, connection interruption to etour server.

@@ -1,0 +1,1 @@
+maintain flight state during operations, preserve current flight mode until valid transition occurs, system. retain existing flight mode when invalid transition attempted.

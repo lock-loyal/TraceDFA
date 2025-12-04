@@ -1,0 +1,1 @@
+create takeoff flight plan, create flight plan for takeoff operation with specified altitude, flight plan manager. flight plan created with specified altitude, altitude not exceeding maximum allowed value.

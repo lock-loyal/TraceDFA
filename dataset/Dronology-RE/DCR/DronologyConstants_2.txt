@@ -1,0 +1,1 @@
+standardize simulation scenario storage, use .sim file extension for storing simulation scenario configurations, simulator manager. simulation scenarios saved with .sim extension.

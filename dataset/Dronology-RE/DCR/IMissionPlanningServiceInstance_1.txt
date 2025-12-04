@@ -1,0 +1,1 @@
+execute mission plan, initiate execution of a predefined mission plan containing multiple coordinated uav operations, mission planner. user triggers execution of a predefined mission plan. mission plan must exist and be valid.

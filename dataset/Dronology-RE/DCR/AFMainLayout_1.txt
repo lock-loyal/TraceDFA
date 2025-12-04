@@ -1,0 +1,1 @@
+map view selection, allow users to switch between map viewing modes, active flights ui. user selects view mode (follow or static) through control buttons.

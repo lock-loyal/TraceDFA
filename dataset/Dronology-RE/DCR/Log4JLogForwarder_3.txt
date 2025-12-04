@@ -1,0 +1,1 @@
+support multiple log levels, provide logging capabilities for different severity levels including info warn and error, logging system. logging supports severity levels info warn error.

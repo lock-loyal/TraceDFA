@@ -1,0 +1,1 @@
+service error handling, handle errors during service information retrieval, system. throw exception when service info retrieval fails, log error details.

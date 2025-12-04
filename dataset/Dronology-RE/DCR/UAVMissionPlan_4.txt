@@ -1,0 +1,1 @@
+waypoint retrieval, retrieve first waypoint of assigned flight route for mission initialization, individual uav mission controller. retrieve first waypoint of assigned route during mission initialization.

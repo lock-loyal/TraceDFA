@@ -1,0 +1,1 @@
+register administrator access, allow system to initialize administrator credentials, administrator. system administrator accesses privileged registration module, inputs login, password, and assigns type 'amministratore', system encrypts and stores credentials, requires unique login matching [azaz09._] pattern under 30 characters.

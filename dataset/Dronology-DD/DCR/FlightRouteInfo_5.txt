@@ -1,0 +1,1 @@
+manage waypoint sequence, add or remove waypoints in flight route configuration, user. select route, modify waypoint sequence through add/remove operations.

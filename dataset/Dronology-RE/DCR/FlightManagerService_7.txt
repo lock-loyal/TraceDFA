@@ -1,0 +1,1 @@
+retrieve flight status, provide realtime access to current flight parameters and uav state information, monitoring operator. view altitude, position and operational status of active flights.

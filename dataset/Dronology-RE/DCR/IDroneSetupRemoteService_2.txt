@@ -1,0 +1,1 @@
+active uav monitoring, retrieve list of active uavs for status tracking, drone operator. retrieve list of active uavs.

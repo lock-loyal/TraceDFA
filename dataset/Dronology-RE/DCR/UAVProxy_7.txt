@@ -1,0 +1,1 @@
+maintain uav info, store and access additional metadata about uav through keyvalue pairs, asset management. store and access uav metadata via keyvalue pairs.

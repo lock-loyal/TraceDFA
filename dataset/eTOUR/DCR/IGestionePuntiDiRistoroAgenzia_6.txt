@@ -1,0 +1,1 @@
+assign tag, allow agency operator to associate tag with rest point, agency operator. select rest point, choose tag from list, confirm association, system links tag to rest point. system prevents duplicate tag assignments.

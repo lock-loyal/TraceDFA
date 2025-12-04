@@ -1,0 +1,1 @@
+toggle between map and satellite tile layers, allows users to switch base map layers for different visualization modes, user. select layer option, update map display with chosen tiles.

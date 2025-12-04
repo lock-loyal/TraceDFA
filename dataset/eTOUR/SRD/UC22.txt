@@ -1,0 +1,1 @@
+delete news, allow agency operator to delete selected news, agency operator. activate news deletion function, view all news in form, select news from list, submit form, system asks confirmation, user confirms deletion, system deletes selected news, notify successful deletion. requirements

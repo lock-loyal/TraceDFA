@@ -1,0 +1,1 @@
+timestamp drone commands, record time when each command is created, system. each command includes timestamp of creation.

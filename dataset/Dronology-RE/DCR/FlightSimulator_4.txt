@@ -1,0 +1,1 @@
+movement direction calculation, determine movement direction using trigonometric angle based on current and target positions, simulation engine. movement direction determined using trigonometric angle.

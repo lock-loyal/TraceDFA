@@ -1,0 +1,1 @@
+hardware logging, log hardwarespecific trace messages and status updates, hardware logger. record hardwarerelated trace information and status changes.

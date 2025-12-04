@@ -1,0 +1,1 @@
+track uav realtime status, monitor and update uav coordinates, velocity, and battery level during flight, system. continuously receive status messages, update uav properties accordingly.

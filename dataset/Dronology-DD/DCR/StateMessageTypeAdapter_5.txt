@@ -1,0 +1,1 @@
+record uav movement parameters, captures groundspeed measurement from state messages, system. extract groundspeed value from uav state messages.

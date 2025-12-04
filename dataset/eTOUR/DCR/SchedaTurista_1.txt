@@ -1,0 +1,1 @@
+view tourist profile, allow agency operator to view tourist account details, agency operator. access tourist profile functionality, system loads data from bean, display form with readonly fields.

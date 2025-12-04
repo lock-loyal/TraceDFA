@@ -1,0 +1,1 @@
+transmit uav commands, send commands to uavs through connected ground stations, uav operator. operator issues command, system queues and transmits via ground station.

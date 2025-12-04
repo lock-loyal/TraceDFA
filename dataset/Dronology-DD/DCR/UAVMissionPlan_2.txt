@@ -1,0 +1,1 @@
+synchronize uavs at designated points, enforce uavs to wait until all reach synchronization point before proceeding, system. uav arrives at synchronization point, wait until all others arrive, release when all synched.

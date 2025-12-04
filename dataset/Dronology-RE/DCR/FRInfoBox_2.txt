@@ -1,0 +1,1 @@
+confirm route deletion, prompt user confirmation before deleting selected flight route, flight route editor. user clicks delete button, system shows confirmation dialog.

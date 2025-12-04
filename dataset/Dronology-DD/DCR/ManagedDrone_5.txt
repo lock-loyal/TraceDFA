@@ -1,0 +1,1 @@
+manage flight plan assignments, assign and unassign flight plans to drones, system. assign flight plan to drone, unassign upon completion or command.

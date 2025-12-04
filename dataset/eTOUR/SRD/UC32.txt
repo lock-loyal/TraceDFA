@@ -1,0 +1,1 @@
+error modify password, notify user of incorrect password confirmation, user. system displays error message, user confirms notification, system redirects to password change interface, system returns control to user.

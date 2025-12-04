@@ -1,0 +1,1 @@
+update drone position based on flight path, adjust drone's current position towards target coordinates during simulation, system. calculate movement step, update current position iteratively.

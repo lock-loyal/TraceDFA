@@ -1,0 +1,1 @@
+edit waypoint details, allows users to edit waypoint latitude, longitude, altitude, and transit speed with validation, user. select waypoint, modify values within defined ranges, validate inputs. latitude between 90 and 90, longitude between 180 and 180, altitude between 0100 meters, transit speed greater than zero.

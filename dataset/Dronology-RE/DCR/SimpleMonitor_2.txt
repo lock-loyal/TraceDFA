@@ -1,0 +1,1 @@
+collision event alerts, subscribe to and display collision detection events, monitoring operator. monitoring operator subscribes to collision events for realtime alerts.

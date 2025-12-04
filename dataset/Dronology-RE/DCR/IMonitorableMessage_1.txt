@@ -1,0 +1,1 @@
+monitor uav state, capture uav state changes through monitoring messages containing uavid data timestamp and type, monitoring system. uav state changes generate messages with uavid data timestamp and type.

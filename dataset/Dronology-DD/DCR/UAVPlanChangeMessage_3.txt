@@ -1,0 +1,1 @@
+timestamp plan modification events, record precise timestamps when flight plan changes occur, system. generate precise timestamp at message creation.

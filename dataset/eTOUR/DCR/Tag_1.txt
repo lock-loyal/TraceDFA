@@ -1,0 +1,1 @@
+manage tags, allow agency operator to maintain tag list for cultural assets and rest points, agency operator. access tag management interface, view existing tags in table, select tag for edit or delete, confirm action, perform edit or remove operation, system updates tag list. unauthorized deletion attempts are blocked by system.

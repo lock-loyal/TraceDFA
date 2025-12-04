@@ -1,0 +1,1 @@
+serialization support, serialize coordinate data with predefined field names for external systems, data exchange layer. coordinate components serialized as x(longitude) y(latitude) z(altitude).

@@ -1,0 +1,1 @@
+resend uav commands, enables resending commands to specific uav identified by uav_id, operator. select uav by id, resend latest command to address communication failures.

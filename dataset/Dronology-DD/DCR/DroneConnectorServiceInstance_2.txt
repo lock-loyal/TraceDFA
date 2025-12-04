@@ -1,0 +1,1 @@
+enforce maximum concurrent ground station connections, restrict number of simultaneous ground station connections to predefined limit, system. new connection requests exceeding limit are rejected.

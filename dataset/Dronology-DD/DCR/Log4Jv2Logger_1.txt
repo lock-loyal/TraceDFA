@@ -1,0 +1,1 @@
+mission execution logging, log missionrelated info and errors during mission operations, system. capture mission info and errors, log under mission category.

@@ -1,0 +1,1 @@
+upload file item, transfer file items from client to server for storage, file manager. client transfers file items to server for storage.

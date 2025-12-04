@@ -1,0 +1,1 @@
+add tag to cultural asset, allow agency operator to associate tag with cultural asset, agency operator. select cultural asset, choose tag from available list, confirm association, system verifies tag doesn't already exist, add new tag relationship, notify successful tag addition. system prevents duplicate tag associations.

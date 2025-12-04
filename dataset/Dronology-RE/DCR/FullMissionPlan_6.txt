@@ -1,0 +1,1 @@
+sequential task activation, activate next task for each uav only after completing current task, mission scheduler. next task activates only after current task completion.

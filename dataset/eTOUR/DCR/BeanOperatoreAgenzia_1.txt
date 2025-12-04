@@ -1,0 +1,1 @@
+agency operator account management, allow system to store and retrieve agency operator account details, system. create account with id, username, name, surname and password, retrieve account data, display account information, update account details, ensure data consistency across operations. invalid credentials prevent login access.

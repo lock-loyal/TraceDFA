@@ -1,0 +1,1 @@
+manage tourist accounts, allow agency operator to manage registered tourists, agency operator. access tourist management interface, view list of registered tourists, activate or deactivate selected account, confirm action, update account status. system validates account existence before modification.

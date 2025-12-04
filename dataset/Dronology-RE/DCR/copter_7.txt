@@ -1,0 +1,1 @@
+simulation management, launch and manage softwareintheloop instances for testing, simulation operator. specify instance port home location and simulation speed.

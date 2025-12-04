@@ -1,0 +1,1 @@
+track uav operational status, deserializes uav status and mode from state messages, system. extract status and mode fields from uav state messages.

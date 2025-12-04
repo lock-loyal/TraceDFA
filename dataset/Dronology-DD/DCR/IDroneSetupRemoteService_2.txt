@@ -1,0 +1,1 @@
+retrieve active drones, allows monitoring of currently active drones, user. request list of active drones, display retrieved information.

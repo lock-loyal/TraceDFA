@@ -1,0 +1,1 @@
+log message errors, capture and log errors during message parsing or processing failures, system monitor. invalid message format detected, log error details with severity level.

@@ -1,0 +1,1 @@
+view cultural asset details, allow user to view information about a cultural asset, user. select cultural asset from list, system displays detailed information including name, location, description, opening hours, ticket cost, and average rating. data displayed must be accurate and up to date.

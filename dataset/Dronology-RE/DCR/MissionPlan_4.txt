@@ -1,0 +1,1 @@
+deprecated mission planning, provide legacy mission planning capability using route set collections until replacement implementation, backward compatibility layer. legacy system allows mission planning via route sets.

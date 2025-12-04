@@ -1,0 +1,1 @@
+flight monitoring, retrieve detailed flight information including status and progress for specific uav, monitoring system. system provides realtime flight status updates.

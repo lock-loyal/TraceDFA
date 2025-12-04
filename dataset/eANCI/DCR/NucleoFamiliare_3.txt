@@ -1,0 +1,1 @@
+view family composition, allow employee to view family unit member details, employee. employee searches for family unit by id, system displays head of family and number of members, employee can request detailed member list, system shows complete family composition, family unit must be registered in system.

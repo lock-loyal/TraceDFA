@@ -1,0 +1,1 @@
+expand flight patterns, expand flight patterns into executable task sequences including coordination points and waypoints, mission planner. predefined flight patterns expanded into sequences of tasks.

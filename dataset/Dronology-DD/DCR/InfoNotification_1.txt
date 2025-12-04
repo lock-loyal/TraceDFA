@@ -1,0 +1,1 @@
+generate system notifications with severity levels, allows system to generate notifications categorized by severity (warning, info, error), system. categorize notifications by severity level (warning, info, error).

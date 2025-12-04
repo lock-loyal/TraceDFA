@@ -1,0 +1,1 @@
+dispatch monitoring messages, forward monitoring messages received from uavs to monitoring system, system. receive monitoring message, post to monitoring manager.

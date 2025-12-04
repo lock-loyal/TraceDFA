@@ -1,0 +1,1 @@
+display flight route details, allows users to view detailed information about selected flight routes including creation date and total length, user. select flight route, display name, creation date, last modified date, and route length.

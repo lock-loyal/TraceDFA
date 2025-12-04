@@ -1,0 +1,1 @@
+update family head, allow employee to modify family unit leadership, employee. employee accesses family unit management, selects new head member id, system validates new head's citizenship status, updates database records, exit conditions include successful update or error for invalid member id.

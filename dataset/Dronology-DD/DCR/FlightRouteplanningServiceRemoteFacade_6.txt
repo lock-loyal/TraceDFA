@@ -1,0 +1,1 @@
+notify on route changes, alert listeners when flight route data is modified, system. detect change in route data, trigger notifications to subscribed listeners.

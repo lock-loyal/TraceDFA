@@ -1,0 +1,1 @@
+modify visit, allow tourist to edit recorded visit details, tourist. access visit entry, edit visit data, submit changes, system validates and updates data, notify successful modification. only visits within 24 hours editable.

@@ -1,0 +1,1 @@
+handle uav command transmission, transmit drone commands as json strings over socket connection, system. convert commands to json format, write to output stream.

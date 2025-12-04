@@ -1,0 +1,1 @@
+track completed flight plans, maintain history of completed flight plans per uav, system. store completed plans in uavspecific history after execution.

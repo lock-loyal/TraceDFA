@@ -1,0 +1,1 @@
+remote service management, manage communication between server ui and services, system. handle remote operations for service interactions between server ui and services.

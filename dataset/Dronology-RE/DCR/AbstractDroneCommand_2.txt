@@ -1,0 +1,1 @@
+unique command identifier, generate unique identifier for each command sent to a drone, command processing. each command includes unique identifier.

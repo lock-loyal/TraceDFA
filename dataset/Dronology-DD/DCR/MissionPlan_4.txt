@@ -1,0 +1,1 @@
+obsolete mission plan implementation, deprecated mission plan class indicates phasedout functionality, system. mark legacy mission plan implementation as deprecated.

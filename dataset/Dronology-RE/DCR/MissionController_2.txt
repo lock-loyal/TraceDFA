@@ -1,0 +1,1 @@
+single mission enforcement, prevent concurrent mission executions by allowing only one active mission, mission controller. only one mission can be active at any time.

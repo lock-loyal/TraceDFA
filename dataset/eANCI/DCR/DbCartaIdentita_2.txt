@@ -1,0 +1,1 @@
+update identity card address, allow employee to modify residence address on identity card, employee. employee selects identity card by number, system displays current address details, employee enters new street and civic number, system updates record, employee must ensure citizen exists and address data follows municipal format.

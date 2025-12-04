@@ -1,0 +1,1 @@
+unregister command handler, remove a registered command handler by identifier, integration manager. integration manager removes command handler by identifier when no longer needed.

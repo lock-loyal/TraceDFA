@@ -1,0 +1,1 @@
+retrieve files as byte arrays, allows clients to request files by id and receive content as byte arrays, system. validate file existence, read content, return as byte array, throw error if missing.

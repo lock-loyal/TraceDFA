@@ -1,0 +1,1 @@
+log message formatting, format error and fatal log messages with separator suffix for visual distinction, system administrator. error and fatal messages appended with separator line for highlighting.

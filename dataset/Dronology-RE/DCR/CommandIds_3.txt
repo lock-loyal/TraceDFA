@@ -1,0 +1,1 @@
+velocity control, provide capability to set uav velocity via velocity commands, uav operator. user sends set velocity command to adjust uav speed.

@@ -1,0 +1,1 @@
+monitor uav events, transform uav state and monitoring messages into transmittable events, monitoring system. uav state and monitoring messages transformed into events and transmitted.

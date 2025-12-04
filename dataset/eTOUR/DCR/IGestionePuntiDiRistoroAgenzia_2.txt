@@ -1,0 +1,1 @@
+delete rest point, allow agency operator to remove existing rest point, agency operator. select rest point, confirm deletion, system removes selected rest point. system prevents deletion if rest point has active associations.

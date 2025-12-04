@@ -1,0 +1,1 @@
+expand flight pattern into executable tasks, translate predefined flight patterns into concrete mission tasks during planning phase, system. process patterns like synchronized takeoff/landing, generate corresponding waypoint and coordination tasks.

@@ -1,0 +1,1 @@
+register monitoring message handlers, allows clients to register custom handlers for receiving drone monitoring messages, system. client registers handler, system sends monitoring messages to handler upon receiving data.

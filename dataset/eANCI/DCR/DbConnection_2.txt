@@ -1,0 +1,1 @@
+handle connection errors, manage database connection failures during pool creation, administrator. system attempts to create connection pool, detects invalid properties or driver issues, throws configuration error, administrator must correct database properties, exit when pool creation fails or succeeds after correction, requires valid database configuration parameters.

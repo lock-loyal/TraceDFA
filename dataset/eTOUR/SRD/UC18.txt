@@ -1,0 +1,1 @@
+check banner count, verify rest point banner count against maximum allowed limit, agency operator. load convention data for rest point, verify banner count is below maximum allowed, if limit reached end operation and display notification, confirm notification reading, resume prior state, system resumes interaction upon interruption.

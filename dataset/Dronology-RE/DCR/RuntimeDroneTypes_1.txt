@@ -1,0 +1,1 @@
+set simulation environment, configure the system to operate in simulation mode with virtual drones, system administrator. system administrator configures system to operate in simulation mode with virtual drones. system can only be set to simulation mode once.

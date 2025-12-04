@@ -1,0 +1,1 @@
+checkpoint verification, verify if drone has reached a designated checkpoint during flight, movement simulator. check if drone has reached a designated checkpoint.

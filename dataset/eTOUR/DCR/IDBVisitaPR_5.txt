@@ -1,0 +1,1 @@
+check individual visit, allow tourist to view specific visit details, tourist. request visit information, system fetches and displays visit data. visit must exist in database.

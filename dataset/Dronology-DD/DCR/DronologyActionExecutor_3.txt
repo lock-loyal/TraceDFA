@@ -1,0 +1,1 @@
+resend command to uav, allows user to resend latest command to uav through the ui, user. trigger resend command via ui, forward to uav.

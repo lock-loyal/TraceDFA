@@ -1,0 +1,1 @@
+maintain connection, periodically send keep alive signals to maintain active connection with remote systems, connection manager. connection manager sends keep alive signals every 30 seconds.

@@ -1,0 +1,1 @@
+dish record, manage dish information, system. store dish details including name, price, and associated menu id, support data retrieval and updates. data integrity maintained through validation rules.

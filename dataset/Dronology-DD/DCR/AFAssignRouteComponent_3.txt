@@ -1,0 +1,1 @@
+manage assigned route queue, display and maintain ordered list of pending routes for selected uav, user. show number of assigned routes, allow sequential removal through selection and delete action.

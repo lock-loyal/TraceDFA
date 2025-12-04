@@ -1,0 +1,1 @@
+register command handler, register command handlers for drone operations with unique identifiers, integration manager. integration manager registers command handlers with unique identifiers to prevent duplicates.

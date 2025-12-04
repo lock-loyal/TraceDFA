@@ -1,0 +1,1 @@
+register vehicle, enable registration of new vehicles by specifying parameters including vehicle id and rtk capability, control station. register new vehicles by specifying parameters such as vehicle id and rtk capability.

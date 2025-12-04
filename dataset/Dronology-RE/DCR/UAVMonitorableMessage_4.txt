@@ -1,0 +1,1 @@
+uav state transition, track changes in uav operational states, monitoring system. uav state changes, system records transition with old and new states.

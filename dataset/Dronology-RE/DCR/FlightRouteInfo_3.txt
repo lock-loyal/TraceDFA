@@ -1,0 +1,1 @@
+track route metadata, automatically record creation/modification timestamps and calculate total route distance, system. system captures timestamps and computes route length from waypoint coordinates.

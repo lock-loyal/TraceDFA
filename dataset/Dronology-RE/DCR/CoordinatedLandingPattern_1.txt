@@ -1,0 +1,1 @@
+coordinated landing, execute landing pattern with three waypoints and three synchronization points, mission planner. ascend to coordination altitude, reach target longitude and latitude at altitude, land at target location.

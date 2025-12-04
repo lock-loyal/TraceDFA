@@ -1,0 +1,1 @@
+toggle between map and table views, allow users to switch between graphical map and tabular route representations, user. enable checkbox to display table view or hide it.

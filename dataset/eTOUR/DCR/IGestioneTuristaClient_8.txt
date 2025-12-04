@@ -1,0 +1,1 @@
+delete search preference, allow tourist to remove specific search preference, tourist. select preference to delete, confirm action, system removes preference, notify successful deletion. deletion applies only to selected preference.

@@ -1,0 +1,1 @@
+unrecognized mode handling, log fatal errors when encountering unsupported flight mode indicators, system monitor. unsupported flight mode indicators trigger fatal error logging.

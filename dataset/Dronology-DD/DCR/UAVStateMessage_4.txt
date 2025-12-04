@@ -1,0 +1,1 @@
+detect armed status, identify whether uav's propulsion system is active/disabled, system. monitor armed/armable flags in state messages for safety checks.

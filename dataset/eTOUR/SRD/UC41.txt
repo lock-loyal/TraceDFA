@@ -1,0 +1,1 @@
+modify menu, allow restaurant point operator to edit daily menu, restaurant point operator. activate menu editing feature, display weekly form, select day and submit, upload menu data for selected day, edit menu and submit, validate data, confirm edit, save changes, notify successful modification. system enforces data validation and handles connection interruptions.

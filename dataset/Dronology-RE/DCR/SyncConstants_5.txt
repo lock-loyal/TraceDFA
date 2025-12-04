@@ -1,0 +1,1 @@
+home position landing confirmation, confirm landing completion when uav reaches home position, mission synchronization manager. system confirms landing when uav arrives at home position.

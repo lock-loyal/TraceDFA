@@ -1,0 +1,1 @@
+view tourist list, allow agency operator to retrieve list of all registered tourists, agency operator. access tourist list feature, system fetches and displays list of tourists, filter by account status if needed. system returns list within set time

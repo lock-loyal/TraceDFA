@@ -1,0 +1,1 @@
+insert news, allow agency operator to add a new news into the system, agency operator. activate new news insertion feature, display input form, fill form with details and submit, validate data, confirm submission, store new news, notify successful creation.

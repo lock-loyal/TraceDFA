@@ -1,0 +1,1 @@
+define projectspecific display name, set and store project name in configuration for ui display purposes, user. enter project name in configuration interface, save to persistent storage.

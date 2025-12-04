@@ -1,0 +1,1 @@
+retrieve general preferences, allow tourist to view stored general preferences, tourist. request general preferences display, system fetches preferences data, display preferences details. data must belong to authenticated tourist.

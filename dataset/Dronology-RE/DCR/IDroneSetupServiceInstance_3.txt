@@ -1,0 +1,1 @@
+deactivate drone, deactivate selected drone to remove from active operations, drone operations manager. remove drone from active operations.

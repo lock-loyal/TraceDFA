@@ -1,0 +1,1 @@
+initialize drone, create drone instances with specified id type and initial coordinates, drone fleet manager. drone fleet manager creates drone instances with unique id type and initial location coordinates. invalid parameters result in initialization failure.

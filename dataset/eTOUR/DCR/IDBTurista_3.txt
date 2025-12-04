@@ -1,0 +1,1 @@
+delete tourist, allow agency operator to remove tourist account, agency operator. select tourist record, activate deletion feature, confirm action, remove tourist data from database, notify successful deletion. system prevents deletion of active accounts.

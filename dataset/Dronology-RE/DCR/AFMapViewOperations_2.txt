@@ -1,0 +1,1 @@
+view all uavs, enable users to reset map view to display all active uavs, active flight monitor. clicking view all uavs button adjusts map boundaries to show all uavs.

@@ -1,0 +1,1 @@
+handshake initiation, establish connection with uav via handshake messages during initial communication, ground station connector. establish connection via handshake messages during initial communication.

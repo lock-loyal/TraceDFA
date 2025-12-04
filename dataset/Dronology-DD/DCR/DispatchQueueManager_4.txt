@@ -1,0 +1,1 @@
+register new physical drones during handshake, creates drone entries in system when new uavs connect via handshake protocol, system. receive handshake message from uav, create physical drone entry in drone setup service.

@@ -1,0 +1,1 @@
+track flight plan progress, monitor the status of flight plans as they transition from pending to current to completed, system. flight plans move through pending, current, completed states based on execution progress.

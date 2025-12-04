@@ -1,0 +1,1 @@
+landing clearance requirement, transition to landing state requires being in air and landing granted, flight state manager. drone in air state, landing granted, transitions to landing.

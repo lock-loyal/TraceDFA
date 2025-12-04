@@ -1,0 +1,1 @@
+activate convention, allow agency operator to assign convention to rest point, agency operator. select rest point, activate convention assignment, fill convention details and submit, system links convention to rest point. system validates convention duration and terms.

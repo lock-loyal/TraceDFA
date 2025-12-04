@@ -1,0 +1,1 @@
+return uav to home location, provides capability to instruct uav to automatically navigate back to its origin point, user. activate returntohome command for selected uav.

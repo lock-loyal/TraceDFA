@@ -1,0 +1,1 @@
+adjust monitoring frequency, provide capability to modify the frequency of monitoring updates for individual drones, external system. users set desired frequency for monitoring data updates per drone.

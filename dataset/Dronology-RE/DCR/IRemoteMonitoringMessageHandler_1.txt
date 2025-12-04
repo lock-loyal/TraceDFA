@@ -1,0 +1,1 @@
+realtime monitoring, forward realtime drone status and performance data to remote monitoring systems, monitoring system. monitoring system forwards realtime status and performance data to remote systems.

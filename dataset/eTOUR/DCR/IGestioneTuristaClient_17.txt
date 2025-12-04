@@ -1,0 +1,1 @@
+retrieve favorite cultural assets, allow tourist to view saved favorite cultural assets, tourist. request favorites display, system fetches favorites list, display all favorite cultural assets. results must include only authenticated tourist favorites.

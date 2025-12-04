@@ -1,0 +1,1 @@
+create mission tasks, allows creating different types of mission tasks including flight patterns, routes, synchronization points, and delays, user. specify task type, uav id, task name, and parameters to create corresponding mission task.

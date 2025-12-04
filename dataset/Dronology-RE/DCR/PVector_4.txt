@@ -1,0 +1,1 @@
+altitude determination, calculate altitude based on earthcentered coordinates, coordinate system manager. altitude determined from earthcentered coordinates.

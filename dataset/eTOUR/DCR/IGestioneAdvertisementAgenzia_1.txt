@@ -1,0 +1,1 @@
+insert advertisement, allow agency operator to add new advertisement, agency operator. activate advertisement insertion, fill advertisement details form, submit data, validate content, store advertisement information, notify successful insertion. system checks for valid input fields.

@@ -1,0 +1,1 @@
+edge case handling, return invalid coordinates when attempting movement across unreachable global positions, simulation engine. movement across opposite earth positions results in invalid coordinates.

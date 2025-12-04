@@ -1,0 +1,1 @@
+hash code consistency, ensure coordinate instances with same values generate identical hash codes, coordinate system manager. coordinate instances with same values produce same hash code for data integrity.

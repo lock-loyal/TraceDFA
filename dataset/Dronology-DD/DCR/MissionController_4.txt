@@ -1,0 +1,1 @@
+altitude synchronization reset, resets uav altitudes to default after mission completion or cancellation, system. upon mission completion or cancellation, reset all uav altitudes to default.

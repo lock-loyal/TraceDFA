@@ -1,0 +1,1 @@
+manage ui refresh rate configuration, allows adjusting the frequency of ui component updates via configuration file, system. read refresh rate from configuration file, apply to ui update intervals.

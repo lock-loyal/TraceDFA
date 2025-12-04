@@ -1,0 +1,1 @@
+realtime coordinate updates, provide realtime updates of uav coordinates during flight, monitoring system. monitoring system receives realtime coordinate updates during flight.

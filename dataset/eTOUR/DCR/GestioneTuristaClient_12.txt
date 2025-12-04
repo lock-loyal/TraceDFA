@@ -1,0 +1,1 @@
+view visited cultural assets, allow tourist to review visit history, tourist. access visit history section, display list of visited cultural assets, view details of each visit. system retrieves and displays visit records.

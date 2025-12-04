@@ -1,0 +1,1 @@
+collision alert notification, publish collision messages to monitoring system upon detecting proximity violation, system. detect proximity violation, create collision message with involved uavs and distance, publish to monitoring system.

@@ -1,0 +1,1 @@
+visualize flight routes with interactive polylines, draws lines between waypoints with varying colors based on selection status, user. create or edit flight route, display connecting lines between waypoints.

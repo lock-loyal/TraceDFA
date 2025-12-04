@@ -1,0 +1,1 @@
+forward uav telemetry for realtime monitoring, forwards uav telemetry data to monitoring manager for realtime updates, system. take uav messages from queue, publish to monitoring manager asynchronously.

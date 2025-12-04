@@ -1,0 +1,1 @@
+autocenter map, adjust map view to average uav positions when new drones activate, real time flight ui. new uav activation triggers map recentering.

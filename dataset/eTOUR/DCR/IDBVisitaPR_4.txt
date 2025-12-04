@@ -1,0 +1,1 @@
+retrieve tourist visits, allow system to fetch all visits made by a tourist, system. query visit records by tourist id, return list of visits, display visit history. data retrieval completes within 8 seconds.

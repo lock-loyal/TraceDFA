@@ -1,0 +1,1 @@
+search cultural asset, allow agency operator to search cultural assets by criteria, agency operator. activate search functionality, display search form, fill and submit form, process request, return matching cultural assets. system returns results within set time.

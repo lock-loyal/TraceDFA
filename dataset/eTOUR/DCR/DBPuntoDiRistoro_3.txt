@@ -1,0 +1,1 @@
+advanced search rest point, allow registered user to search rest points with preferences, registered user. submit search with tags and location, system filters results based on user preferences, returns ranked list of matching rest points. search must complete within 15 seconds.
